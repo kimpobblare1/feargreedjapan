@@ -89,7 +89,7 @@ def operator_note(paragraphs):
             'border-radius:var(--radius);padding:20px 24px">'
             '<div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap">'
             '<span style="font-weight:900;font-size:16px">運営者のひとこと</span>'
-            '<span style="font-size:12.5px;color:var(--muted)">Fear &amp; Greed Index Japan 運営事務局</span></div>'
+            '<span style="font-size:12.5px;color:var(--muted)">運営者 J</span></div>'
             f'{body}'
             '<p style="margin:12px 0 0;font-size:12.5px;color:var(--muted)">※運営者の個人的な見方であり、特定の金融商品の売買を勧めるものではありません。</p>'
             '</div></section>')

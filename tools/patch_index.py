@@ -412,6 +412,127 @@ if _GUIDES and _os.path.isfile(GPATH):
     else:
         print("【お知らせ】guide.html の挿入位置が見つからないため、一覧は入れませんでした")
 
+# ───────── 固定ページの再生成と、JavaScript なしでも読める静的な表（冪等） ─────────
+#  ・about / terms / privacy は build_pages / build_legal の最新内容で毎回作り直す
+#  ・市況アーカイブ（/archive）と統計データ（/stats）は、表の中身を JSON から事前に書き込んでおく
+#    （JavaScript が動けば同じ内容で上書きされる。検索エンジンや JavaScript が無効な環境でも内容が読める）
+import json as _json
+import html as _h
+_TOOLS = _os.path.dirname(_os.path.abspath(__file__))
+_DATA = _os.path.join(_os.path.dirname(_TOOLS), "public", "data")
+if _TOOLS not in sys.path:
+    sys.path.insert(0, _TOOLS)
+_PAGEDIR = _os.path.dirname(_os.path.abspath(PATH))
+try:
+    import build_legal as _bl
+    for _name, _fn in (("about", _bl.bp.build_about), ("terms", _bl.build_terms), ("privacy", _bl.build_privacy)):
+        open(_os.path.join(_PAGEDIR, _name + ".html"), "w", encoding="utf-8").write(_fn())
+    print("固定ページを再生成：about / terms / privacy")
+except Exception as _e:   # 固定ページの再生成に失敗しても、既存のページはそのまま使う
+    print("固定ページの再生成をスキップ:", _e)
+
+_ZONES = [("ef", "極度の恐怖", 24), ("f", "恐怖", 44), ("n", "中立", 54), ("g", "強欲", 74), ("eg", "極度の強欲", 100)]
+_WD = "月火水木金土日"
+
+
+def _zn(v):
+    v = max(0, min(100, round(v)))
+    for k, n, mx in _ZONES:
+        if v <= mx:
+            return k, n
+    return _ZONES[-1][:2]
+
+
+def _zc(v):
+    k, n = _zn(v)
+    return f'<span class="chip {k}">{n}</span>'
+
+
+def _fill(html_text, elem_id, inner):
+    """id="elem_id" の要素（div / table）の中身を inner に置き換える（空でも、前回の中身があっても可）"""
+    pat = re.compile(r'(<(div|table)\b[^>]*\bid="' + re.escape(elem_id) + r'"[^>]*>)(.*?)(</\2>)', re.S)
+    if elem_id in ("list",):   # 入れ子の div を含むので、終わりの目印で区切る
+        pat = re.compile(r'(<div\b[^>]*\bid="list"[^>]*>)(.*?)(</div>\s*<div class="pager")', re.S)
+        return pat.sub(lambda m: m.group(1) + inner + m.group(3), html_text, count=1)
+    return pat.sub(lambda m: m.group(1) + inner + m.group(4), html_text, count=1)
+
+
+def _pct(x, plus=True):
+    return ("+" if (x > 0 and plus) else "−" if x < 0 else "") + f"{abs(x):.2f}%"
+
+
+try:
+    _ap = _os.path.join(_PAGEDIR, "archive.html")
+    _arc = _json.load(open(_os.path.join(_DATA, "archive.json"), encoding="utf-8"))
+    _ent = sorted(_arc.get("entries", []), key=lambda e: e["date"], reverse=True)
+    if _ent and _os.path.isfile(_ap):
+        _ah = open(_ap, encoding="utf-8").read()
+        _jp = [e["jp"] for e in _ent]
+        _mx = max(_ent, key=lambda e: e["jp"])
+        _mn = min(_ent, key=lambda e: e["jp"])
+        _low = sum(1 for v in _jp if v <= 44)
+        _md = lambda d: f"{int(d[5:7])}/{int(d[8:])}"
+        _stats = "".join(f'<div class="stat"><b>{a}</b><span>{b}</span></div>' for a, b in [
+            (f"{len(_ent)}日", "記録日数"), (f"{sum(_jp) / len(_jp):.1f}", "日本株の平均"),
+            (_mx["jp"], f"日本株の最高（{_md(_mx['date'])}）"), (_mn["jp"], f"日本株の最低（{_md(_mn['date'])}）"),
+            (f"{round(_low / len(_jp) * 100)}%", "「恐怖」以下だった日の割合")])
+        _rows = []
+        for e in _ent[:15]:
+            y, mo, d = e["date"].split("-")
+            import datetime as _dt
+            wd = _WD[_dt.date(int(y), int(mo), int(d)).weekday()]
+            us = ""
+            if e.get("us") is not None:
+                diff = e["jp"] - e["us"]
+                us = (f'<span class="day-score">米国株 <b>{e["us"]}</b>{_zc(e["us"])}'
+                      f'<span>日米差 {"±0" if diff == 0 else ("+" if diff > 0 else "−") + str(abs(diff))}</span></span>')
+            _rows.append(f'<div class="day"><div class="day-head"><span class="day-date">{y}年{int(mo)}月{int(d)}日（{wd}）</span>'
+                         f'<span class="day-score">日本株 <b>{e["jp"]}</b>{_zc(e["jp"])}</span>{us}</div>'
+                         f'<p>{_h.escape(e.get("text") or "")}</p></div>')
+        _ah = _fill(_ah, "stats", _stats)
+        _ah = _fill(_ah, "list", "".join(_rows))
+        open(_ap, "w", encoding="utf-8").write(_ah)
+        print("市況アーカイブに静的な記録を書き込み：", len(_rows), "日分")
+except Exception as _e:
+    print("市況アーカイブの静的表示をスキップ:", _e)
+
+try:
+    _sp = _os.path.join(_PAGEDIR, "stats.html")
+    _st = _json.load(open(_os.path.join(_DATA, "stats.json"), encoding="utf-8"))
+    if _st.get("zones") and _os.path.isfile(_sp):
+        _sh = open(_sp, encoding="utf-8").read()
+        _ymd = lambda s: f"{s[:4]}年{int(s[5:7])}月{int(s[8:])}日"
+        _meta = "".join(f'<div class="stat"><b style="font-size:18px">{a}</b><span>{b}</span></div>' for a, b in [
+            (f'{_ymd(_st["period"]["start"])}〜{_ymd(_st["period"]["end"])}', "集計期間"),
+            (f'{_st["period"]["days"]:,}日', "集計した営業日数"), (_ymd(_st["as_of"]), "最新の対象日")])
+        _ch = lambda z: f'<span class="chip {z["key"]}">{z["name"]}</span>'
+        _days = ('<thead><tr><th>区分</th><th class="r">日数</th><th class="r">割合</th><th class="r">局面の数</th><th class="r">1局面の平均日数</th></tr></thead><tbody>'
+                 + "".join(f'<tr><td>{_ch(z)} {z["range"]}</td><td class="r">{z["days"]:,}日</td><td class="r">{z["share"]:.1f}%</td>'
+                           f'<td class="r">{z["episodes"]}回</td><td class="r">{"—" if z["avg_run"] is None else format(z["avg_run"], ".1f") + "日"}</td></tr>'
+                           for z in _st["zones"]) + "</tbody>")
+        _b = (_st.get("baseline") or {}).get("fwd", {}).get("20")
+        _fr = []
+        for z in _st["zones"]:
+            fz = z["fwd"].get("20")
+            if not fz:
+                continue
+            dd = "—" if not _b else (("+" if fz["median"] - _b["median"] > 0 else "−" if fz["median"] - _b["median"] < 0 else "±") + f'{abs(round(fz["median"] - _b["median"], 2)):.2f}pt')
+            _fr.append(f'<tr><td>{_ch(z)}</td><td class="r">{fz["n"]:,}日</td><td class="r">{_pct(fz["median"])}</td><td class="r">{dd}</td>'
+                       f'<td class="r">{_pct(fz["mean"])}</td><td class="r">{fz["win"]:.1f}%</td><td class="r">{_pct(fz["p10"], False)} 〜 {_pct(fz["p90"])}</td></tr>')
+        if _b:
+            _fr.append(f'<tr><td><strong>全期間</strong></td><td class="r">{_b["n"]:,}日</td><td class="r">{_pct(_b["median"])}</td><td class="r">—</td>'
+                       f'<td class="r">{_pct(_b["mean"])}</td><td class="r">{_b["win"]:.1f}%</td><td class="r">{_pct(_b["p10"], False)} 〜 {_pct(_b["p90"])}</td></tr>')
+        _fwd = ('<caption>20営業日後の日経平均の騰落率</caption><thead><tr><th>区分</th><th class="r">対象日数</th><th class="r">中央値</th>'
+                '<th class="r">全期間との差</th><th class="r">平均</th><th class="r">上昇した割合</th><th class="r">下位10%〜上位10%</th></tr></thead><tbody>' + "".join(_fr) + "</tbody>")
+        _sh = _fill(_sh, "st-meta", _meta)
+        _sh = _fill(_sh, "tbl-days", _days)
+        _sh = _fill(_sh, "tbl-fwd", _fwd)
+        open(_sp, "w", encoding="utf-8").write(_sh)
+        print("統計データに静的な表を書き込み")
+except Exception as _e:
+    print("統計データの静的表示をスキップ:", _e)
+
+
 # ───────── 公式Xアカウント：全ページのフッターにリンク＋twitter:site（冪等） ─────────
 X_URL = "https://x.com/feargreedjapan"
 X_LINK = f'<a href="{X_URL}" target="_blank" rel="me noopener">公式X（@feargreedjapan）</a>'
