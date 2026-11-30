@@ -81,6 +81,58 @@ def line_chart(dates, jp, us, label=""):
     return "".join(out)
 
 
+def bar_chart(items, label="", unit="", nd=2, note=""):
+    """横向きの棒グラフ（SVG）。プラスとマイナスを左右に分けて表示する。
+    items は (名前, 値) のリスト。指標ごとの寄与度や変化幅の比較に使う"""
+    W_, row, L, R, T = 820, 34, 150, 70, 10
+    H = T + row * len(items) + 30
+    mx = max(abs(v) for _, v in items) or 1
+    if min(v for _, v in items) >= 0:      # すべて0以上なら、左端を基準にして幅を広く使う
+        cx, half = L + 4, (W_ - L - R) - 10
+    else:
+        cx, half = L + (W_ - L - R) / 2, (W_ - L - R) / 2 - 6
+    aria = label or "棒グラフ"
+    out = [f'<svg viewBox="0 0 {W_} {H}" width="100%" role="img" aria-label="{e(aria)}" style="max-width:820px;display:block;margin:6px 0 4px">']
+    out.append(f'<line x1="{cx:.1f}" x2="{cx:.1f}" y1="{T}" y2="{T + row * len(items)}" stroke="#9aa6b8" stroke-width="1.2"/>')
+    for i, (name, v) in enumerate(items):
+        y = T + i * row
+        w = abs(v) / mx * half
+        x = cx if v >= 0 else cx - w
+        col = "#1f6fb2" if v > 0 else ("#b3261e" if v < 0 else "#8a94a6")
+        out.append(f'<text x="{L - 10}" y="{y + row / 2 + 4:.1f}" text-anchor="end" font-size="13" fill="#14284b">{e(name)}</text>')
+        out.append(f'<rect x="{x:.1f}" y="{y + 7}" width="{max(w, 1.5):.1f}" height="{row - 14}" rx="3" fill="{col}" opacity="0.85"/>')
+        sv = ("+" if v > 0 else "−" if v < 0 else "±") + f"{abs(v):.{nd}f}{unit}"
+        tx = (x + w + 6) if v >= 0 else (x - 6)
+        out.append(f'<text x="{tx:.1f}" y="{y + row / 2 + 4:.1f}" text-anchor="{"start" if v >= 0 else "end"}" font-size="12.5" font-weight="700" fill="{col}">{sv}</text>')
+    lg = note or "青＝「強欲」の方向に押し上げ／赤＝「恐怖」の方向に押し下げ"
+    out.append(f'<text x="{L}" y="{H - 8}" font-size="11.5" fill="#6b7a94">{e(lg)}</text>')
+    out.append("</svg>")
+    return "".join(out)
+
+
+def score_bars(items, label=""):
+    """0〜100の点数を区分の色で塗った横棒グラフ（SVG）。items は (名前, 点数) のリスト"""
+    W_, row, L, R, T = 820, 32, 150, 50, 22
+    H = T + row * len(items) + 12
+    col = {"ef": "#b3261e", "f": "#d9822b", "n": "#8a94a6", "g": "#3b8f6b", "eg": "#1f6fb2"}
+    cw = W_ - L - R
+    X = lambda v: L + v / 100 * cw
+    aria = label or "指標ごとの点数"
+    out = [f'<svg viewBox="0 0 {W_} {H}" width="100%" role="img" aria-label="{e(aria)}" style="max-width:820px;display:block;margin:6px 0 4px">']
+    for v in (0, 25, 45, 55, 75, 100):
+        out.append(f'<line x1="{X(v):.1f}" x2="{X(v):.1f}" y1="{T - 4}" y2="{T + row * len(items)}" stroke="#dfe5ee" stroke-dasharray="3 3"/>')
+        out.append(f'<text x="{X(v):.1f}" y="{T - 8}" text-anchor="middle" font-size="10.5" fill="#6b7a94">{v}</text>')
+    for i, (name, v) in enumerate(items):
+        y = T + i * row
+        z = next((kk for kk, mxv in (("ef", 24), ("f", 44), ("n", 54), ("g", 74), ("eg", 100)) if round(v) <= mxv), "eg")
+        out.append(f'<text x="{L - 10}" y="{y + row / 2 + 4:.1f}" text-anchor="end" font-size="13" fill="#14284b">{e(name)}</text>')
+        out.append(f'<rect x="{L}" y="{y + 7}" width="{cw}" height="{row - 14}" rx="3" fill="#eef2f7"/>')
+        out.append(f'<rect x="{L}" y="{y + 7}" width="{max(X(v) - L, 2):.1f}" height="{row - 14}" rx="3" fill="{col[z]}" opacity="0.9"/>')
+        out.append(f'<text x="{X(v) + 6:.1f}" y="{y + row / 2 + 4:.1f}" font-size="12.5" font-weight="700" fill="{col[z]}">{round(v)}</text>')
+    out.append("</svg>")
+    return "".join(out)
+
+
 def operator_note(paragraphs):
     """運営者のひとこと（記事の最後、まとめの前に置く）。paragraphs は段落の文字列のリスト"""
     body = "".join(f'<p style="margin:10px 0 0;line-height:1.95">{t}</p>' for t in paragraphs)
