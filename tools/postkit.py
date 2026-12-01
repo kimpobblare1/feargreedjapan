@@ -102,8 +102,13 @@ def bar_chart(items, label="", unit="", nd=2, note=""):
         out.append(f'<text x="{L - 10}" y="{y + row / 2 + 4:.1f}" text-anchor="end" font-size="13" fill="#14284b">{e(name)}</text>')
         out.append(f'<rect x="{x:.1f}" y="{y + 7}" width="{max(w, 1.5):.1f}" height="{row - 14}" rx="3" fill="{col}" opacity="0.85"/>')
         sv = ("+" if v > 0 else "−" if v < 0 else "±") + f"{abs(v):.{nd}f}{unit}"
-        tx = (x + w + 6) if v >= 0 else (x - 6)
-        out.append(f'<text x="{tx:.1f}" y="{y + row / 2 + 4:.1f}" text-anchor="{"start" if v >= 0 else "end"}" font-size="12.5" font-weight="700" fill="{col}">{sv}</text>')
+        inside = w > half * 0.75          # 棒が長いときは、数値を棒の内側に白文字で書く（名前や枠と重ならないように）
+        if v >= 0:
+            tx, anc = ((x + w - 6), "end") if inside else ((x + w + 6), "start")
+        else:
+            tx, anc = ((x + 6), "start") if inside else ((x - 6), "end")
+        fc = "#ffffff" if inside else col
+        out.append(f'<text x="{tx:.1f}" y="{y + row / 2 + 4:.1f}" text-anchor="{anc}" font-size="12.5" font-weight="700" fill="{fc}">{sv}</text>')
     lg = note or "青＝「強欲」の方向に押し上げ／赤＝「恐怖」の方向に押し下げ"
     out.append(f'<text x="{L}" y="{H - 8}" font-size="11.5" fill="#6b7a94">{e(lg)}</text>')
     out.append("</svg>")
