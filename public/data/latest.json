@@ -61,7 +61,7 @@
   "stale": false
  },
  "us": {
-  "score": 34,
+  "score": 35,
   "previous_close": 29,
   "previous_1_week": 11,
   "previous_1_month": 26,
@@ -77,11 +77,11 @@
    },
    {
     "name": "株価の幅",
-    "value": 43
+    "value": 44
    },
    {
     "name": "プット／コール",
-    "value": 45
+    "value": 39
    },
    {
     "name": "市場の変動性",
@@ -89,11 +89,11 @@
    },
    {
     "name": "ジャンクボンド需要",
-    "value": 27
+    "value": 32
    },
    {
     "name": "安全資産への需要",
-    "value": 28
+    "value": 38
    }
   ],
   "stale": false
@@ -479,7 +479,7 @@
   {
    "date": "2026-12-01",
    "jp": 16,
-   "us": 34,
+   "us": 35,
    "parts": {
     "momentum": 5,
     "vol": 2,
@@ -490,7 +490,7 @@
    }
   }
  ],
- "hash": "bd098a1dbe577003",
- "updated_at": "2026-12-01T15:33:34+00:00",
- "updated_at_jst": "2026年12月2日 00:33"
+ "hash": "18049139cafb02f2",
+ "updated_at": "2026-12-01T23:45:11+00:00",
+ "updated_at_jst": "2026年12月2日 08:45"
 }
