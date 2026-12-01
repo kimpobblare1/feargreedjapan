@@ -81,7 +81,7 @@ def line_chart(dates, jp, us, label=""):
     return "".join(out)
 
 
-def bar_chart(items, label="", unit="", nd=2, note=""):
+def bar_chart(items, label="", unit="", nd=2, note="", signed=True):
     """横向きの棒グラフ（SVG）。プラスとマイナスを左右に分けて表示する。
     items は (名前, 値) のリスト。指標ごとの寄与度や変化幅の比較に使う"""
     W_, row, L, R, T = 820, 34, 150, 70, 10
@@ -101,7 +101,7 @@ def bar_chart(items, label="", unit="", nd=2, note=""):
         col = "#1f6fb2" if v > 0 else ("#b3261e" if v < 0 else "#8a94a6")
         out.append(f'<text x="{L - 10}" y="{y + row / 2 + 4:.1f}" text-anchor="end" font-size="13" fill="#14284b">{e(name)}</text>')
         out.append(f'<rect x="{x:.1f}" y="{y + 7}" width="{max(w, 1.5):.1f}" height="{row - 14}" rx="3" fill="{col}" opacity="0.85"/>')
-        sv = ("+" if v > 0 else "−" if v < 0 else "±") + f"{abs(v):.{nd}f}{unit}"
+        sv = (("+" if v > 0 else "−" if v < 0 else "±") if signed else ("−" if v < 0 else "")) + f"{abs(v):.{nd}f}{unit}"
         inside = w > half * 0.75          # 棒が長いときは、数値を棒の内側に白文字で書く（名前や枠と重ならないように）
         if v >= 0:
             tx, anc = ((x + w - 6), "end") if inside else ((x + w + 6), "start")
@@ -136,6 +136,19 @@ def score_bars(items, label=""):
         out.append(f'<text x="{X(v) + 6:.1f}" y="{y + row / 2 + 4:.1f}" font-size="12.5" font-weight="700" fill="{col[z]}">{round(v)}</text>')
     out.append("</svg>")
     return "".join(out)
+
+
+def sig(on):
+    """J式シグナルの状態チップ。on=True：点灯、False：消灯、None：判定なし"""
+    if on is None:
+        return '<span class="chip n">—</span>'
+    return '<span class="chip ef">点灯</span>' if on else '<span class="chip g">消灯</span>'
+
+
+def signal_board(rows, caption="J式4シグナル（当サイト独自の分析の枠組み。定義は/blog/20261201-signals）"):
+    """J式4シグナルの一覧表。rows は (シグナル名, 点灯かどうか, いまの値, ひとこと) のリスト"""
+    body = [[f"<strong>{n}</strong>", sig(on), v, note] for n, on, v, note in rows]
+    return tbl(["J式シグナル", "状態", "いまの値", "ひとこと"], body, caption=caption)
 
 
 def operator_note(paragraphs):
