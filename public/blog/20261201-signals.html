@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="google-site-verification" content="HoU_nbY9is8mGhPZ6eENVWpMUnDZx3JJAhnjUdSYqHg" />
+<title>J式4シグナルとは｜恐怖の長期化・変動性ブレーキ・為替の下支え・日米温度差で読む恐怖と強欲指数｜Fear &amp; Greed Index Japan</title>
+<meta name="description" content="恐怖と強欲指数の数字だけでは、市場の心理の中身までは分かりません。当サイトでは、運営者Jが独自に定めた「J式4シグナル」で指数を4つの角度から読み解きます。恐怖の長期化、変動性ブレーキ、為替の下支え、日米温度差の定義と、これまでの記録を表で公開します。">
+<link rel="canonical" href="https://feargreedjapan.com/blog/20261201-signals">
+<meta property="og:title" content="J式4シグナルとは｜恐怖の長期化・変動性ブレーキ・為替の下支え・日米温度差で読む恐怖と強欲指数｜Fear &amp; Greed Index Japan">
+<meta property="og:description" content="恐怖と強欲指数の数字だけでは、市場の心理の中身までは分かりません。当サイトでは、運営者Jが独自に定めた「J式4シグナル」で指数を4つの角度から読み解きます。恐怖の長期化、変動性ブレーキ、為替の下支え、日米温度差の定義と、これまでの記録を表で公開します。">
+<meta property="og:url" content="https://feargreedjapan.com/blog/20261201-signals">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Fear &amp; Greed Index Japan">
+<meta property="og:image" content="https://feargreedjapan.com/thumbnail.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="ja_JP">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@feargreedjapan">
+<meta name="twitter:title" content="J式4シグナルとは｜恐怖の長期化・変動性ブレーキ・為替の下支え・日米温度差で読む恐怖と強欲指数｜Fear &amp; Greed Index Japan">
+<meta name="twitter:description" content="恐怖と強欲指数の数字だけでは、市場の心理の中身までは分かりません。当サイトでは、運営者Jが独自に定めた「J式4シグナル」で指数を4つの角度から読み解きます。恐怖の長期化、変動性ブレーキ、為替の下支え、日米温度差の定義と、これまでの記録を表で公開します。">
+<meta name="twitter:image" content="https://feargreedjapan.com/thumbnail.png">
+<meta name="theme-color" content="#14284b">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta property="article:published_time" content="2026-12-01">
+<meta property="article:section" content="市況ブログ">
+<style>
+  .sc-asof { font-size: 13px; font-weight: 700; color: var(--ink-soft); margin: 22px 0 8px; letter-spacing: .02em; }
+  .scoreboard { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+  .sc-card { background: var(--surface); border: 1px solid var(--line); border-top: 5px solid var(--zc); border-radius: var(--radius); padding: 18px 22px 16px; }
+  .sc-top { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; }
+  .sc-name { font-weight: 900; font-size: 17px; }
+  .sc-src { font-size: 12px; color: var(--muted); }
+  .sc-main { display: flex; align-items: center; gap: 18px; margin-top: 8px; }
+  .sc-num { font-size: 76px; font-weight: 900; line-height: 1; color: var(--zc); font-variant-numeric: tabular-nums; letter-spacing: -.02em; }
+  .sc-side { display: flex; flex-direction: column; gap: 8px; align-items: flex-start; }
+  .sc-chip { display: inline-block; padding: 4px 16px; border-radius: 999px; background: var(--zc); color: #fff; font-weight: 700; font-size: 16px; white-space: nowrap; }
+  .sc-delta { font-size: 14px; font-weight: 700; white-space: nowrap; }
+  .sc-delta.up { color: var(--c-g); } .sc-delta.down { color: var(--c-ef); } .sc-delta.flat { color: var(--muted); }
+  .sc-bar { position: relative; height: 14px; border-radius: 7px; margin-top: 20px;
+    background: linear-gradient(to right, var(--c-ef) 0 25%, var(--c-f) 25% 45%, var(--c-n) 45% 55%, var(--c-g) 55% 75%, var(--c-eg) 75% 100%); }
+  .sc-pin { position: absolute; top: -7px; width: 5px; height: 28px; background: var(--ink); border-radius: 3px; transform: translateX(-50%); box-shadow: 0 0 0 2px #fff; }
+  .sc-ticks { position: relative; height: 16px; margin-top: 6px; font-size: 11px; color: var(--muted); }
+  .sc-ticks span { position: absolute; transform: translateX(-50%); font-variant-numeric: tabular-nums; }
+  .sc-ticks span:first-child { transform: none; } .sc-ticks span:last-child { transform: translateX(-100%); }
+  .sc-hist { display: flex; flex-wrap: wrap; gap: 6px 18px; margin-top: 12px; padding-top: 12px; border-top: 1px solid var(--line); font-size: 13px; color: var(--ink-soft); }
+  .sc-hist b { font-variant-numeric: tabular-nums; color: var(--ink); font-size: 14px; }
+  .sc-foot { font-size: 13.5px; color: var(--ink-soft); margin: 10px 2px 0; line-height: 1.85; }
+  .sc-foot strong { color: var(--ink); }
+  @media (max-width: 640px) { .scoreboard { grid-template-columns: 1fr; } .sc-num { font-size: 64px; } }
+</style>
+<style>
+  .pn-top { display: flex; justify-content: space-between; gap: 12px; margin: -4px 0 16px; font-size: 13.5px; }
+  .pn-top a { color: var(--c-eg); text-decoration: none; font-weight: 700; padding: 4px 0; }
+  .pn-top a:hover { text-decoration: underline; }
+  .post-nav { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-top: 40px; }
+  .pn { display: flex; flex-direction: column; gap: 5px; padding: 16px 18px; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); text-decoration: none; color: var(--ink); }
+  a.pn:hover { border-color: var(--ink-soft); }
+  .pn.next { text-align: right; }
+  .pn-dir { font-size: 12.5px; font-weight: 700; color: var(--c-eg); }
+  .pn-date { font-size: 13px; color: var(--muted); }
+  .pn-title { font-size: 14.5px; font-weight: 700; line-height: 1.65; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+  .pn-sc { font-size: 13px; color: var(--ink-soft); }
+  .pn.empty { background: transparent; border-style: dashed; }
+  .pn.empty .pn-dir, .pn.empty .pn-title { color: var(--muted); font-weight: 500; }
+  .pn-back { text-align: center; margin-top: 14px; font-size: 14px; }
+  .pn-back a { color: var(--c-eg); text-underline-offset: 3px; }
+  @media (max-width: 640px) { .post-nav { grid-template-columns: 1fr; } .pn.next { text-align: left; } }
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "ホーム",
+      "item": "https://feargreedjapan.com/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "ブログ",
+      "item": "https://feargreedjapan.com/blog"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "J式4シグナル（投資ガイド）",
+      "item": "https://feargreedjapan.com/blog/20261201-signals"
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "当サイト独自の分析の枠組み「J式4シグナル」｜恐怖と強欲指数の数字だけでは見えない、4つの角度｜Fear & Greed Index Japan",
+  "description": "恐怖と強欲指数の数字だけでは、市場の心理の中身までは分かりません。当サイトでは、運営者Jが独自に定めた「J式4シグナル」で指数を4つの角度から読み解きます。恐怖の長期化、変動性ブレーキ、為替の下支え、日米温度差の定義と、これまでの記録を表で公開します。",
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "inLanguage": "ja",
+  "mainEntityOfPage": "https://feargreedjapan.com/blog/20261201-signals",
+  "image": "https://feargreedjapan.com/thumbnail.png",
+  "author": {
+    "@type": "Organization",
+    "name": "Fear & Greed Index Japan 運営事務局"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Fear & Greed Index Japan",
+    "url": "https://feargreedjapan.com/"
+  },
+  "keywords": "恐怖と強欲指数, J式4シグナル, 独自分析, 極度の恐怖, 変動性, 為替, 日米比較, 指数の読み方, 投資ガイド, Fear & Greed Index Japan"
+}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;900&display=swap" rel="stylesheet">
+
+<!-- ▼ 公開前に、新しいGA4のIDに置き換える（index.html と同じ値） -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-1HCYV3JWGD"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-1HCYV3JWGD');</script>
+<!-- ▼ AdSense（審査と広告表示のためのコード。pub ID は public/ads.txt と同じ） -->
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9496300145102373" crossorigin="anonymous"></script>
+
+<style>
+  :root {
+    --ink: #14284b; --ink-soft: #3a4d70; --paper: #f6f8fb; --surface: #ffffff;
+    --line: #dfe5ee; --muted: #6b7a94;
+    --c-ef: #b3261e; --c-f: #d9822b; --c-n: #8a94a6; --c-g: #3b8f6b; --c-eg: #1f6fb2;
+    --radius: 10px;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+  body {
+    font-family: 'Noto Sans JP','Hiragino Kaku Gothic ProN','Yu Gothic',Meiryo,sans-serif;
+    background: var(--paper); color: var(--ink);
+    line-height: 1.8; font-size: 15px; -webkit-font-smoothing: antialiased;
+  }
+  a { color: inherit; }
+  a:focus-visible, button:focus-visible { outline: 3px solid var(--c-eg); outline-offset: 2px; }
+
+  .site-header { background: var(--ink); color: #fff; }
+  .site-header .inner {
+    max-width: 1080px; margin: 0 auto; padding: 0 24px; height: 60px;
+    display: flex; align-items: center; justify-content: space-between; gap: 24px;
+  }
+  .brand { font-weight: 900; font-size: 18px; letter-spacing: .02em; text-decoration: none; color: #fff; white-space: nowrap; }
+  .brand small { font-weight: 500; font-size: 12px; opacity: .7; margin-left: 10px; }
+  .nav { display: flex; gap: 4px; }
+  .nav a { color: #cdd7ea; text-decoration: none; font-size: 14px; font-weight: 500; padding: 8px 14px; border-radius: 6px; }
+  .nav a:hover { background: rgba(255,255,255,.08); color: #fff; }
+  .nav a[aria-current="page"] { color: #fff; background: rgba(255,255,255,.14); }
+  @media (max-width: 720px) {
+    .site-header .inner { height: auto; padding: 12px 16px; flex-direction: column; align-items: flex-start; gap: 8px; }
+    .brand small { display: none; }
+    .nav { flex-wrap: wrap; }
+    .nav a { padding: 6px 10px; font-size: 13px; }
+  }
+
+  .notice-bar { background: #eaf0f9; border-bottom: 1px solid var(--line); color: var(--ink-soft); font-size: 12.5px; text-align: center; padding: 8px 16px; }
+  .wrap { max-width: 1080px; margin: 0 auto; padding: 0 24px; }
+  @media (max-width: 720px) { .wrap { padding: 0 16px; } }
+
+  /* ── 記事レイアウト ── */
+  .article { max-width: 760px; margin: 0 auto; padding: 40px 0 8px; }
+  .crumbs { font-size: 12.5px; color: var(--muted); margin-bottom: 20px; }
+  .crumbs a { text-decoration: none; }
+  .crumbs a:hover { text-decoration: underline; }
+  .crumbs span { margin: 0 6px; }
+
+  .article h1 { font-size: clamp(26px, 4vw, 34px); font-weight: 900; line-height: 1.45; text-wrap: balance; }
+  .article .lead { margin-top: 16px; color: var(--ink-soft); font-size: 16px; line-height: 1.95; }
+
+  .toc { margin: 32px 0 8px; padding: 20px 24px; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); }
+  .article .toc h2 { font-size: 14px; font-weight: 700; color: var(--ink-soft); margin: 0 0 8px; padding: 0; border: none; line-height: 1.6; }
+  .toc ol { padding-left: 1.4em; font-size: 14.5px; }
+  .toc li { padding: 3px 0; }
+  .toc a { text-decoration: none; color: var(--ink); }
+  .toc a:hover { text-decoration: underline; }
+
+  .article section { padding-top: 44px; scroll-margin-top: 16px; }
+  .article h2 { font-size: 22px; font-weight: 900; line-height: 1.5; padding-left: 14px; border-left: 5px solid var(--ink); margin-bottom: 16px; }
+  .article h3 { font-size: 17px; font-weight: 700; margin: 26px 0 8px; }
+  .article p { font-size: 16px; line-height: 1.95; color: #24365a; margin-top: 14px; }
+  .article section > h2 + p { margin-top: 0; }
+  .article ul { margin: 14px 0 0 1.3em; }
+  .article li { font-size: 16px; line-height: 1.9; color: #24365a; padding: 2px 0; }
+  .article a.inline { color: var(--c-eg); text-underline-offset: 3px; }
+
+  .table-scroll { overflow-x: auto; margin-top: 16px; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); }
+  table.doc { width: 100%; border-collapse: collapse; font-size: 14.5px; min-width: 520px; }
+  table.doc th, table.doc td { text-align: left; padding: 12px 16px; border-bottom: 1px solid var(--line); vertical-align: top; line-height: 1.7; }
+  table.doc tr:last-child th, table.doc tr:last-child td { border-bottom: none; }
+  table.doc thead th { background: #f2f5fa; color: var(--ink-soft); font-weight: 700; white-space: nowrap; }
+  table.doc tbody th { font-weight: 700; white-space: nowrap; background: #fafbfd; width: 9em; }
+  .article ol.clauses { margin: 12px 0 0 1.7em; }
+  .article ol.clauses > li { padding: 3px 0 3px .2em; }
+  .article ol.paren { list-style: none; counter-reset: p; margin: 12px 0 0; }
+  .article ol.paren > li { counter-increment: p; position: relative; padding-left: 2.8em; }
+  .article ol.paren > li::before { content: "(" counter(p) ")"; position: absolute; left: 0; color: var(--ink-soft); font-variant-numeric: tabular-nums; }
+  .enact { margin-top: 36px; padding-top: 16px; border-top: 1px solid var(--line); font-size: 14px; color: var(--muted); }
+  @media (max-width: 720px) {
+    table.doc.stack { min-width: 0; }
+    table.doc.stack thead { display: none; }
+    table.doc.stack, table.doc.stack tbody, table.doc.stack tr, table.doc.stack th, table.doc.stack td { display: block; width: auto; }
+    table.doc.stack tr { padding: 12px 0; border-bottom: 1px solid var(--line); }
+    table.doc.stack tr:last-child { border-bottom: none; }
+    table.doc.stack tbody th { background: none; white-space: normal; border: none; padding: 2px 16px 6px; }
+    table.doc.stack td { border: none; padding: 4px 16px; }
+    table.doc.stack td::before { content: attr(data-label); display: block; font-size: 12px; font-weight: 700; color: var(--muted); margin-bottom: 1px; }
+  }
+  table.doc.narrow { min-width: 0; }
+  table.doc.narrow tbody th { width: 8em; white-space: normal; }
+  @media (max-width: 720px) { table.doc.narrow tbody th { width: 6.5em; } }
+  .zone-dot { display: inline-block; width: 10px; height: 10px; border-radius: 50%; margin-right: 8px; vertical-align: baseline; }
+
+  .callout { margin-top: 20px; padding: 16px 20px; background: #eef3fb; border-left: 4px solid var(--ink); border-radius: 4px; }
+  .callout p { margin: 0; font-size: 15px; line-height: 1.85; }
+  .callout.warn { background: #fff8ec; border-left-color: #d9a441; }
+  .callout.warn p { color: #6a5320; }
+
+  .faq { margin-top: 8px; }
+  .faq details { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); margin-top: 10px; }
+  .faq summary { cursor: pointer; padding: 16px 20px; font-weight: 700; font-size: 16px; line-height: 1.6; list-style: none; display: flex; gap: 12px; }
+  .faq summary::-webkit-details-marker { display: none; }
+  .faq summary::before { content: 'Q'; color: var(--c-eg); font-weight: 900; }
+  .faq details[open] summary { border-bottom: 1px solid var(--line); }
+  .faq .ans { padding: 14px 20px 18px 48px; font-size: 15.5px; line-height: 1.9; color: #24365a; }
+
+  .todo { background: #fff3a3; padding: 1px 6px; border-radius: 3px; font-weight: 700; color: #6b4e00; }
+
+  .cta { margin: 48px 0 0; padding: 24px; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); text-align: center; }
+  .cta p { margin: 0 0 14px; font-size: 15px; }
+  .cta a { display: inline-block; background: var(--ink); color: #fff; text-decoration: none; font-weight: 700; padding: 12px 28px; border-radius: 6px; }
+  .cta a:hover { background: #0e1d38; }
+
+  .disclaimer { margin: 40px auto 0; max-width: 760px; padding: 20px 24px; background: #fff8ec; border: 1px solid #f0dcb6; border-radius: var(--radius); font-size: 13px; color: #6a5320; }
+  .disclaimer strong { display: block; margin-bottom: 4px; }
+
+  footer.site-footer { margin-top: 56px; background: var(--ink); color: #b9c6df; padding: 36px 0 28px; font-size: 13px; }
+  .footer-links { display: flex; flex-wrap: wrap; gap: 8px 24px; margin-bottom: 16px; }
+  .footer-links a { color: #dbe4f5; text-decoration: none; }
+  .footer-links a:hover { text-decoration: underline; }
+  .footer-copy { opacity: .8; font-size: 12px; }
+
+  @media (max-width: 720px) {
+    .article { padding-top: 28px; }
+    .article h2 { font-size: 20px; }
+    .article p, .article li { font-size: 15.5px; }
+    .faq .ans { padding-left: 20px; }
+  }
+
+  .article.wide { max-width: 900px; }
+  .article h1 { text-wrap: balance; }
+  .article small.sub { color: var(--muted); font-size: 12.5px; }
+  .eyebrow { font-size: 13px; font-weight: 700; color: var(--c-eg); letter-spacing: .04em; margin-bottom: 8px; }
+
+  /* 区分チップ */
+  .chip { display: inline-block; font-size: 12px; font-weight: 700; padding: 2px 10px; border-radius: 999px; color: #fff; background: var(--c-n); white-space: nowrap; }
+  .chip.ef { background: var(--c-ef); } .chip.f { background: var(--c-f); } .chip.n { background: var(--c-n); }
+  .chip.g { background: var(--c-g); } .chip.eg { background: var(--c-eg); }
+  .num { font-variant-numeric: tabular-nums; }
+
+  /* 統計バー */
+  .stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(120px, 1fr)); gap: 12px; margin: 24px 0 8px; }
+  .stat { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 14px 16px; }
+  .stat b { display: block; font-size: 24px; font-weight: 900; line-height: 1.3; font-variant-numeric: tabular-nums; }
+  .stat span { font-size: 12px; color: var(--muted); }
+
+  /* フィルター・ページャー */
+  .filters { display: flex; flex-wrap: wrap; gap: 8px; margin: 20px 0 4px; align-items: center; }
+  .filters .lab { font-size: 13px; color: var(--muted); margin-right: 4px; }
+  .filters button, .pager button { font: inherit; font-size: 13.5px; font-weight: 700; padding: 7px 14px; border-radius: 999px; border: 1px solid var(--line); background: var(--surface); color: var(--ink-soft); cursor: pointer; }
+  .filters button:hover, .pager button:hover { border-color: var(--ink-soft); }
+  .filters button[aria-pressed="true"], .pager button[aria-current="true"] { background: var(--ink); color: #fff; border-color: var(--ink); }
+  .pager { display: flex; flex-wrap: wrap; gap: 6px; justify-content: center; margin: 24px 0 0; }
+  .pager button { min-width: 38px; padding: 6px 10px; border-radius: 8px; }
+
+  /* アーカイブの1日分 */
+  .day { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 16px 20px; margin-top: 12px; }
+  .day-head { display: flex; flex-wrap: wrap; gap: 8px 16px; align-items: center; }
+  .day-date { font-weight: 900; font-size: 16px; }
+  .day-score { font-size: 14px; color: var(--ink-soft); display: inline-flex; gap: 6px; align-items: center; }
+  .day-score b { font-size: 18px; font-variant-numeric: tabular-nums; color: var(--ink); }
+  .day p { margin-top: 8px; font-size: 14.5px; line-height: 1.85; color: #24365a; }
+  .day a.more { font-size: 13px; color: var(--c-eg); text-underline-offset: 3px; }
+  .note-small { font-size: 13px; color: var(--muted); margin-top: 16px; line-height: 1.8; }
+
+  /* ブログ一覧 */
+  .post-item { display: block; text-decoration: none; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 20px 22px; margin-top: 14px; }
+  .post-item:hover { border-color: var(--ink-soft); }
+  .post-meta { display: flex; flex-wrap: wrap; gap: 8px 12px; align-items: center; font-size: 13px; color: var(--muted); }
+  .post-title { font-size: 19px; font-weight: 900; line-height: 1.55; margin-top: 8px; color: var(--ink); }
+  .post-excerpt { font-size: 14.5px; color: var(--ink-soft); margin-top: 8px; line-height: 1.85; }
+
+  /* ブログ記事 */
+  .post-label { font-size: 13px; font-weight: 700; color: var(--c-eg); }
+  .summary-box { margin: 24px 0 8px; padding: 18px 22px; background: #eef3fb; border: 1px solid #d5e0f2; border-radius: var(--radius); }
+  .summary-box h2 { font-size: 15px !important; border: none !important; padding: 0 !important; margin: 0 0 8px !important; color: var(--ink-soft); }
+  .summary-box ul { margin: 0 0 0 1.2em; }
+  .summary-box li { font-size: 15.5px; padding: 3px 0; }
+  .tags { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 28px; }
+  .tags span { font-size: 13px; color: var(--ink-soft); background: #eef2f8; padding: 4px 12px; border-radius: 999px; }
+  .sources { margin-top: 36px; padding-top: 16px; border-top: 1px solid var(--line); font-size: 13px; color: var(--muted); line-height: 1.9; }
+  .article table.doc td.r, .article table.doc th.r { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+  .article h3.tblcap { font-size: 15px; margin: 22px 0 6px; color: var(--ink-soft); }
+  .lead-links { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 18px; }
+  .lead-links a { font-size: 14px; font-weight: 700; text-decoration: none; padding: 9px 18px; border-radius: 8px; background: var(--ink); color: #fff; }
+  .lead-links a.sub { background: var(--surface); color: var(--ink); border: 1px solid var(--line); }
+
+  @media (prefers-reduced-motion: reduce) { * { transition: none !important; scroll-behavior: auto !important; } }
+</style>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="inner">
+    <a class="brand" href="/">Fear &amp; Greed Index Japan<small>恐怖と強欲指数</small></a>
+    <nav class="nav" aria-label="メインメニュー">
+      <a href="/">ダッシュボード</a>
+      <a href="/archive">市況アーカイブ</a>
+      <a href="/blog" aria-current="page">ブログ</a>
+      <a href="/guide">投資ガイド</a>
+      <a href="/about">サイトについて</a>
+    </nav>
+  </div>
+</header>
+
+<div class="notice-bar">
+  本サイトは投資判断の助言を目的としたものではありません。投資はご自身の判断と責任でお願いします。
+</div>
+
+<main>
+  <div class="wrap">
+    <article class="article wide">
+      <nav class="crumbs" aria-label="パンくずリスト"><a href="/">ホーム</a><span>&gt;</span><a href="/blog">ブログ</a><span>&gt;</span>J式4シグナル（投資ガイド）</nav>
+<nav class="pn-top" aria-label="前後の記事"><a rel="prev" href="/blog/20261201-safe">‹ 前の記事 12/1（火）</a><a rel="next" href="/blog/20261201">次の記事 12/1（火） ›</a></nav>
+<div class="post-label">投資ガイド ｜ 独自分析 ｜ 2026年12月1日（火）</div>
+<h1>当サイト独自の分析の枠組み「J式4シグナル」<br><span style="font-size:.66em;font-weight:700;color:var(--ink-soft)">恐怖と強欲指数の数字だけでは見えない、4つの角度｜Fear &amp; Greed Index Japan</span></h1>
+<p class="lead">「きょうの恐怖と強欲指数は13」。この数字だけでは、それが長く続いている恐怖なのか、戻り始めの途中なのかは分かりません。毎日指数を記録してきて、運営者のJは、同じ数字でも中身がまったく違う日があることに何度も気づかされました。そこで当サイトでは、指数を4つの角度から点検する独自の枠組み「J式4シグナル」をつくりました。この記事では、4つのシグナルの定義と、これまでの記録を表で公開します。今後の市況ブログでは、毎日この4つのシグナルの状態をお伝えします。</p>
+<p class="note-small">掲載日：2026年12月1日（火）｜指数の基本は<a href="/blog/20261018">恐怖と強欲指数とは？</a>、6つの指標は<a href="/blog/20261101-indicators">6つの指標の読み方</a>で解説しています。</p>
+<div class="summary-box"><h2>この記事のポイント</h2><ul><li>「J式4シグナル」は、<strong>恐怖の長期化・変動性ブレーキ・為替の下支え・日米温度差</strong>の4つです。</li><li>どれも当サイトのデータから毎日計算でき、条件を満たすと「点灯」します。</li><li>11月30日時点では<strong>4つすべてが点灯</strong>。「極度の恐怖」は<strong>27営業日</strong>続き、2018年以降の平均（9.3日）の約2.9倍です。</li><li>シグナルは売買のタイミングを示すものではなく、<strong>指数の中身を点検するための物差し</strong>です。</li></ul></div>
+<section id="s0"><h2>J式4シグナルの一覧</h2>
+<h3 class="tblcap">表1：J式4シグナルの定義（当サイト独自の基準）</h3><div class="table-scroll"><table class="doc"><thead><tr><th>シグナル</th><th>何を見るか</th><th>点灯の条件</th><th>点灯が意味すること</th></tr></thead><tbody><tr><td><strong>① 恐怖の長期化</strong></td><td>「極度の恐怖」が何営業日続いているか</td><td><strong>10営業日以上</strong>連続（2018年以降の平均9.3日を超える）</td><td>一時的な動揺ではなく、恐怖が定着している</td></tr><tr><td><strong>② 変動性ブレーキ</strong></td><td>「変動性」のその日の点数</td><td><strong>10以下</strong></td><td>株価が戻っても、値動きの荒さが指数の回復を止めている</td></tr><tr><td><strong>③ 為替の下支え</strong></td><td>その日の素値に占める「為替（円）」の割合</td><td><strong>40%以上</strong></td><td>株価以外の要因（円安）が指数を支えている</td></tr><tr><td><strong>④ 日米温度差</strong></td><td>日本株の指数−米国株の指数</td><td>差が<strong>±15以上</strong></td><td>日米の市場心理が大きくずれている</td></tr></tbody></table></div>
+<h3 class="tblcap">表2：11月30日終値時点のJ式4シグナル</h3><div class="table-scroll"><table class="doc"><thead><tr><th>J式シグナル</th><th>状態</th><th>いまの値</th><th>ひとこと</th></tr></thead><tbody><tr><td><strong>① 恐怖の長期化</strong></td><td><span class="chip ef">点灯</span></td><td>27営業日連続</td><td>平均の約2.9倍</td></tr><tr><td><strong>② 変動性ブレーキ</strong></td><td><span class="chip ef">点灯</span></td><td>変動性の点数 1</td><td>11月24日から5営業日連続</td></tr><tr><td><strong>③ 為替の下支え</strong></td><td><span class="chip ef">点灯</span></td><td>為替の割合 42%</td><td>11月20日から6営業日連続</td></tr><tr><td><strong>④ 日米温度差</strong></td><td><span class="chip ef">点灯</span></td><td>日本13−米国29＝−16</td><td>第9回（11月27日〜）</td></tr></tbody></table></div>
+<p>11月30日時点では、4つのシグナルがすべて点灯していました。恐怖が長く続き、値動きの荒さが回復を止め、円安が指数を支え、米国だけが先に回復している。指数「13」の中身は、この4つの状態が重なったものです。以下では、それぞれのシグナルの考え方と、これまでの記録を紹介します。</p>
+</section>
+<section id="s1"><h2>① 恐怖の長期化：「極度の恐怖」は何日続いているか</h2>
+<h3 class="tblcap">表3：2026年8月以降の「極度の恐怖」の連続記録（市況アーカイブ。平均は2018年以降の36回の局面の平均9.3日）</h3><div class="table-scroll"><table class="doc narrow"><thead><tr><th>期間</th><th class="r">連続した営業日</th><th class="r">期間中の最低値</th><th class="r">平均との比較</th></tr></thead><tbody><tr><td>8/7〜8/14</td><td class="r"><strong>5日</strong></td><td class="r">13</td><td class="r">0.5倍</td></tr><tr><td>8/20〜8/25</td><td class="r"><strong>4日</strong></td><td class="r">17</td><td class="r">0.4倍</td></tr><tr><td>9/11〜9/15</td><td class="r"><strong>3日</strong></td><td class="r">23</td><td class="r">0.3倍</td></tr><tr><td>10/21〜11/30（継続中）</td><td class="r"><strong>27日</strong></td><td class="r">10</td><td class="r">2.9倍</td></tr></tbody></table></div>
+<svg viewBox="0 0 820 176" width="100%" role="img" aria-label="「極度の恐怖」の連続日数の比較。今回は27営業日と突出" style="max-width:820px;display:block;margin:6px 0 4px"><line x1="154.0" x2="154.0" y1="10" y2="146" stroke="#9aa6b8" stroke-width="1.2"/><text x="140" y="31.0" text-anchor="end" font-size="13" fill="#14284b">8/7〜8/14</text><rect x="154.0" y="17" width="109.3" height="20" rx="3" fill="#1f6fb2" opacity="0.85"/><text x="269.3" y="31.0" text-anchor="start" font-size="12.5" font-weight="700" fill="#1f6fb2">5日</text><text x="140" y="65.0" text-anchor="end" font-size="13" fill="#14284b">8/20〜8/25</text><rect x="154.0" y="51" width="87.4" height="20" rx="3" fill="#1f6fb2" opacity="0.85"/><text x="247.4" y="65.0" text-anchor="start" font-size="12.5" font-weight="700" fill="#1f6fb2">4日</text><text x="140" y="99.0" text-anchor="end" font-size="13" fill="#14284b">9/11〜9/15</text><rect x="154.0" y="85" width="65.6" height="20" rx="3" fill="#1f6fb2" opacity="0.85"/><text x="225.6" y="99.0" text-anchor="start" font-size="12.5" font-weight="700" fill="#1f6fb2">3日</text><text x="140" y="133.0" text-anchor="end" font-size="13" fill="#14284b">10/21〜11/30※</text><rect x="154.0" y="119" width="590.0" height="20" rx="3" fill="#1f6fb2" opacity="0.85"/><text x="738.0" y="133.0" text-anchor="end" font-size="12.5" font-weight="700" fill="#ffffff">27日</text><text x="150" y="168" font-size="11.5" fill="#6b7a94">※は継続中。2018年以降の平均は9.3日</text></svg>
+<p>当サイトの統計データでは、2018年以降、指数が「極度の恐怖」に入った局面は36回あり、1回あたりの平均の長さは9.3営業日でした。8月と9月の局面は3〜5日で終わりましたが、10月21日から始まった今回は11月30日で27営業日と、平均の約2.9倍に達しています。平均を超えて恐怖が続くときは、一時的なショックではなく、市場の心理そのものが冷え込んでいると考えられます。そのため点灯の基準を「10営業日以上」としました。</p>
+</section>
+<section id="s2"><h2>② 変動性ブレーキ：値動きの荒さが回復を止めていないか</h2>
+<h3 class="tblcap">表4：「変動性」のその日の点数と、変動性ブレーキの状態（当サイトのデータ）</h3><div class="table-scroll"><table class="doc narrow"><thead><tr><th>日付</th><th class="r">変動性（その日の点数）</th><th>ブレーキ</th></tr></thead><tbody><tr><td>11/19</td><td class="r"><strong>31</strong></td><td><span class="chip g">消灯</span></td></tr><tr><td>11/20</td><td class="r"><strong>18</strong></td><td><span class="chip g">消灯</span></td></tr><tr><td>11/24</td><td class="r"><strong>6</strong></td><td><span class="chip ef">点灯</span></td></tr><tr><td>11/25</td><td class="r"><strong>2</strong></td><td><span class="chip ef">点灯</span></td></tr><tr><td>11/26</td><td class="r"><strong>5</strong></td><td><span class="chip ef">点灯</span></td></tr><tr><td>11/27</td><td class="r"><strong>2</strong></td><td><span class="chip ef">点灯</span></td></tr><tr><td>11/30</td><td class="r"><strong>1</strong></td><td><span class="chip ef">点灯</span></td></tr></tbody></table></div>
+<p>「変動性」は、日経平均の値動きの大きさを見る指標で、上げでも下げでも、値動きが大きいほど点数が下がります。ウェイトは25%と、6つの指標の中でもっとも大きい指標の一つです。この点数が10以下になると、ほかの指標が改善しても素値が上がりにくくなります。11月24日以降は、日経平均が2,000円を超えて上がった日も含めて点数が1〜6にとどまり、ブレーキがかかり続けています。ブレーキが外れるのは、値動きの大きかった日が20営業日の計算期間から外れていく12月中旬以降になりそうです。</p>
+</section>
+<section id="s3"><h2>③ 為替の下支え：指数を支えているのは株価か、円安か</h2>
+<h3 class="tblcap">表5：その日の素値に占める「為替（円）」の割合（点数×10%÷素値。当サイトのデータから計算）</h3><div class="table-scroll"><table class="doc narrow"><thead><tr><th>日付</th><th class="r">素値に占める為替の割合</th><th>為替の下支え</th></tr></thead><tbody><tr><td>11/19</td><td class="r"><strong>32%</strong></td><td><span class="chip g">消灯</span></td></tr><tr><td>11/20</td><td class="r"><strong>62%</strong></td><td><span class="chip ef">点灯</span></td></tr><tr><td>11/24</td><td class="r"><strong>48%</strong></td><td><span class="chip ef">点灯</span></td></tr><tr><td>11/25</td><td class="r"><strong>62%</strong></td><td><span class="chip ef">点灯</span></td></tr><tr><td>11/26</td><td class="r"><strong>61%</strong></td><td><span class="chip ef">点灯</span></td></tr><tr><td>11/27</td><td class="r"><strong>49%</strong></td><td><span class="chip ef">点灯</span></td></tr><tr><td>11/30</td><td class="r"><strong>42%</strong></td><td><span class="chip ef">点灯</span></td></tr></tbody></table></div>
+<p>「為替（円）」のウェイトは10%ですが、ほかの指標の点数が低いときは、素値に占める割合が大きくなります。40%を超えると、指数の4割以上を円安が支えていることになります。このシグナルが点灯しているときは、指数の数字が株式市場の心理を実際より明るく見せている可能性があります。詳しくは<a href="/blog/20261130-fx">「為替（円）」の指標を読み解く</a>で解説しています。</p>
+</section>
+<section id="s4"><h2>④ 日米温度差：日米の市場心理はずれていないか</h2>
+<h3 class="tblcap">表6：日米温度差シグナルの記録（2026年8月7日以降。市況アーカイブに記録した日米の値から計算）</h3><div class="table-scroll"><table class="doc"><thead><tr><th>回</th><th>期間</th><th>どちらが上か</th><th class="r">営業日数</th><th class="r">最大の差</th></tr></thead><tbody><tr><td>第1回</td><td>8/7〜8/28</td><td>米国が上</td><td class="r">15日</td><td class="r"><strong>52</strong></td></tr><tr><td>第2回</td><td>9/4</td><td>米国が上</td><td class="r">1日</td><td class="r"><strong>16</strong></td></tr><tr><td>第3回</td><td>10/6〜10/9</td><td>日本が上</td><td class="r">4日</td><td class="r"><strong>24</strong></td></tr><tr><td>第4回</td><td>10/14</td><td>日本が上</td><td class="r">1日</td><td class="r"><strong>22</strong></td></tr><tr><td>第5回</td><td>10/16</td><td>日本が上</td><td class="r">1日</td><td class="r"><strong>15</strong></td></tr><tr><td>第6回</td><td>10/26〜10/28</td><td>米国が上</td><td class="r">3日</td><td class="r"><strong>18</strong></td></tr><tr><td>第7回</td><td>11/4</td><td>米国が上</td><td class="r">1日</td><td class="r"><strong>15</strong></td></tr><tr><td>第8回</td><td>11/9〜11/13</td><td>米国が上</td><td class="r">5日</td><td class="r"><strong>28</strong></td></tr><tr><td>第9回</td><td>11/27〜11/30</td><td>米国が上</td><td class="r">2日</td><td class="r"><strong>19</strong></td></tr></tbody></table></div>
+<p>日本株と米国株の指数の差が15以上開いたときに点灯します。8月7日以降の記録では9回点灯し、そのうち6回は米国の指数が日本を上回る形でした。もっとも差が開いたのは8月の第1回で、最大52ポイントの差がありました。日米の指数は計算方法が違うため、ある程度の差は普通です。それでも差が15を超えるときは、日米の市場で投資家の気分が大きく異なっていることを示します。11月27日からの第9回は、米国がエヌビディアのフアン氏のCEO復帰などで先に回復した一方、日本は値動きの荒さが残った結果です。</p>
+</section>
+<section id="s5"><h2>⑤ シグナルの組み合わせで読む</h2>
+<h3 class="tblcap">表7：J式4シグナルの組み合わせと読み方</h3><div class="table-scroll"><table class="doc"><thead><tr><th>組み合わせ</th><th>読み方</th></tr></thead><tbody><tr><td>①恐怖の長期化 ＋ ②変動性ブレーキ</td><td>恐怖が定着し、株価が戻っても指数がついてこない局面。指数の回復は株価より遅れやすい</td></tr><tr><td>①恐怖の長期化 ＋ ③為替の下支え</td><td>株価だけで見た心理は、表示される指数よりさらに冷え込んでいる</td></tr><tr><td>②変動性ブレーキが消灯</td><td>値動きが落ち着き、株価の回復が指数に表れ始めるサイン</td></tr><tr><td>④日米温度差（米国が上）</td><td>日本の回復が遅れている。米国の動きが日本に波及するかを確認</td></tr><tr><td>4つすべて消灯</td><td>指数の数字を、そのまま市場の心理として読みやすい状態</td></tr></tbody></table></div>
+<p>シグナルは、指数の数字の「注意書き」のようなものです。たとえば指数が同じ20でも、4つすべてが消灯している20と、4つすべてが点灯している20では、意味がまったく違います。J式4シグナルは、売買のタイミングを示すものではありません。NISAなどで長期の資産づくりを続ける方が、「いまの数字をどこまで信じてよいか」を確かめるための物差しとして使っていただければと思います。シグナルの基準は、記録を重ねながら検証し、見直す場合は記事でお知らせします。</p>
+</section>
+<section id="operator" style="margin-top:36px"><div style="background:var(--surface);border:1px solid var(--line);border-left:5px solid var(--ink);border-radius:var(--radius);padding:20px 24px"><div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap"><span style="font-weight:900;font-size:16px">運営者のひとこと</span><span style="font-size:12.5px;color:var(--muted)">運営者 J</span></div><p style="margin:10px 0 0;line-height:1.95">毎日指数を記録していると、同じ数字でも「きょうの13」と「先週の13」は違う、と感じることがよくありました。その違いを言葉にしようとして生まれたのが、この4つのシグナルです。</p><p style="margin:10px 0 0;line-height:1.95">あすからの市況ブログでは、毎日このシグナルの状態をお伝えします。消灯していくシグナルが一つずつ増えていくことを、楽しみに記録していきたいと思います。</p><p style="margin:12px 0 0;font-size:12.5px;color:var(--muted)">※運営者の個人的な見方であり、特定の金融商品の売買を勧めるものではありません。</p></div></section>
+<section id="s6"><h2>まとめ</h2><ol class="clauses"><li>「J式4シグナル」は、<strong>恐怖の長期化・変動性ブレーキ・為替の下支え・日米温度差</strong>の4つです。</li><li>11月30日時点では<strong>4つすべてが点灯</strong>。恐怖は27営業日続いています。</li><li>シグナルの組み合わせで、指数の数字の<strong>中身</strong>を読み解けます。</li><li>今後の市況ブログで、<strong>毎日シグナルの状態</strong>をお伝えします。</li></ol></section>
+<div class="sources"><strong>出典：</strong>当サイトの市況アーカイブ（2026年8月7日〜12月1日の記録）／当サイトの恐怖と強欲指数（2026年12月1日更新）／当サイトの統計データ（2018年6月〜2026年11月）。J式4シグナルの定義と基準は当サイト独自のものです。</div>
+<div class="callout warn"><p>本記事は当サイトの算出データに基づく情報提供であり、特定の金融商品の売買を勧誘・推奨するものではありません。J式4シグナルは売買のタイミングを示すものではありません。投資に関する最終判断は、ご自身の責任で行ってください。</p></div>
+<div class="tags"><span>#恐怖と強欲指数</span><span>#J式4シグナル</span><span>#独自分析</span><span>#極度の恐怖</span><span>#変動性</span><span>#為替</span><span>#日米比較</span><span>#指数の読み方</span><span>#投資ガイド</span><span>#Fear &amp; Greed Index Japan</span></div>
+<div class="lead-links"><a href="/">ダッシュボードで最新の指数を見る</a><a class="sub" href="/guide#guide-articles">解説記事の一覧を見る</a></div>
+<nav class="post-nav" aria-label="前後の記事"><a class="pn prev" rel="prev" href="/blog/20261201-safe"><span class="pn-dir">← 前の記事</span><span class="pn-date">2026年12月1日（火）</span><span class="pn-title">「安全資産への選好」の指標を読み解く｜株と国債、どちらが選ばれている？ 長期金利の上昇はなぜ「強欲」寄りになるのか｜Fear & Greed Index Japan</span><span class="pn-sc">日本株 13（極度の恐怖）｜米国株 29（恐怖）</span></a><a class="pn next" rel="next" href="/blog/20261201"><span class="pn-dir">次の記事 →</span><span class="pn-date">2026年12月1日（火）</span><span class="pn-title">米国株の恐怖と強欲指数は25から29へ、日本株は13｜日米差は−16に拡大、7つの内訳で読む米国の回復（12月1日）｜Fear & Greed Index Japan</span><span class="pn-sc">日本株 13（極度の恐怖）｜米国株 29（恐怖）</span></a></nav>
+<p class="pn-back"><a href="/blog">ブログ一覧へ戻る</a></p>
+    </article>
+
+    <div class="disclaimer">
+      <strong>ご利用にあたっての注意</strong>
+      本サイトの情報は、投資家心理を数値化した参考情報であり、特定の金融商品の売買を勧誘・推奨するものではありません。指数は過去のデータに基づく参考値で、将来の値動きを予測・保証するものではありません。掲載データの正確性には努めていますが、遅延・誤り・欠落が生じる場合があります。投資に関する最終判断は、ご自身の責任で行ってください。
+    </div>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-links">
+      <a href="/">ダッシュボード</a>
+      <a href="/archive">市況アーカイブ</a>
+      <a href="/blog">ブログ</a>
+      <a href="/guide">投資ガイド</a>
+      <a href="/about">サイトについて</a>
+      <a href="/terms">利用規約</a>
+      <a href="/privacy">プライバシーポリシー</a>
+      <a href="https://x.com/feargreedjapan" target="_blank" rel="me noopener">公式X（@feargreedjapan）</a>
+    </div>
+    <p class="footer-copy">© 2026 Fear &amp; Greed Index Japan. All rights reserved.<br>「日経225」は株式会社日本経済新聞社の登録商標です。本サイトは同社とは関係ありません。</p>
+  </div>
+</footer>
+
+</body>
+</html>
