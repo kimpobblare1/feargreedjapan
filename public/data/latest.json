@@ -61,7 +61,7 @@
   "stale": false
  },
  "us": {
-  "score": 33,
+  "score": 32,
   "previous_close": 35,
   "previous_1_week": 21,
   "previous_1_month": 19,
@@ -69,7 +69,7 @@
   "indicators": [
    {
     "name": "市場モメンタム",
-    "value": 13
+    "value": 12
    },
    {
     "name": "株価の強さ",
@@ -81,7 +81,7 @@
    },
    {
     "name": "プット／コール",
-    "value": 56
+    "value": 55
    },
    {
     "name": "市場の変動性",
@@ -479,7 +479,7 @@
   {
    "date": "2026-12-02",
    "jp": 19,
-   "us": 33,
+   "us": 32,
    "parts": {
     "momentum": 7,
     "vol": 2,
@@ -490,7 +490,7 @@
    }
   }
  ],
- "hash": "62786225f338b358",
- "updated_at": "2026-12-02T21:09:40+00:00",
- "updated_at_jst": "2026年12月3日 06:09"
+ "hash": "a0fe3ad20f8256a1",
+ "updated_at": "2026-12-02T23:12:20+00:00",
+ "updated_at_jst": "2026年12月3日 08:12"
 }
