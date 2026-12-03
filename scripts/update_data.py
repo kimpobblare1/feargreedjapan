@@ -132,6 +132,15 @@ def fetch_yahoo(symbol, rng="3y"):
                         continue
                     d = datetime.fromtimestamp(t + offset, timezone.utc).strftime("%Y-%m-%d")
                     by_date[d] = float(c)
+                # 当日の日足の終値が空（None）のまま配信されることがあるため、
+                # meta の「最新の取引値」で最後の1日を補う
+                meta = res.get("meta") or {}
+                rmp, rmt = meta.get("regularMarketPrice"), meta.get("regularMarketTime")
+                if rmp and rmt:
+                    d_last = datetime.fromtimestamp(rmt + offset, timezone.utc).strftime("%Y-%m-%d")
+                    if by_date and d_last > max(by_date):
+                        by_date[d_last] = float(rmp)
+                        log("  ↳ %s: %s の日足が空のため、最新の取引値 %.2f で補いました" % (symbol, d_last, float(rmp)))
                 out = sorted(by_date.items())
                 if len(out) < 30:
                     last_err = "データ不足（%d件）" % len(out)
@@ -144,6 +153,46 @@ def fetch_yahoo(symbol, rng="3y"):
                 last_err = str(e)
                 time.sleep(2)
     raise RuntimeError(last_err)
+
+
+NIKKEI_CSV = "https://indexes.nikkei.co.jp/nkave/historical/nikkei_stock_average_daily_jp.csv"
+
+
+def fill_n225_from_nikkei(n225):
+    """Yahoo の日経225が最新日まで届いていないとき、日経公式CSVの終値で新しい日付を補う。
+    失敗しても元のデータをそのまま返す（サイトは止めない）。"""
+    if not n225:
+        return n225
+    try:
+        r = requests.get(NIKKEI_CSV, headers=UA, timeout=20)
+        if r.status_code != 200:
+            log("  （日経公式CSV: HTTP %s。補完はしません）" % r.status_code)
+            return n225
+        text = r.content.decode("cp932", errors="ignore")
+        last = n225[-1][0]
+        add = []
+        for line in text.splitlines()[1:]:
+            cols = [c.strip().strip('"') for c in line.split(",")]
+            if len(cols) < 2:
+                continue
+            m = re.match(r"(\d{4})[/-](\d{1,2})[/-](\d{1,2})$", cols[0])
+            if not m:
+                continue
+            d = "%s-%02d-%02d" % (m.group(1), int(m.group(2)), int(m.group(3)))
+            try:
+                v = float(cols[1].replace(",", ""))
+            except ValueError:
+                continue
+            if d > last:
+                add.append((d, v))
+        if add:
+            add.sort()
+            log("  ↳ 日経225: Yahoo の最新は %s。日経公式CSVで %s を補いました" % (last, ", ".join("%s=%.2f" % a for a in add)))
+            return n225 + add
+        log("  （日経公式CSV: %s より新しい日付はありません）" % last)
+    except Exception as e:  # noqa: BLE001
+        log("  （日経公式CSVの取得に失敗: %s）" % e)
+    return n225
 
 
 def parse_jgb_csv(text, col="10Y"):
@@ -525,6 +574,7 @@ def main():
 
     log("=== 日本株の材料を取得 ===")
     n225 = try_fetch("日経225 (^N225)", fetch_yahoo, "^N225")
+    n225 = fill_n225_from_nikkei(n225)
     if n225:
         log("  ✅ 日経225: %s = %.2f（%d日分）" % (n225[-1][0], n225[-1][1], len(n225)))
     topix = None
