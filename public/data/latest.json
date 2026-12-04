@@ -1,56 +1,56 @@
 {
  "success": true,
  "jp": {
-  "score": 19,
-  "previous_close": 16,
-  "previous_1_week": 12,
+  "score": 23,
+  "previous_close": 19,
+  "previous_1_week": 10,
   "previous_1_month": 20,
-  "as_of": "2026-12-02",
+  "as_of": "2026-12-03",
   "indicators": [
    {
     "name": "市場モメンタム",
-    "value": 6,
-    "raw": -7.24,
-    "median": 10.64,
+    "value": 7,
+    "raw": -5.68,
+    "median": 10.47,
     "low": -14.06,
     "high": 26.06
    },
    {
     "name": "変動性",
     "value": 2,
-    "raw": 41.03,
-    "median": 29.19,
+    "raw": 41.23,
+    "median": 29.24,
     "low": 16.48,
     "high": 42.59
    },
    {
     "name": "株価の強さ",
-    "value": 20,
-    "raw": -2.07,
+    "value": 28,
+    "raw": 0.11,
     "median": 1.87,
     "low": -14.53,
     "high": 12.52
    },
    {
     "name": "短期の過熱感",
-    "value": 38,
-    "raw": 50.07,
-    "median": 52.64,
+    "value": 44,
+    "raw": 53.45,
+    "median": 52.99,
     "low": 25.94,
     "high": 75.1
    },
    {
     "name": "為替（円）",
-    "value": 68,
-    "raw": 1.41,
+    "value": 74,
+    "raw": 1.62,
     "median": 0.67,
     "low": -3.64,
     "high": 4.44
    },
    {
     "name": "安全資産への選好",
-    "value": 16,
-    "raw": -4.19,
+    "value": 23,
+    "raw": -1.24,
     "median": 3.03,
     "low": -21.73,
     "high": 19.17
@@ -99,19 +99,6 @@
   "stale": false
  },
  "history": [
-  {
-   "date": "2026-10-20",
-   "jp": 25,
-   "us": 29,
-   "parts": {
-    "momentum": 0,
-    "vol": 42,
-    "strength": 25,
-    "rsi": 3,
-    "fx": 42,
-    "safe": 22
-   }
-  },
   {
    "date": "2026-10-21",
    "jp": 23,
@@ -488,9 +475,22 @@
     "fx": 76,
     "safe": 21
    }
+  },
+  {
+   "date": "2026-12-03",
+   "jp": 23,
+   "us": 47,
+   "parts": {
+    "momentum": 8,
+    "vol": 1,
+    "strength": 38,
+    "rsi": 52,
+    "fx": 83,
+    "safe": 30
+   }
   }
  ],
- "hash": "aa69cab7ef39944f",
- "updated_at": "2026-12-03T23:47:38+00:00",
- "updated_at_jst": "2026年12月4日 08:47"
+ "hash": "7fb8f2078059f9d9",
+ "updated_at": "2026-12-03T23:59:50+00:00",
+ "updated_at_jst": "2026年12月4日 08:59"
 }
