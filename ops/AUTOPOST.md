@@ -60,6 +60,7 @@
 | 日本銀行 | https://www.boj.or.jp/ （金融政策決定会合・短観・統計） | 金融政策と為替 |
 | 内閣府・総務省・e-Stat | GDP・景気ウォッチャー・CPI など | 景気の裏付け |
 
+- WebFetch は「検索結果に出たURL」しか開けないことがある。開けないときは先に WebSearch でその資料を検索し、結果のリンクを開く。シェル（curl）からは外部サイトに出られない。
 - 一次資料の数字は必ず表にし、出典（資料名・公表日）を書き、「恐怖と強欲指数とどう結びつくか」を本文で説明する。
 - ニュースの数字（日経平均の終値、米国株、先物、為替）も `WebSearch` で確認し、確認できない数字は書かない。報道は2〜5本に絞る。
 
@@ -82,7 +83,7 @@ git commit -m "post: <種類> <日付>" -m "Co-Authored-By: Claude Opus 5.5 <nor
 git pull --rebase origin main && git -c push.negotiate=true push origin main
 ```
 - push 後、`gh api "repos/kimpobblare1/feargreedjapan/actions/runs?per_page=3"` で「Build site」が success になるのを確認する（失敗したら直して再 push）。
-- 1〜2分後に `https://feargreedjapan.com/blog/<DATE_ID>` を WebFetch で開き、公開を確認する（キャッシュで遅れることはある）。
+- 公開の確認は「Build site」の success で十分（サイトのURLは WebFetch で開けないことがある）。
 
 ## 5. 報告（SendUserMessage、韓国語）
 
