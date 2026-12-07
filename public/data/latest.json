@@ -1,57 +1,57 @@
 {
  "success": true,
  "jp": {
-  "score": 23,
-  "previous_close": 22,
-  "previous_1_week": 10,
-  "previous_1_month": 19,
-  "as_of": "2026-12-04",
+  "score": 28,
+  "previous_close": 23,
+  "previous_1_week": 13,
+  "previous_1_month": 20,
+  "as_of": "2026-12-07",
   "indicators": [
    {
     "name": "市場モメンタム",
-    "value": 7,
-    "raw": -8.15,
-    "median": 10.45,
+    "value": 6,
+    "raw": -8.55,
+    "median": 10.28,
     "low": -14.06,
     "high": 26.06
    },
    {
     "name": "変動性",
-    "value": 1,
-    "raw": 41.89,
-    "median": 29.32,
+    "value": 9,
+    "raw": 35.35,
+    "median": 29.36,
     "low": 16.48,
     "high": 42.59
    },
    {
     "name": "株価の強さ",
-    "value": 30,
-    "raw": -1.46,
-    "median": 1.87,
+    "value": 45,
+    "raw": 4.56,
+    "median": 1.9,
     "low": -14.53,
     "high": 12.52
    },
    {
     "name": "短期の過熱感",
-    "value": 42,
-    "raw": 47.54,
+    "value": 37,
+    "raw": 46.47,
     "median": 52.99,
     "low": 25.94,
     "high": 75.1
    },
    {
     "name": "為替（円）",
-    "value": 81,
-    "raw": 2.18,
+    "value": 82,
+    "raw": 1.52,
     "median": 0.67,
     "low": -3.64,
     "high": 4.44
    },
    {
     "name": "安全資産への選好",
-    "value": 26,
-    "raw": -2.26,
-    "median": 3.03,
+    "value": 36,
+    "raw": 3.6,
+    "median": 3.11,
     "low": -21.73,
     "high": 19.17
    }
@@ -99,19 +99,6 @@
   "stale": false
  },
  "history": [
-  {
-   "date": "2026-10-22",
-   "jp": 19,
-   "us": 20,
-   "parts": {
-    "momentum": 0,
-    "vol": 38,
-    "strength": 14,
-    "rsi": 1,
-    "fx": 17,
-    "safe": 12
-   }
-  },
   {
    "date": "2026-10-23",
    "jp": 17,
@@ -488,9 +475,22 @@
     "fx": 91,
     "safe": 26
    }
+  },
+  {
+   "date": "2026-12-07",
+   "jp": 28,
+   "us": 40,
+   "parts": {
+    "momentum": 5,
+    "vol": 24,
+    "strength": 70,
+    "rsi": 27,
+    "fx": 81,
+    "safe": 52
+   }
   }
  ],
- "hash": "6043886dc55ed470",
- "updated_at": "2026-12-06T12:57:18+00:00",
- "updated_at_jst": "2026年12月6日 21:57"
+ "hash": "4c0ee2c489067012",
+ "updated_at": "2026-12-07T07:34:43+00:00",
+ "updated_at_jst": "2026年12月7日 16:34"
 }
