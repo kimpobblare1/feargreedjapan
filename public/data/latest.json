@@ -1,7 +1,7 @@
 {
  "success": true,
  "jp": {
-  "score": 29,
+  "score": 31,
   "previous_close": 28,
   "previous_1_week": 16,
   "previous_1_month": 17,
@@ -10,7 +10,7 @@
    {
     "name": "市場モメンタム",
     "value": 5,
-    "raw": -8.87,
+    "raw": -7.87,
     "median": 10.08,
     "low": -14.06,
     "high": 26.06
@@ -18,39 +18,39 @@
    {
     "name": "変動性",
     "value": 17,
-    "raw": 34.51,
+    "raw": 34.52,
     "median": 29.47,
     "low": 16.48,
     "high": 42.59
    },
    {
     "name": "株価の強さ",
-    "value": 47,
-    "raw": 1.09,
-    "median": 1.9,
+    "value": 50,
+    "raw": 1.98,
+    "median": 1.92,
     "low": -14.53,
     "high": 12.52
    },
    {
     "name": "短期の過熱感",
-    "value": 28,
-    "raw": 45.55,
+    "value": 31,
+    "raw": 47.99,
     "median": 52.99,
     "low": 25.94,
     "high": 75.1
    },
    {
     "name": "為替（円）",
-    "value": 84,
-    "raw": 1.52,
+    "value": 86,
+    "raw": 1.64,
     "median": 0.67,
     "low": -3.64,
     "high": 4.44
    },
    {
     "name": "安全資産への選好",
-    "value": 42,
-    "raw": 1.66,
+    "value": 44,
+    "raw": 2.78,
     "median": 3.11,
     "low": -21.73,
     "high": 19.17
@@ -62,10 +62,10 @@
  },
  "us": {
   "score": 32,
-  "previous_close": 40,
-  "previous_1_week": 30,
+  "previous_close": 32,
+  "previous_1_week": 32,
   "previous_1_month": 24,
-  "as_of": "2026-12-07",
+  "as_of": "2026-12-08",
   "indicators": [
    {
     "name": "市場モメンタム",
@@ -478,19 +478,19 @@
   },
   {
    "date": "2026-12-08",
-   "jp": 29,
+   "jp": 31,
    "us": 32,
    "parts": {
-    "momentum": 5,
+    "momentum": 6,
     "vol": 27,
-    "strength": 44,
-    "rsi": 24,
-    "fx": 81,
-    "safe": 42
+    "strength": 51,
+    "rsi": 33,
+    "fx": 85,
+    "safe": 49
    }
   }
  ],
- "hash": "6fe18c4c0cfabd77",
- "updated_at": "2026-12-08T03:27:31+00:00",
- "updated_at_jst": "2026年12月8日 12:27"
+ "hash": "151a2e5fb4a8ae37",
+ "updated_at": "2026-12-08T10:38:38+00:00",
+ "updated_at_jst": "2026年12月8日 19:38"
 }
