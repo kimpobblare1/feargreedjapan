@@ -1,56 +1,56 @@
 {
  "success": true,
  "jp": {
-  "score": 30,
-  "previous_close": 32,
-  "previous_1_week": 22,
-  "previous_1_month": 10,
-  "as_of": "2026-12-10",
+  "score": 24,
+  "previous_close": 29,
+  "previous_1_week": 23,
+  "previous_1_month": 11,
+  "as_of": "2026-12-11",
   "indicators": [
    {
     "name": "市場モメンタム",
-    "value": 6,
-    "raw": -8.04,
-    "median": 10.0,
+    "value": 5,
+    "raw": -11.42,
+    "median": 9.99,
     "low": -14.06,
     "high": 26.06
    },
    {
     "name": "変動性",
-    "value": 32,
-    "raw": 32.96,
-    "median": 29.77,
+    "value": 31,
+    "raw": 35.47,
+    "median": 29.81,
     "low": 16.48,
     "high": 42.59
    },
    {
     "name": "株価の強さ",
-    "value": 36,
-    "raw": -1.67,
+    "value": 24,
+    "raw": -4.73,
     "median": 1.92,
     "low": -14.53,
     "high": 12.52
    },
    {
     "name": "短期の過熱感",
-    "value": 30,
-    "raw": 47.57,
+    "value": 23,
+    "raw": 40.02,
     "median": 52.56,
     "low": 25.94,
     "high": 75.1
    },
    {
     "name": "為替（円）",
-    "value": 74,
-    "raw": 1.17,
+    "value": 64,
+    "raw": 1.0,
     "median": 0.67,
     "low": -3.64,
     "high": 4.44
    },
    {
     "name": "安全資産への選好",
-    "value": 32,
-    "raw": -2.83,
+    "value": 21,
+    "raw": -6.78,
     "median": 3.11,
     "low": -21.73,
     "high": 19.17
@@ -62,10 +62,10 @@
  },
  "us": {
   "score": 24,
-  "previous_close": 29,
-  "previous_1_week": 42,
-  "previous_1_month": 37,
-  "as_of": "2026-12-10",
+  "previous_close": 24,
+  "previous_1_week": 34,
+  "previous_1_month": 36,
+  "as_of": "2026-12-11",
   "indicators": [
    {
     "name": "市場モメンタム",
@@ -89,7 +89,7 @@
    },
    {
     "name": "ジャンクボンド需要",
-    "value": 6
+    "value": 5
    },
    {
     "name": "安全資産への需要",
@@ -99,19 +99,6 @@
   "stale": false
  },
  "history": [
-  {
-   "date": "2026-10-28",
-   "jp": 17,
-   "us": 34,
-   "parts": {
-    "momentum": 2,
-    "vol": 37,
-    "strength": 17,
-    "rsi": 13,
-    "fx": 42,
-    "safe": 12
-   }
-  },
   {
    "date": "2026-10-29",
    "jp": 19,
@@ -478,19 +465,32 @@
   },
   {
    "date": "2026-12-10",
-   "jp": 30,
+   "jp": 29,
    "us": 24,
    "parts": {
     "momentum": 7,
     "vol": 36,
     "strength": 27,
     "rsi": 33,
-    "fx": 68,
-    "safe": 25
+    "fx": 56,
+    "safe": 23
+   }
+  },
+  {
+   "date": "2026-12-11",
+   "jp": 24,
+   "us": 24,
+   "parts": {
+    "momentum": 2,
+    "vol": 23,
+    "strength": 17,
+    "rsi": 11,
+    "fx": 62,
+    "safe": 14
    }
   }
  ],
- "hash": "369a7a5ef671c9a2",
- "updated_at": "2026-12-10T23:53:46+00:00",
- "updated_at_jst": "2026年12月11日 08:53"
+ "hash": "069cc97ab7e23277",
+ "updated_at": "2026-12-11T07:03:40+00:00",
+ "updated_at_jst": "2026年12月11日 16:03"
 }
