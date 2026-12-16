@@ -1,7 +1,7 @@
 {
  "success": true,
  "jp": {
-  "score": 20,
+  "score": 21,
   "previous_close": 22,
   "previous_1_week": 30,
   "previous_1_month": 15,
@@ -41,8 +41,8 @@
    },
    {
     "name": "為替（円）",
-    "value": 69,
-    "raw": 1.59,
+    "value": 70,
+    "raw": 1.61,
     "median": 0.67,
     "low": -3.64,
     "high": 4.44
@@ -478,19 +478,19 @@
   },
   {
    "date": "2026-12-16",
-   "jp": 20,
+   "jp": 21,
    "us": 22,
    "parts": {
     "momentum": 3,
     "vol": 25,
     "strength": 23,
     "rsi": 17,
-    "fx": 83,
+    "fx": 85,
     "safe": 18
    }
   }
  ],
- "hash": "d4ec7b625b8b1ecd",
- "updated_at": "2026-12-16T06:56:31+00:00",
- "updated_at_jst": "2026年12月16日 15:56"
+ "hash": "07e8f9fa5400a947",
+ "updated_at": "2026-12-16T11:33:48+00:00",
+ "updated_at_jst": "2026年12月16日 20:33"
 }
