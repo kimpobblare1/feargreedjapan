@@ -1,0 +1,470 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="google-site-verification" content="HoU_nbY9is8mGhPZ6eENVWpMUnDZx3JJAhnjUdSYqHg" />
+<title>恐怖と強欲指数 日本23・米国23｜海外勢は日本株を6週連続売り越し、急落の週に5,471億円（12/17）｜Fear &amp; Greed Index Japan</title>
+<meta name="description" content="12月16日終値時点の当サイトの恐怖と強欲指数は23（前日20）。日経平均は一時1,394円安から165円安まで戻しました。指数が終値だけを見るしくみと、けさ財務省が公表した対内証券投資（12月6日〜12日）から、SQ日の急落を含む週に海外投資家が日本株を5,471億円売り越したことを確認し、指数と結びつけて解説します。">
+<link rel="canonical" href="https://feargreedjapan.com/blog/20261217">
+<meta property="og:title" content="恐怖と強欲指数 日本23・米国23｜海外勢は日本株を6週連続売り越し、急落の週に5,471億円（12/17）｜Fear &amp; Greed Index Japan">
+<meta property="og:description" content="12月16日終値時点の当サイトの恐怖と強欲指数は23（前日20）。日経平均は一時1,394円安から165円安まで戻しました。指数が終値だけを見るしくみと、けさ財務省が公表した対内証券投資（12月6日〜12日）から、SQ日の急落を含む週に海外投資家が日本株を5,471億円売り越したことを確認し、指数と結びつけて解説します。">
+<meta property="og:url" content="https://feargreedjapan.com/blog/20261217">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Fear &amp; Greed Index Japan">
+<meta property="og:image" content="https://feargreedjapan.com/thumbnail.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="ja_JP">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@feargreedjapan">
+<meta name="twitter:title" content="恐怖と強欲指数 日本23・米国23｜海外勢は日本株を6週連続売り越し、急落の週に5,471億円（12/17）｜Fear &amp; Greed Index Japan">
+<meta name="twitter:description" content="12月16日終値時点の当サイトの恐怖と強欲指数は23（前日20）。日経平均は一時1,394円安から165円安まで戻しました。指数が終値だけを見るしくみと、けさ財務省が公表した対内証券投資（12月6日〜12日）から、SQ日の急落を含む週に海外投資家が日本株を5,471億円売り越したことを確認し、指数と結びつけて解説します。">
+<meta name="twitter:image" content="https://feargreedjapan.com/thumbnail.png">
+<meta name="theme-color" content="#14284b">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta property="article:published_time" content="2026-12-17">
+<meta property="article:section" content="市況ブログ">
+<style>
+  .sc-asof { font-size: 13px; font-weight: 700; color: var(--ink-soft); margin: 22px 0 8px; letter-spacing: .02em; }
+  .scoreboard { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+  .sc-card { background: var(--surface); border: 1px solid var(--line); border-top: 5px solid var(--zc); border-radius: var(--radius); padding: 18px 22px 16px; }
+  .sc-top { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; }
+  .sc-name { font-weight: 900; font-size: 17px; }
+  .sc-src { font-size: 12px; color: var(--muted); }
+  .sc-main { display: flex; align-items: center; gap: 18px; margin-top: 8px; }
+  .sc-num { font-size: 76px; font-weight: 900; line-height: 1; color: var(--zc); font-variant-numeric: tabular-nums; letter-spacing: -.02em; }
+  .sc-side { display: flex; flex-direction: column; gap: 8px; align-items: flex-start; }
+  .sc-chip { display: inline-block; padding: 4px 16px; border-radius: 999px; background: var(--zc); color: #fff; font-weight: 700; font-size: 16px; white-space: nowrap; }
+  .sc-delta { font-size: 14px; font-weight: 700; white-space: nowrap; }
+  .sc-delta.up { color: var(--c-g); } .sc-delta.down { color: var(--c-ef); } .sc-delta.flat { color: var(--muted); }
+  .sc-bar { position: relative; height: 14px; border-radius: 7px; margin-top: 20px;
+    background: linear-gradient(to right, var(--c-ef) 0 25%, var(--c-f) 25% 45%, var(--c-n) 45% 55%, var(--c-g) 55% 75%, var(--c-eg) 75% 100%); }
+  .sc-pin { position: absolute; top: -7px; width: 5px; height: 28px; background: var(--ink); border-radius: 3px; transform: translateX(-50%); box-shadow: 0 0 0 2px #fff; }
+  .sc-ticks { position: relative; height: 16px; margin-top: 6px; font-size: 11px; color: var(--muted); }
+  .sc-ticks span { position: absolute; transform: translateX(-50%); font-variant-numeric: tabular-nums; }
+  .sc-ticks span:first-child { transform: none; } .sc-ticks span:last-child { transform: translateX(-100%); }
+  .sc-hist { display: flex; flex-wrap: wrap; gap: 6px 18px; margin-top: 12px; padding-top: 12px; border-top: 1px solid var(--line); font-size: 13px; color: var(--ink-soft); }
+  .sc-hist b { font-variant-numeric: tabular-nums; color: var(--ink); font-size: 14px; }
+  .sc-foot { font-size: 13.5px; color: var(--ink-soft); margin: 10px 2px 0; line-height: 1.85; }
+  .sc-foot strong { color: var(--ink); }
+  @media (max-width: 640px) { .scoreboard { grid-template-columns: 1fr; } .sc-num { font-size: 64px; } }
+</style>
+<style>
+  .pn-top { display: flex; justify-content: space-between; gap: 12px; margin: -4px 0 16px; font-size: 13.5px; }
+  .pn-top a { color: var(--c-eg); text-decoration: none; font-weight: 700; padding: 4px 0; }
+  .pn-top a:hover { text-decoration: underline; }
+  .post-nav { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-top: 40px; }
+  .pn { display: flex; flex-direction: column; gap: 5px; padding: 16px 18px; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); text-decoration: none; color: var(--ink); }
+  a.pn:hover { border-color: var(--ink-soft); }
+  .pn.next { text-align: right; }
+  .pn-dir { font-size: 12.5px; font-weight: 700; color: var(--c-eg); }
+  .pn-date { font-size: 13px; color: var(--muted); }
+  .pn-title { font-size: 14.5px; font-weight: 700; line-height: 1.65; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+  .pn-sc { font-size: 13px; color: var(--ink-soft); }
+  .pn.empty { background: transparent; border-style: dashed; }
+  .pn.empty .pn-dir, .pn.empty .pn-title { color: var(--muted); font-weight: 500; }
+  .pn-back { text-align: center; margin-top: 14px; font-size: 14px; }
+  .pn-back a { color: var(--c-eg); text-underline-offset: 3px; }
+  @media (max-width: 640px) { .post-nav { grid-template-columns: 1fr; } .pn.next { text-align: left; } }
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "ホーム",
+      "item": "https://feargreedjapan.com/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "ブログ",
+      "item": "https://feargreedjapan.com/blog"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "12月17日の市況",
+      "item": "https://feargreedjapan.com/blog/20261217"
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "日経平均は一時1,394円安から165円安へ、恐怖と強欲指数は23に上昇｜急落した週に海外勢は日本株を5,471億円売り越し、6週連続（12月17日）｜Fear & Greed Index Japan",
+  "description": "12月16日終値時点の当サイトの恐怖と強欲指数は23（前日20）。日経平均は一時1,394円安から165円安まで戻しました。指数が終値だけを見るしくみと、けさ財務省が公表した対内証券投資（12月6日〜12日）から、SQ日の急落を含む週に海外投資家が日本株を5,471億円売り越したことを確認し、指数と結びつけて解説します。",
+  "datePublished": "2026-12-17",
+  "dateModified": "2026-12-17",
+  "inLanguage": "ja",
+  "mainEntityOfPage": "https://feargreedjapan.com/blog/20261217",
+  "image": "https://feargreedjapan.com/thumbnail.png",
+  "author": {
+    "@type": "Organization",
+    "name": "Fear & Greed Index Japan 運営事務局"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Fear & Greed Index Japan",
+    "url": "https://feargreedjapan.com/"
+  },
+  "keywords": "恐怖と強欲指数, J式4シグナル, J式・株価実力値, 日経平均, 海外投資家, 対内証券投資, 財務省, TOPIX, ソフトバンクグループ, 日銀会合, 円安, 極度の恐怖, 朝の市況, 市況ブログ, Fear & Greed Index Japan"
+}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;900&display=swap" rel="stylesheet">
+
+<!-- ▼ 公開前に、新しいGA4のIDに置き換える（index.html と同じ値） -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-1HCYV3JWGD"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-1HCYV3JWGD');</script>
+<!-- ▼ AdSense（審査と広告表示のためのコード。pub ID は public/ads.txt と同じ） -->
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9496300145102373" crossorigin="anonymous"></script>
+
+<style>
+  :root {
+    --ink: #14284b; --ink-soft: #3a4d70; --paper: #f6f8fb; --surface: #ffffff;
+    --line: #dfe5ee; --muted: #6b7a94;
+    --c-ef: #b3261e; --c-f: #d9822b; --c-n: #8a94a6; --c-g: #3b8f6b; --c-eg: #1f6fb2;
+    --radius: 10px;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+  body {
+    font-family: 'Noto Sans JP','Hiragino Kaku Gothic ProN','Yu Gothic',Meiryo,sans-serif;
+    background: var(--paper); color: var(--ink);
+    line-height: 1.8; font-size: 15px; -webkit-font-smoothing: antialiased;
+  }
+  a { color: inherit; }
+  a:focus-visible, button:focus-visible { outline: 3px solid var(--c-eg); outline-offset: 2px; }
+
+  .site-header { background: var(--ink); color: #fff; }
+  .site-header .inner {
+    max-width: 1080px; margin: 0 auto; padding: 0 24px; height: 60px;
+    display: flex; align-items: center; justify-content: space-between; gap: 24px;
+  }
+  .brand { font-weight: 900; font-size: 18px; letter-spacing: .02em; text-decoration: none; color: #fff; white-space: nowrap; }
+  .brand small { font-weight: 500; font-size: 12px; opacity: .7; margin-left: 10px; }
+  .nav { display: flex; gap: 4px; }
+  .nav a { color: #cdd7ea; text-decoration: none; font-size: 14px; font-weight: 500; padding: 8px 14px; border-radius: 6px; }
+  .nav a:hover { background: rgba(255,255,255,.08); color: #fff; }
+  .nav a[aria-current="page"] { color: #fff; background: rgba(255,255,255,.14); }
+  @media (max-width: 720px) {
+    .site-header .inner { height: auto; padding: 12px 16px; flex-direction: column; align-items: flex-start; gap: 8px; }
+    .brand small { display: none; }
+    .nav { flex-wrap: wrap; }
+    .nav a { padding: 6px 10px; font-size: 13px; }
+  }
+
+  .notice-bar { background: #eaf0f9; border-bottom: 1px solid var(--line); color: var(--ink-soft); font-size: 12.5px; text-align: center; padding: 8px 16px; }
+  .wrap { max-width: 1080px; margin: 0 auto; padding: 0 24px; }
+  @media (max-width: 720px) { .wrap { padding: 0 16px; } }
+
+  /* ── 記事レイアウト ── */
+  .article { max-width: 760px; margin: 0 auto; padding: 40px 0 8px; }
+  .crumbs { font-size: 12.5px; color: var(--muted); margin-bottom: 20px; }
+  .crumbs a { text-decoration: none; }
+  .crumbs a:hover { text-decoration: underline; }
+  .crumbs span { margin: 0 6px; }
+
+  .article h1 { font-size: clamp(26px, 4vw, 34px); font-weight: 900; line-height: 1.45; text-wrap: balance; }
+  .article .lead { margin-top: 16px; color: var(--ink-soft); font-size: 16px; line-height: 1.95; }
+
+  .toc { margin: 32px 0 8px; padding: 20px 24px; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); }
+  .article .toc h2 { font-size: 14px; font-weight: 700; color: var(--ink-soft); margin: 0 0 8px; padding: 0; border: none; line-height: 1.6; }
+  .toc ol { padding-left: 1.4em; font-size: 14.5px; }
+  .toc li { padding: 3px 0; }
+  .toc a { text-decoration: none; color: var(--ink); }
+  .toc a:hover { text-decoration: underline; }
+
+  .article section { padding-top: 44px; scroll-margin-top: 16px; }
+  .article h2 { font-size: 22px; font-weight: 900; line-height: 1.5; padding-left: 14px; border-left: 5px solid var(--ink); margin-bottom: 16px; }
+  .article h3 { font-size: 17px; font-weight: 700; margin: 26px 0 8px; }
+  .article p { font-size: 16px; line-height: 1.95; color: #24365a; margin-top: 14px; }
+  .article section > h2 + p { margin-top: 0; }
+  .article ul { margin: 14px 0 0 1.3em; }
+  .article li { font-size: 16px; line-height: 1.9; color: #24365a; padding: 2px 0; }
+  .article a.inline { color: var(--c-eg); text-underline-offset: 3px; }
+
+  .table-scroll { overflow-x: auto; margin-top: 16px; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); }
+  table.doc { width: 100%; border-collapse: collapse; font-size: 14.5px; min-width: 520px; }
+  table.doc th, table.doc td { text-align: left; padding: 12px 16px; border-bottom: 1px solid var(--line); vertical-align: top; line-height: 1.7; }
+  table.doc tr:last-child th, table.doc tr:last-child td { border-bottom: none; }
+  table.doc thead th { background: #f2f5fa; color: var(--ink-soft); font-weight: 700; white-space: nowrap; }
+  table.doc tbody th { font-weight: 700; white-space: nowrap; background: #fafbfd; width: 9em; }
+  .article ol.clauses { margin: 12px 0 0 1.7em; }
+  .article ol.clauses > li { padding: 3px 0 3px .2em; }
+  .article ol.paren { list-style: none; counter-reset: p; margin: 12px 0 0; }
+  .article ol.paren > li { counter-increment: p; position: relative; padding-left: 2.8em; }
+  .article ol.paren > li::before { content: "(" counter(p) ")"; position: absolute; left: 0; color: var(--ink-soft); font-variant-numeric: tabular-nums; }
+  .enact { margin-top: 36px; padding-top: 16px; border-top: 1px solid var(--line); font-size: 14px; color: var(--muted); }
+  @media (max-width: 720px) {
+    table.doc.stack { min-width: 0; }
+    table.doc.stack thead { display: none; }
+    table.doc.stack, table.doc.stack tbody, table.doc.stack tr, table.doc.stack th, table.doc.stack td { display: block; width: auto; }
+    table.doc.stack tr { padding: 12px 0; border-bottom: 1px solid var(--line); }
+    table.doc.stack tr:last-child { border-bottom: none; }
+    table.doc.stack tbody th { background: none; white-space: normal; border: none; padding: 2px 16px 6px; }
+    table.doc.stack td { border: none; padding: 4px 16px; }
+    table.doc.stack td::before { content: attr(data-label); display: block; font-size: 12px; font-weight: 700; color: var(--muted); margin-bottom: 1px; }
+  }
+  table.doc.narrow { min-width: 0; }
+  table.doc.narrow tbody th { width: 8em; white-space: normal; }
+  @media (max-width: 720px) { table.doc.narrow tbody th { width: 6.5em; } }
+  .zone-dot { display: inline-block; width: 10px; height: 10px; border-radius: 50%; margin-right: 8px; vertical-align: baseline; }
+
+  .callout { margin-top: 20px; padding: 16px 20px; background: #eef3fb; border-left: 4px solid var(--ink); border-radius: 4px; }
+  .callout p { margin: 0; font-size: 15px; line-height: 1.85; }
+  .callout.warn { background: #fff8ec; border-left-color: #d9a441; }
+  .callout.warn p { color: #6a5320; }
+
+  .faq { margin-top: 8px; }
+  .faq details { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); margin-top: 10px; }
+  .faq summary { cursor: pointer; padding: 16px 20px; font-weight: 700; font-size: 16px; line-height: 1.6; list-style: none; display: flex; gap: 12px; }
+  .faq summary::-webkit-details-marker { display: none; }
+  .faq summary::before { content: 'Q'; color: var(--c-eg); font-weight: 900; }
+  .faq details[open] summary { border-bottom: 1px solid var(--line); }
+  .faq .ans { padding: 14px 20px 18px 48px; font-size: 15.5px; line-height: 1.9; color: #24365a; }
+
+  .todo { background: #fff3a3; padding: 1px 6px; border-radius: 3px; font-weight: 700; color: #6b4e00; }
+
+  .cta { margin: 48px 0 0; padding: 24px; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); text-align: center; }
+  .cta p { margin: 0 0 14px; font-size: 15px; }
+  .cta a { display: inline-block; background: var(--ink); color: #fff; text-decoration: none; font-weight: 700; padding: 12px 28px; border-radius: 6px; }
+  .cta a:hover { background: #0e1d38; }
+
+  .disclaimer { margin: 40px auto 0; max-width: 760px; padding: 20px 24px; background: #fff8ec; border: 1px solid #f0dcb6; border-radius: var(--radius); font-size: 13px; color: #6a5320; }
+  .disclaimer strong { display: block; margin-bottom: 4px; }
+
+  footer.site-footer { margin-top: 56px; background: var(--ink); color: #b9c6df; padding: 36px 0 28px; font-size: 13px; }
+  .footer-links { display: flex; flex-wrap: wrap; gap: 8px 24px; margin-bottom: 16px; }
+  .footer-links a { color: #dbe4f5; text-decoration: none; }
+  .footer-links a:hover { text-decoration: underline; }
+  .footer-copy { opacity: .8; font-size: 12px; }
+
+  @media (max-width: 720px) {
+    .article { padding-top: 28px; }
+    .article h2 { font-size: 20px; }
+    .article p, .article li { font-size: 15.5px; }
+    .faq .ans { padding-left: 20px; }
+  }
+
+  .article.wide { max-width: 900px; }
+  .article h1 { text-wrap: balance; }
+  .article small.sub { color: var(--muted); font-size: 12.5px; }
+  .eyebrow { font-size: 13px; font-weight: 700; color: var(--c-eg); letter-spacing: .04em; margin-bottom: 8px; }
+
+  /* 区分チップ */
+  .chip { display: inline-block; font-size: 12px; font-weight: 700; padding: 2px 10px; border-radius: 999px; color: #fff; background: var(--c-n); white-space: nowrap; }
+  .chip.ef { background: var(--c-ef); } .chip.f { background: var(--c-f); } .chip.n { background: var(--c-n); }
+  .chip.g { background: var(--c-g); } .chip.eg { background: var(--c-eg); }
+  .num { font-variant-numeric: tabular-nums; }
+
+  /* 統計バー */
+  .stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(120px, 1fr)); gap: 12px; margin: 24px 0 8px; }
+  .stat { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 14px 16px; }
+  .stat b { display: block; font-size: 24px; font-weight: 900; line-height: 1.3; font-variant-numeric: tabular-nums; }
+  .stat span { font-size: 12px; color: var(--muted); }
+
+  /* フィルター・ページャー */
+  .filters { display: flex; flex-wrap: wrap; gap: 8px; margin: 20px 0 4px; align-items: center; }
+  .filters .lab { font-size: 13px; color: var(--muted); margin-right: 4px; }
+  .filters button, .pager button { font: inherit; font-size: 13.5px; font-weight: 700; padding: 7px 14px; border-radius: 999px; border: 1px solid var(--line); background: var(--surface); color: var(--ink-soft); cursor: pointer; }
+  .filters button:hover, .pager button:hover { border-color: var(--ink-soft); }
+  .filters button[aria-pressed="true"], .pager button[aria-current="true"] { background: var(--ink); color: #fff; border-color: var(--ink); }
+  .pager { display: flex; flex-wrap: wrap; gap: 6px; justify-content: center; margin: 24px 0 0; }
+  .pager button { min-width: 38px; padding: 6px 10px; border-radius: 8px; }
+
+  /* アーカイブの1日分 */
+  .day { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 16px 20px; margin-top: 12px; }
+  .day-head { display: flex; flex-wrap: wrap; gap: 8px 16px; align-items: center; }
+  .day-date { font-weight: 900; font-size: 16px; }
+  .day-score { font-size: 14px; color: var(--ink-soft); display: inline-flex; gap: 6px; align-items: center; }
+  .day-score b { font-size: 18px; font-variant-numeric: tabular-nums; color: var(--ink); }
+  .day p { margin-top: 8px; font-size: 14.5px; line-height: 1.85; color: #24365a; }
+  .day a.more { font-size: 13px; color: var(--c-eg); text-underline-offset: 3px; }
+  .note-small { font-size: 13px; color: var(--muted); margin-top: 16px; line-height: 1.8; }
+
+  /* ブログ一覧 */
+  .post-item { display: block; text-decoration: none; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 20px 22px; margin-top: 14px; }
+  .post-item:hover { border-color: var(--ink-soft); }
+  .post-meta { display: flex; flex-wrap: wrap; gap: 8px 12px; align-items: center; font-size: 13px; color: var(--muted); }
+  .post-title { font-size: 19px; font-weight: 900; line-height: 1.55; margin-top: 8px; color: var(--ink); }
+  .post-excerpt { font-size: 14.5px; color: var(--ink-soft); margin-top: 8px; line-height: 1.85; }
+
+  /* ブログ記事 */
+  .post-label { font-size: 13px; font-weight: 700; color: var(--c-eg); }
+  .summary-box { margin: 24px 0 8px; padding: 18px 22px; background: #eef3fb; border: 1px solid #d5e0f2; border-radius: var(--radius); }
+  .summary-box h2 { font-size: 15px !important; border: none !important; padding: 0 !important; margin: 0 0 8px !important; color: var(--ink-soft); }
+  .summary-box ul { margin: 0 0 0 1.2em; }
+  .summary-box li { font-size: 15.5px; padding: 3px 0; }
+  .tags { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 28px; }
+  .tags span { font-size: 13px; color: var(--ink-soft); background: #eef2f8; padding: 4px 12px; border-radius: 999px; }
+  .sources { margin-top: 36px; padding-top: 16px; border-top: 1px solid var(--line); font-size: 13px; color: var(--muted); line-height: 1.9; }
+  .article table.doc td.r, .article table.doc th.r { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+  .article h3.tblcap { font-size: 15px; margin: 22px 0 6px; color: var(--ink-soft); }
+  .lead-links { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 18px; }
+  .lead-links a { font-size: 14px; font-weight: 700; text-decoration: none; padding: 9px 18px; border-radius: 8px; background: var(--ink); color: #fff; }
+  .lead-links a.sub { background: var(--surface); color: var(--ink); border: 1px solid var(--line); }
+
+  @media (prefers-reduced-motion: reduce) { * { transition: none !important; scroll-behavior: auto !important; } }
+</style>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="inner">
+    <a class="brand" href="/">Fear &amp; Greed Index Japan<small>恐怖と強欲指数</small></a>
+    <nav class="nav" aria-label="メインメニュー">
+      <a href="/">ダッシュボード</a>
+      <a href="/archive">市況アーカイブ</a>
+      <a href="/blog" aria-current="page">ブログ</a>
+      <a href="/guide">投資ガイド</a>
+      <a href="/about">サイトについて</a>
+    </nav>
+  </div>
+</header>
+
+<div class="notice-bar">
+  本サイトは投資判断の助言を目的としたものではありません。投資はご自身の判断と責任でお願いします。
+</div>
+
+<main>
+  <div class="wrap">
+    <article class="article wide">
+      <nav class="crumbs" aria-label="パンくずリスト"><a href="/">ホーム</a><span>&gt;</span><a href="/blog">ブログ</a><span>&gt;</span>12月17日の市況</nav>
+<nav class="pn-top" aria-label="前後の記事"><a rel="prev" href="/blog/20261216">‹ 前の記事 12/16（水）</a><span></span></nav>
+<div class="post-label">市況ブログ ｜ 朝の市況 ｜ 2026年12月17日（木）</div>
+<h1>日経平均は一時1,394円安から165円安へ、恐怖と強欲指数は23に上昇<br><span style="font-size:.66em;font-weight:700;color:var(--ink-soft)">急落した週に海外勢は日本株を5,471億円売り越し、6週連続（12月17日）｜Fear &amp; Greed Index Japan</span></h1>
+<div class="sc-asof">日本株は2026年12月16日（水）の終値時点｜米国株は12月16日の米国市場の終値時点</div>
+<div class="scoreboard">
+<div class="sc-card" style="--zc:var(--c-ef)">
+  <div class="sc-top"><span class="sc-name">日本株</span><span class="sc-src">日経225ほか（当サイト算出）</span></div>
+  <div class="sc-main">
+    <div class="sc-num">23</div>
+    <div class="sc-side"><span class="sc-chip">極度の恐怖</span><span class="sc-delta up">▲ 前日比 +3</span></div>
+  </div>
+  <div class="sc-bar" role="img" aria-label="日本株の指数は23で「極度の恐怖」の区分です（0が極度の恐怖、100が極度の強欲）"><span class="sc-pin" style="left:23%"></span></div>
+  <div class="sc-ticks" aria-hidden="true"><span style="left:0%">0</span><span style="left:25%">25</span><span style="left:45%">45</span><span style="left:55%">55</span><span style="left:75%">75</span><span style="left:100%">100</span></div>
+  <div class="sc-hist"><span>前日 <b>20</b></span><span>1週間前 <b>32</b></span><span>1か月前 <b>17</b></span></div>
+</div>
+<div class="sc-card" style="--zc:var(--c-ef)">
+  <div class="sc-top"><span class="sc-name">米国株</span><span class="sc-src">S&amp;P500基準（CNN Business）</span></div>
+  <div class="sc-main">
+    <div class="sc-num">23</div>
+    <div class="sc-side"><span class="sc-chip">極度の恐怖</span><span class="sc-delta up">▲ 前日比 +1</span></div>
+  </div>
+  <div class="sc-bar" role="img" aria-label="米国株の指数は23で「極度の恐怖」の区分です（0が極度の恐怖、100が極度の強欲）"><span class="sc-pin" style="left:23%"></span></div>
+  <div class="sc-ticks" aria-hidden="true"><span style="left:0%">0</span><span style="left:25%">25</span><span style="left:45%">45</span><span style="left:55%">55</span><span style="left:75%">75</span><span style="left:100%">100</span></div>
+  <div class="sc-hist"><span>前日 <b>22</b></span><span>1週間前 <b>28</b></span><span>1か月前 <b>31</b></span></div>
+</div>
+</div>
+<p class="sc-foot"><strong>日米差（日本−米国）：±0（同水準）</strong>　日本株の指数は20から23に上がりましたが、「極度の恐怖」は4営業日目です。米国株の指数も22から23へ小幅に上がりました。</p>
+<p class="lead">12月16日（水）終値時点の当サイトの日本株の恐怖と強欲指数は<strong>23</strong>で、前日の20から3ポイント上がりました。日経平均は朝方に<strong>1,394円安</strong>まで売られたあと急速に戻し、終値は<strong>−165.10円の58,033.11円</strong>（−0.28%）です。この荒い一日が、指数にはほとんど表れていません。けさはまず、その理由を説明します。後半では、けさ8時50分に財務省が公表したばかりの<strong>対内証券投資</strong>を使います。メジャーSQの急落を含む先週、海外の投資家が日本株を<strong>5,471億円売り越していた</strong>ことが分かりました。</p>
+<p class="note-small">掲載日：2026年12月17日（木）朝｜J式4シグナルの定義は<a href="/blog/20261201-signals">「J式4シグナル」</a>、株価実力値の定義は<a href="/blog/20261206-jitsuryoku">「J式・株価実力値」</a>、先週の個人の動きは<a href="/blog/20261216">きのうの記事（信用買い残）</a>をご覧ください。</p>
+<div class="summary-box"><h2>けさの結論</h2><ul><li>指数は<strong>20→23</strong>。その日だけの元の値（素値）は23.00→<strong>25.00</strong>で、上昇+2.00のうち+0.90は円安の効果です。</li><li>指数は<strong>終値だけ</strong>で計算します。日中の1,394円安は数字に入りません。日経平均は安値から1,229円戻しましたが、プライム市場では<strong>約75%の銘柄が下落</strong>しました。</li><li>財務省の統計では、海外投資家の日本株は<strong>6週連続の売り越し</strong>。先週の5,471億円は、この6週で2番目の大きさです。</li><li>きょうの素値が<strong>約26に届けば、指数は「恐怖」（25以上）に戻ります</strong>。シカゴの日経平均先物は58,855円で、現物の終値より+822円です。</li></ul></div>
+<section id="s0"><h2>けさのJ式4シグナル：全消灯が8営業日連続、①は4日目</h2>
+<h3 class="tblcap">表1：12月16日終値時点のJ式4シグナル（定義は/blog/20261201-signals）</h3><div class="table-scroll"><table class="doc"><thead><tr><th>J式シグナル</th><th>状態</th><th>いまの値</th><th>ひとこと</th></tr></thead><tbody><tr><td><strong>① 恐怖の長期化</strong></td><td><span class="chip g">消灯</span></td><td>指数23（極度の恐怖・4日目）</td><td>10営業日続くと点灯。2018年以降の平均は9.4日</td></tr><tr><td><strong>② 変動性ブレーキ</strong></td><td><span class="chip g">消灯</span></td><td>変動性の点数 27</td><td>25→27と小幅に改善。10以下で点灯</td></tr><tr><td><strong>③ 為替の下支え</strong></td><td><span class="chip g">消灯</span></td><td>為替の割合 34.4%</td><td>前日の33.5%から上昇。境目は40%</td></tr><tr><td><strong>④ 日米温度差</strong></td><td><span class="chip g">消灯</span></td><td>日本23−米国23＝±0</td><td>日米の差はゼロ。点灯すれば第11回</td></tr></tbody></table></div>
+<h3 class="tblcap">表2：J式4シグナルと関連する数字の推移（直近5営業日。為替の割合は最新の再計算後の値）</h3><div class="table-scroll"><table class="doc"><thead><tr><th>シグナル</th><th>12/10（木）</th><th>12/11（金）</th><th>12/14（月）</th><th>12/15（火）</th><th>12/16（水）</th></tr></thead><tbody><tr><td>① 恐怖の長期化</td><td><span class="chip g">消灯</span></td><td><span class="chip g">消灯</span></td><td><span class="chip g">消灯</span></td><td><span class="chip g">消灯</span></td><td><span class="chip g">消灯</span></td></tr><tr><td>② 変動性ブレーキ</td><td><span class="chip g">消灯</span></td><td><span class="chip g">消灯</span></td><td><span class="chip g">消灯</span></td><td><span class="chip g">消灯</span></td><td><span class="chip g">消灯</span></td></tr><tr><td>③ 為替の下支え</td><td><span class="chip g">消灯</span></td><td><span class="chip g">消灯</span></td><td><span class="chip g">消灯</span></td><td><span class="chip g">消灯</span></td><td><span class="chip g">消灯</span></td></tr><tr><td>④ 日米温度差</td><td><span class="chip g">消灯</span></td><td><span class="chip g">消灯</span></td><td><span class="chip g">消灯</span></td><td><span class="chip g">消灯</span></td><td><span class="chip g">消灯</span></td></tr><tr><td>日本株の指数</td><td>29</td><td>24</td><td>22</td><td>20</td><td>23</td></tr><tr><td>米国株の指数</td><td>24</td><td>24</td><td>24</td><td>22</td><td>23</td></tr><tr><td>日米の差</td><td>+5</td><td>±0</td><td>−2</td><td>−2</td><td>±0</td></tr><tr><td>変動性の点数</td><td>36</td><td>23</td><td>22</td><td>25</td><td>27</td></tr><tr><td>為替の割合</td><td>20.3%</td><td>34.9%</td><td>30.4%</td><td>33.5%</td><td>34.4%</td></tr></tbody></table></div>
+<p>4つのシグナルは12月7日から8営業日続けて消灯しています。前日からの変化で目立つのは③です。「為替（円）」の点数は77→86に上がりました。円安がこのままなら、素値が約21.5まで下がると為替の割合は40%に届き、③が点灯します。いまの素値25.00からは約3.5ポイントの距離です。①は、極度の恐怖がこのまま続いた場合、12月24日に10日目を迎えます。</p>
+</section>
+<section id="s1"><h2>① 日中は1,394円安、それでも指数が上がった理由：指数は「終値」だけを見る</h2>
+<h3 class="tblcap">表3：12月16日の素値の変化を指標ごとに分解（点数の変化×ウェイト）</h3><div class="table-scroll"><table class="doc"><thead><tr><th>指標</th><th class="r">12/15</th><th class="r">12/16</th><th class="r">点数の変化</th><th class="r">素値への寄与</th></tr></thead><tbody><tr><td>市場モメンタム</td><td class="r">4</td><td class="r"><strong>3</strong></td><td class="r">−1</td><td class="r"><strong>−0.25</strong></td></tr><tr><td>変動性</td><td class="r">25</td><td class="r"><strong>27</strong></td><td class="r">+2</td><td class="r"><strong>+0.50</strong></td></tr><tr><td>株価の強さ</td><td class="r">23</td><td class="r"><strong>27</strong></td><td class="r">+4</td><td class="r"><strong>+0.60</strong></td></tr><tr><td>短期の過熱感</td><td class="r">18</td><td class="r"><strong>17</strong></td><td class="r">−1</td><td class="r"><strong>−0.15</strong></td></tr><tr><td>為替（円）</td><td class="r">77</td><td class="r"><strong>86</strong></td><td class="r">+9</td><td class="r"><strong>+0.90</strong></td></tr><tr><td>安全資産への選好</td><td class="r">19</td><td class="r"><strong>23</strong></td><td class="r">+4</td><td class="r"><strong>+0.40</strong></td></tr><tr><td><strong>素値</strong></td><td class="r">23.00</td><td class="r"><strong>25.00</strong></td><td class="r">—</td><td class="r"><strong>+2.00</strong></td></tr></tbody></table></div>
+<svg viewBox="0 0 820 244" width="100%" role="img" aria-label="12月15日→16日の素値の変化を6つの指標に分解。為替が最も押し上げ、市場モメンタムと短期の過熱感が押し下げた" style="max-width:820px;display:block;margin:6px 0 4px"><line x1="450.0" x2="450.0" y1="10" y2="214" stroke="#9aa6b8" stroke-width="1.2"/><text x="140" y="31.0" text-anchor="end" font-size="13" fill="#14284b">市場モメンタム</text><rect x="368.3" y="17" width="81.7" height="20" rx="3" fill="#b3261e" opacity="0.85"/><text x="362.3" y="31.0" text-anchor="end" font-size="12.5" font-weight="700" fill="#b3261e">−0.25pt</text><text x="140" y="65.0" text-anchor="end" font-size="13" fill="#14284b">変動性</text><rect x="450.0" y="51" width="163.3" height="20" rx="3" fill="#1f6fb2" opacity="0.85"/><text x="619.3" y="65.0" text-anchor="start" font-size="12.5" font-weight="700" fill="#1f6fb2">+0.50pt</text><text x="140" y="99.0" text-anchor="end" font-size="13" fill="#14284b">株価の強さ</text><rect x="450.0" y="85" width="196.0" height="20" rx="3" fill="#1f6fb2" opacity="0.85"/><text x="652.0" y="99.0" text-anchor="start" font-size="12.5" font-weight="700" fill="#1f6fb2">+0.60pt</text><text x="140" y="133.0" text-anchor="end" font-size="13" fill="#14284b">短期の過熱感</text><rect x="401.0" y="119" width="49.0" height="20" rx="3" fill="#b3261e" opacity="0.85"/><text x="395.0" y="133.0" text-anchor="end" font-size="12.5" font-weight="700" fill="#b3261e">−0.15pt</text><text x="140" y="167.0" text-anchor="end" font-size="13" fill="#14284b">為替（円）</text><rect x="450.0" y="153" width="294.0" height="20" rx="3" fill="#1f6fb2" opacity="0.85"/><text x="738.0" y="167.0" text-anchor="end" font-size="12.5" font-weight="700" fill="#ffffff">+0.90pt</text><text x="140" y="201.0" text-anchor="end" font-size="13" fill="#14284b">安全資産への選好</text><rect x="450.0" y="187" width="130.7" height="20" rx="3" fill="#1f6fb2" opacity="0.85"/><text x="586.7" y="201.0" text-anchor="start" font-size="12.5" font-weight="700" fill="#1f6fb2">+0.40pt</text><text x="150" y="236" font-size="11.5" fill="#6b7a94">青＝「強欲」の方向に押し上げ／赤＝「恐怖」の方向に押し下げ</text></svg>
+<p>素値の上昇+2.00のうち、いちばん大きいのは為替の+0.90です。全体の約45%にあたります。ドル円は東京時間の夕方に162.02円と、162円台に乗りました。株の勢いを測る「市場モメンタム」（4→3）と「短期の過熱感」（18→17）は下がっています。</p>
+<p>当サイトの6つの指標は、すべて<strong>その日の終値</strong>で計算しています。途中でどれだけ下げても、引けまでに戻れば点数には残りません。これは弱点でもあり、長所でもあります。日中の恐怖を見落とす一方で、一時的な値動きに振り回されずに済むからです。では、もし安値のまま終わっていたらどうなったでしょうか。「株価の強さ」の材料になる20営業日の騰落率で比べます。</p>
+<h3 class="tblcap">表4：もし別の値段で終わっていたら（比べる相手は11月17日の58,860.43円。当サイトの試算）</h3><div class="table-scroll"><table class="doc"><thead><tr><th>12月16日の日経平均</th><th class="r">水準</th><th class="r">前日比</th><th class="r">11/17と比べた20日騰落率</th><th>前日（−2.45%）と比べて</th></tr></thead><tbody><tr><td>始値</td><td class="r">57,486.67円</td><td class="r">−711.54円</td><td class="r">−2.33%</td><td>改善</td></tr><tr><td>安値（9時10分ごろ）</td><td class="r">56,803.63円</td><td class="r">−1,394.58円</td><td class="r"><strong>−3.49%</strong></td><td>悪化</td></tr><tr><td>高値（14時17分ごろ）</td><td class="r">58,375.63円</td><td class="r">+177.42円</td><td class="r">−0.82%</td><td>改善</td></tr><tr><td><strong>終値</strong></td><td class="r"><strong>58,033.11円</strong></td><td class="r"><strong>−165.10円</strong></td><td class="r"><strong>−1.41%</strong></td><td>改善</td></tr></tbody></table></div>
+<p>安値のまま終わっていれば、20日騰落率は−3.49%と前日より悪化し、「株価の強さ」は上がらなかったはずです。実際は−1.41%に縮み、点数は23→27に上がりました。ただし、比べる相手が11月16日の59,662円から17日の58,860円へ約802円下がった助けもあります。株価が下がったのに騰落率が良くなったのは、このためです。</p>
+<p>「変動性」が25→27に上がったのも、終値で見るしくみが関係します。計算から外れた11月17日の騰落率は−1.34%、新しく入った16日は−0.28%でした。終値どうしでは、16日は「静かな日」に数えられています。</p>
+<h3 class="tblcap">表5：指数が3ポイント上がった理由（表示される指数は直近3営業日の平均）</h3><div class="table-scroll"><table class="doc"><thead><tr><th>日付</th><th class="r">その日の素値</th><th>12/15の指数に使う</th><th>12/16の指数に使う</th><th class="r">表示された指数</th></tr></thead><tbody><tr><td>12/11（金）</td><td class="r">18.05</td><td>○</td><td>—</td><td class="r">24</td></tr><tr><td>12/14（月）</td><td class="r">20.40</td><td>○</td><td>○</td><td class="r">22</td></tr><tr><td>12/15（火）</td><td class="r">23.00</td><td>○</td><td>○</td><td class="r">20</td></tr><tr><td>12/16（水）</td><td class="r">25.00</td><td>—</td><td>○</td><td class="r">23</td></tr><tr><td><strong>3日平均</strong></td><td class="r">—</td><td><strong>20.48</strong></td><td><strong>22.80</strong></td><td class="r">—</td></tr></tbody></table></div>
+<p>表示される指数は3日分の素値の平均です。今回は、SQ日に急落した12月11日の低い素値（18.05）が外れ、代わりに25.00が入りました。16日の素値の上昇は+2.00だけですが、外れた値が低かったため、指数は3ポイント動いています。</p>
+<svg viewBox="0 0 820 226" width="100%" role="img" aria-label="12月16日の6つの指標の点数（0〜100）。為替（円）86だけが高く、ほかの5つは27以下" style="max-width:820px;display:block;margin:6px 0 4px"><line x1="150.0" x2="150.0" y1="18" y2="214" stroke="#dfe5ee" stroke-dasharray="3 3"/><text x="150.0" y="14" text-anchor="middle" font-size="10.5" fill="#6b7a94">0</text><line x1="305.0" x2="305.0" y1="18" y2="214" stroke="#dfe5ee" stroke-dasharray="3 3"/><text x="305.0" y="14" text-anchor="middle" font-size="10.5" fill="#6b7a94">25</text><line x1="429.0" x2="429.0" y1="18" y2="214" stroke="#dfe5ee" stroke-dasharray="3 3"/><text x="429.0" y="14" text-anchor="middle" font-size="10.5" fill="#6b7a94">45</text><line x1="491.0" x2="491.0" y1="18" y2="214" stroke="#dfe5ee" stroke-dasharray="3 3"/><text x="491.0" y="14" text-anchor="middle" font-size="10.5" fill="#6b7a94">55</text><line x1="615.0" x2="615.0" y1="18" y2="214" stroke="#dfe5ee" stroke-dasharray="3 3"/><text x="615.0" y="14" text-anchor="middle" font-size="10.5" fill="#6b7a94">75</text><line x1="770.0" x2="770.0" y1="18" y2="214" stroke="#dfe5ee" stroke-dasharray="3 3"/><text x="770.0" y="14" text-anchor="middle" font-size="10.5" fill="#6b7a94">100</text><text x="140" y="42.0" text-anchor="end" font-size="13" fill="#14284b">市場モメンタム</text><rect x="150" y="29" width="620" height="18" rx="3" fill="#eef2f7"/><rect x="150" y="29" width="18.6" height="18" rx="3" fill="#b3261e" opacity="0.9"/><text x="174.6" y="42.0" font-size="12.5" font-weight="700" fill="#b3261e">3</text><text x="140" y="74.0" text-anchor="end" font-size="13" fill="#14284b">変動性</text><rect x="150" y="61" width="620" height="18" rx="3" fill="#eef2f7"/><rect x="150" y="61" width="167.4" height="18" rx="3" fill="#d9822b" opacity="0.9"/><text x="323.4" y="74.0" font-size="12.5" font-weight="700" fill="#d9822b">27</text><text x="140" y="106.0" text-anchor="end" font-size="13" fill="#14284b">株価の強さ</text><rect x="150" y="93" width="620" height="18" rx="3" fill="#eef2f7"/><rect x="150" y="93" width="167.4" height="18" rx="3" fill="#d9822b" opacity="0.9"/><text x="323.4" y="106.0" font-size="12.5" font-weight="700" fill="#d9822b">27</text><text x="140" y="138.0" text-anchor="end" font-size="13" fill="#14284b">短期の過熱感</text><rect x="150" y="125" width="620" height="18" rx="3" fill="#eef2f7"/><rect x="150" y="125" width="105.4" height="18" rx="3" fill="#b3261e" opacity="0.9"/><text x="261.4" y="138.0" font-size="12.5" font-weight="700" fill="#b3261e">17</text><text x="140" y="170.0" text-anchor="end" font-size="13" fill="#14284b">為替（円）</text><rect x="150" y="157" width="620" height="18" rx="3" fill="#eef2f7"/><rect x="150" y="157" width="533.2" height="18" rx="3" fill="#1f6fb2" opacity="0.9"/><text x="689.2" y="170.0" font-size="12.5" font-weight="700" fill="#1f6fb2">86</text><text x="140" y="202.0" text-anchor="end" font-size="13" fill="#14284b">安全資産への選好</text><rect x="150" y="189" width="620" height="18" rx="3" fill="#eef2f7"/><rect x="150" y="189" width="142.6" height="18" rx="3" fill="#b3261e" opacity="0.9"/><text x="298.6" y="202.0" font-size="12.5" font-weight="700" fill="#b3261e">23</text></svg>
+</section>
+<section id="s2"><h2>② 12月16日の東京市場：2銘柄が支え、4分の3の銘柄は下落</h2>
+<h3 class="tblcap">表6：12月16日の東京市場と先物（報道で確認した値。割合と差は当サイトの計算）</h3><div class="table-scroll"><table class="doc"><thead><tr><th></th><th class="r">12/16の値</th><th>メモ</th></tr></thead><tbody><tr><td>日経平均の終値</td><td class="r"><strong>58,033.11円</strong></td><td>前日比−165.10円（−0.28%）</td></tr><tr><td>安値から終値までの戻り</td><td class="r">+1,229.48円</td><td>下げ幅1,394円の約88%を取り戻した</td></tr><tr><td>TOPIX</td><td class="r">3,748.34</td><td>−37.50（<strong>−0.99%</strong>）。日経平均より下げが大きい</td></tr><tr><td>プライム市場の騰落</td><td class="r">上昇22.1%・下落75.2%</td><td>銘柄数の割合。下落が上昇の3倍以上</td></tr><tr><td>プライム市場の売買代金</td><td class="r">7.90兆円</td><td>前日の6.77兆円から増加</td></tr><tr><td>上昇に効いた2銘柄</td><td class="r">+355円</td><td>ソフトバンクグループと東京エレクトロン</td></tr><tr><td>新発10年国債利回り</td><td class="r">2.555%</td><td>前日比−0.015%ポイント</td></tr><tr><td>シカゴ日経平均先物（清算値）</td><td class="r"><strong>58,855円</strong></td><td>大阪の日中終値より+695円</td></tr></tbody></table></div>
+<svg viewBox="0 0 820 244" width="100%" role="img" aria-label="12月16日の日経平均への寄与額。ソフトバンクグループと東京エレクトロンが押し上げ、ファーストリテイリングが押し下げた" style="max-width:820px;display:block;margin:6px 0 4px"><line x1="450.0" x2="450.0" y1="10" y2="214" stroke="#9aa6b8" stroke-width="1.2"/><text x="140" y="31.0" text-anchor="end" font-size="13" fill="#14284b">ソフトバンクG</text><rect x="450.0" y="17" width="294.0" height="20" rx="3" fill="#1f6fb2" opacity="0.85"/><text x="738.0" y="31.0" text-anchor="end" font-size="12.5" font-weight="700" fill="#ffffff">+206円</text><text x="140" y="65.0" text-anchor="end" font-size="13" fill="#14284b">東京エレクトロン</text><rect x="450.0" y="51" width="213.4" height="20" rx="3" fill="#1f6fb2" opacity="0.85"/><text x="669.4" y="65.0" text-anchor="start" font-size="12.5" font-weight="700" fill="#1f6fb2">+149円</text><text x="140" y="99.0" text-anchor="end" font-size="13" fill="#14284b">TDK</text><rect x="450.0" y="85" width="38.0" height="20" rx="3" fill="#1f6fb2" opacity="0.85"/><text x="494.0" y="99.0" text-anchor="start" font-size="12.5" font-weight="700" fill="#1f6fb2">+27円</text><text x="140" y="133.0" text-anchor="end" font-size="13" fill="#14284b">イビデン</text><rect x="409.9" y="119" width="40.1" height="20" rx="3" fill="#b3261e" opacity="0.85"/><text x="403.9" y="133.0" text-anchor="end" font-size="12.5" font-weight="700" fill="#b3261e">−28円</text><text x="140" y="167.0" text-anchor="end" font-size="13" fill="#14284b">コナミG</text><rect x="400.8" y="153" width="49.2" height="20" rx="3" fill="#b3261e" opacity="0.85"/><text x="394.8" y="167.0" text-anchor="end" font-size="12.5" font-weight="700" fill="#b3261e">−34円</text><text x="140" y="201.0" text-anchor="end" font-size="13" fill="#14284b">ファーストリテイリング</text><rect x="290.3" y="187" width="159.7" height="20" rx="3" fill="#b3261e" opacity="0.85"/><text x="284.3" y="201.0" text-anchor="end" font-size="12.5" font-weight="700" fill="#b3261e">−112円</text><text x="150" y="236" font-size="11.5" fill="#6b7a94">青＝日経平均を押し上げ／赤＝押し下げ（上位と下位の3銘柄ずつ）</text></svg>
+<p>前日の米国株安を受けて、朝方は1,394円安まで売られました。その後、米国の株価指数先物が下げ渋り、後場は半導体やAI関連の一角に買いが入って、一時は前日比プラスになる場面もありました。7.2%上がったソフトバンクグループと東京エレクトロンの2銘柄だけで、日経平均を約355円押し上げています。この2銘柄がなければ、単純計算で約520円安でした。</p>
+<p>市場全体を広く映すTOPIXは−0.99%で、日経平均の−0.28%より弱い結果です。業種では空運（+2.10%）と非鉄金属（+1.22%）が上がり、医薬品（−2.96%）と輸送用機器（−2.82%）が大きく下がりました。輸送用機器は、ふつうなら円安が追い風になる業種です。円安でも買われなかった点に、買い手の慎重さが出ています。「日経平均が戻した」という見出しほど、中身は明るくありません。</p>
+</section>
+<section id="s3"><h2>③ 一次資料：財務省の対内証券投資　急落の週、海外勢は5,471億円の売り越し</h2>
+<p>財務省は毎週木曜日の朝、「対外及び対内証券売買契約等の状況」を公表しています。海外の投資家が日本の株や債券をどれだけ買い、どれだけ売ったかを、主な金融機関の報告から集計したものです。けさ出た最新分は<strong>12月6日〜12日</strong>の週です。日経平均が2,249円下げた11日（メジャーSQの日）を含みます。</p>
+<h3 class="tblcap">表7：海外投資家の売買と恐怖と強欲指数（億円、＋買い越し／−売り越し。財務省「対外及び対内証券売買契約等の状況（週次・指定報告機関ベース）」2026年12月17日公表。11/1〜11/7だけは12月10日公表分の値）</h3><div class="table-scroll"><table class="doc"><thead><tr><th>期間</th><th class="r">海外→日本株</th><th class="r">海外→日本の中長期債</th><th class="r">日本→海外株</th><th class="r">JPX 海外投資家（現物）</th><th class="r">日経平均の週間騰落率</th><th>当サイトの指数の週平均</th></tr></thead><tbody><tr><td>11/1〜11/7</td><td class="r"><strong>−1,023</strong></td><td class="r">+13,700</td><td class="r">−6,575</td><td class="r">−714</td><td class="r">—</td><td>18.7 <span class="chip ef">極度の恐怖</span></td></tr><tr><td>11/8〜11/14</td><td class="r"><strong>−2,380</strong></td><td class="r">+6,501</td><td class="r">+3,631</td><td class="r">−3,124</td><td class="r">+6.5%</td><td>12.4 <span class="chip ef">極度の恐怖</span></td></tr><tr><td>11/15〜11/21</td><td class="r"><strong>−5,707</strong></td><td class="r">+2,152</td><td class="r">−3,664</td><td class="r">−9,188</td><td class="r">−7.7%</td><td>16.4 <span class="chip ef">極度の恐怖</span></td></tr><tr><td>11/22〜11/28</td><td class="r"><strong>−4,670</strong></td><td class="r">+1,302</td><td class="r">+2,405</td><td class="r">−3,948</td><td class="r">+4.0%</td><td>11.5 <span class="chip ef">極度の恐怖</span></td></tr><tr><td>11/29〜12/5</td><td class="r"><strong>−2,678</strong></td><td class="r">+19,403</td><td class="r">+6,825</td><td class="r">−5,957</td><td class="r">+2.1%</td><td>18.6 <span class="chip ef">極度の恐怖</span></td></tr><tr><td>12/6〜12/12</td><td class="r"><strong>−5,471</strong></td><td class="r">+7,280</td><td class="r">+7,939</td><td class="r">きょう公表</td><td class="r">−4.0%</td><td>28.6 <span class="chip f">恐怖</span></td></tr><tr><td><strong>6週の合計</strong></td><td class="r"><strong>−21,929</strong></td><td class="r"><strong>+50,338</strong></td><td class="r">+10,561</td><td class="r">—</td><td class="r">—</td><td>—</td></tr></tbody></table></div>
+<svg viewBox="0 0 820 244" width="100%" role="img" aria-label="海外投資家の日本株の売買差額（億円）。6週すべて売り越しで、合計2兆1,929億円" style="max-width:820px;display:block;margin:6px 0 4px"><line x1="450.0" x2="450.0" y1="10" y2="214" stroke="#9aa6b8" stroke-width="1.2"/><text x="140" y="31.0" text-anchor="end" font-size="13" fill="#14284b">11/1〜11/7</text><rect x="397.3" y="17" width="52.7" height="20" rx="3" fill="#b3261e" opacity="0.85"/><text x="391.3" y="31.0" text-anchor="end" font-size="12.5" font-weight="700" fill="#b3261e">−1023億円</text><text x="140" y="65.0" text-anchor="end" font-size="13" fill="#14284b">11/8〜11/14</text><rect x="327.4" y="51" width="122.6" height="20" rx="3" fill="#b3261e" opacity="0.85"/><text x="321.4" y="65.0" text-anchor="end" font-size="12.5" font-weight="700" fill="#b3261e">−2380億円</text><text x="140" y="99.0" text-anchor="end" font-size="13" fill="#14284b">11/15〜11/21</text><rect x="156.0" y="85" width="294.0" height="20" rx="3" fill="#b3261e" opacity="0.85"/><text x="162.0" y="99.0" text-anchor="start" font-size="12.5" font-weight="700" fill="#ffffff">−5707億円</text><text x="140" y="133.0" text-anchor="end" font-size="13" fill="#14284b">11/22〜11/28</text><rect x="209.4" y="119" width="240.6" height="20" rx="3" fill="#b3261e" opacity="0.85"/><text x="215.4" y="133.0" text-anchor="start" font-size="12.5" font-weight="700" fill="#ffffff">−4670億円</text><text x="140" y="167.0" text-anchor="end" font-size="13" fill="#14284b">11/29〜12/5</text><rect x="312.0" y="153" width="138.0" height="20" rx="3" fill="#b3261e" opacity="0.85"/><text x="306.0" y="167.0" text-anchor="end" font-size="12.5" font-weight="700" fill="#b3261e">−2678億円</text><text x="140" y="201.0" text-anchor="end" font-size="13" fill="#14284b">12/6〜12/12</text><rect x="168.2" y="187" width="281.8" height="20" rx="3" fill="#b3261e" opacity="0.85"/><text x="174.2" y="201.0" text-anchor="start" font-size="12.5" font-weight="700" fill="#ffffff">−5471億円</text><text x="150" y="236" font-size="11.5" fill="#6b7a94">青＝買い越し／赤＝売り越し（財務省の統計をもとに当サイトが作成）</text></svg>
+<p>海外投資家の日本株は<strong>−5,471億円</strong>でした。前の週（−2,678億円、修正後）の約2.0倍で、6週連続の売り越しです。合計は約2兆1,929億円になりました。売り越しが最も大きかったのは、20日に3,007円安となった11月15日〜21日の週（−5,707億円）で、先週はそれに次ぐ大きさです。日経平均が大きく下げた2つの週が、売り越し額の上位2つに並びました。ただし、日経平均が+4.0%上がった11月22日〜28日の週も−4,670億円でした。<strong>株が上がっても下がっても売り越しが続き、下げた週に特に膨らむ</strong>、というのが正確な読み方です。</p>
+<h3 class="tblcap">表8：売り越しの中身（財務省の公表値から当サイトが計算。11/29〜12/5は修正値）</h3><div class="table-scroll"><table class="doc"><thead><tr><th>海外投資家の日本株</th><th class="r">11/29〜12/5</th><th class="r">12/6〜12/12</th><th class="r">変化</th></tr></thead><tbody><tr><td>買い（取得）</td><td class="r">44兆5,926億円</td><td class="r"><strong>34兆3,818億円</strong></td><td class="r">−22.9%</td></tr><tr><td>売り（処分）</td><td class="r">44兆8,604億円</td><td class="r"><strong>34兆9,289億円</strong></td><td class="r">−22.1%</td></tr><tr><td>差し引き</td><td class="r">−2,678億円</td><td class="r"><strong>−5,471億円</strong></td><td class="r">−2,793億円</td></tr><tr><td>売買の合計に占める差し引きの割合</td><td class="r">0.30%</td><td class="r"><strong>0.79%</strong></td><td class="r">—</td></tr></tbody></table></div>
+<p>ここで、差し引きだけでなく中身も見てみます。先週は売りが増えたわけではありません。<strong>売りも買いも2割以上減り、買いのほうが少し多く減った</strong>ために、差が広がりました。売り越し額は売買の合計の0.79%にすぎません。「海外勢が日本株を投げ売りした」というより、「買い手が手を引いた」と読むほうが、数字に合っています。</p>
+<p>一方で、日本の中長期債は+7,280億円と6週連続の買い越しです。海外勢は日本から完全に離れたのではなく、株を減らし、利回りの上がった国債を買っています。また、日本から海外の株へは+7,939億円と、この6週で最も大きな買い越しでした。海外の株を買うには、円を外貨に替えることが多いため、こうした流れは円安の材料の一つになります。当サイトの「為替（円）」が86と高い背景とも合う動きです。</p>
+</section>
+<section id="s4"><h2>④ 海外勢×個人×恐怖と強欲指数：先週、売ったのは誰で、買ったのは誰か</h2>
+<p>きのうの記事では、JPXの信用取引現在高から、個人が中心の信用買い残が先週1,634億円増えたことを確認しました。けさの財務省の数字を重ねると、先週の構図が見えてきます。</p>
+<h3 class="tblcap">表9：先週のお金の流れと、当サイトの指数の指標との関係（つながりは一般的な考え方で、必ずそうなるわけではありません）</h3><div class="table-scroll"><table class="doc"><thead><tr><th>だれが</th><th>先週の動き</th><th>資料</th><th>指数とのつながり</th><th>これから見る点</th></tr></thead><tbody><tr><td>海外投資家</td><td><strong>日本株を5,471億円売り越し</strong></td><td>財務省（12/6〜12/12）</td><td>市場モメンタム 3・株価の強さ 27</td><td>買いが戻り、売り越しが縮むか</td></tr><tr><td>信用で買う個人</td><td><strong>買い残が1,634億円増</strong></td><td>JPX 信用取引現在高（12/11申込み）</td><td>短期の過熱感 17・変動性 27</td><td>戻ったところで売りが出るか</td></tr><tr><td>海外の債券投資家</td><td>中長期債を7,280億円買い越し</td><td>財務省（同上）</td><td>安全資産への選好 23</td><td>日銀会合のあとも続くか</td></tr><tr><td>日本の投資家（海外株）</td><td>海外株を7,939億円買い越し</td><td>財務省（同上）</td><td>為替（円） 86</td><td>円安の支えが続くか</td></tr></tbody></table></div>
+<p>株の値段を左右しやすい海外勢が売り越し、借りたお金で買う個人がその一部を受け止めた、という形です。海外勢の売買は金額が大きく、長い流れを作りやすいとされます。反対に信用の買いには期限があり、いずれ売りに変わります。<strong>買い手の顔ぶれだけを見ると、底固いとはまだ言いにくい</strong>、というのが当サイトの見方です。</p>
+<p>ただし、二つの統計は数え方が違います。財務省の数字は取引所の外での売買を含み、期間も日曜から土曜までです。金額をそのまま引き算することはできません。方向を見るための材料として使ってください。きょうの取引終了後には、JPXの投資部門別売買状況（12月第2週）も公表されます。現物の売買を投資家の種類ごとに確かめられるので、けさの見立ての答え合わせになります。</p>
+</section>
+<section id="s5"><h2>⑤ J式・株価実力値は17.0に上昇、円の下駄は+5.8に拡大</h2>
+<h3 class="tblcap">表10：J式・株価実力値と円の下駄（実力値＝為替以外の5指標の合計÷0.9、円の下駄＝素値の3日平均−実力値の3日平均）</h3><div class="table-scroll"><table class="doc"><thead><tr><th>日付</th><th class="r">表示される指数</th><th class="r">素値</th><th class="r">為替の寄与</th><th class="r">為替の割合</th><th class="r">実力値（当日）</th><th class="r"><strong>実力値（3日平均）</strong></th><th class="r">円の下駄</th></tr></thead><tbody><tr><td>12/7（月）</td><td class="r">28</td><td class="r">35.60</td><td class="r">8.10</td><td class="r">22.8%</td><td class="r">30.6</td><td class="r"><strong>22.0</strong></td><td class="r">+6.0</td></tr><tr><td>12/8（火）</td><td class="r">30</td><td class="r">33.45</td><td class="r">8.10</td><td class="r">24.2%</td><td class="r">28.2</td><td class="r"><strong>24.4</strong></td><td class="r">+6.0</td></tr><tr><td>12/9（水）</td><td class="r">32</td><td class="r">27.35</td><td class="r">7.30</td><td class="r">26.7%</td><td class="r">22.3</td><td class="r"><strong>27.0</strong></td><td class="r">+5.1</td></tr><tr><td>12/10（木）</td><td class="r">29</td><td class="r">27.65</td><td class="r">5.60</td><td class="r">20.3%</td><td class="r">24.5</td><td class="r"><strong>25.0</strong></td><td class="r">+4.5</td></tr><tr><td>12/11（金）</td><td class="r">24</td><td class="r">18.05</td><td class="r">6.30</td><td class="r">34.9%</td><td class="r">13.1</td><td class="r"><strong>19.9</strong></td><td class="r">+4.4</td></tr><tr><td>12/14（月）</td><td class="r">22</td><td class="r">20.40</td><td class="r">6.20</td><td class="r">30.4%</td><td class="r">15.8</td><td class="r"><strong>17.8</strong></td><td class="r">+4.3</td></tr><tr><td>12/15（火）</td><td class="r">20</td><td class="r">23.00</td><td class="r">7.70</td><td class="r">33.5%</td><td class="r">17.0</td><td class="r"><strong>15.3</strong></td><td class="r">+5.2</td></tr><tr><td>12/16（水）</td><td class="r">23</td><td class="r">25.00</td><td class="r">8.60</td><td class="r">34.4%</td><td class="r">18.2</td><td class="r"><strong>17.0</strong></td><td class="r">+5.8</td></tr></tbody></table></div>
+<svg viewBox="0 0 820 320" width="100%" role="img" aria-label="日本株と米国株の恐怖と強欲指数の推移（11/18（水）〜12/16（水））。日本株は12月15日の20を底に23へ、米国株も23で、日米とも極度の恐怖" style="max-width:820px;display:block"><rect x="44" y="214.0" width="758" height="66.0" fill="#b3261e" opacity="0.08"/><rect x="44" y="161.2" width="758" height="52.8" fill="#d9822b" opacity="0.08"/><rect x="44" y="134.8" width="758" height="26.4" fill="#8a94a6" opacity="0.08"/><rect x="44" y="82.0" width="758" height="52.8" fill="#3b8f6b" opacity="0.08"/><rect x="44" y="16.0" width="758" height="66.0" fill="#1f6fb2" opacity="0.08"/><line x1="44" x2="802" y1="280.0" y2="280.0" stroke="#dfe5ee" stroke-dasharray="4 4"/><text x="36" y="284.0" text-anchor="end" font-size="11" fill="#6b7a94">0</text><line x1="44" x2="802" y1="214.0" y2="214.0" stroke="#dfe5ee" stroke-dasharray="4 4"/><text x="36" y="218.0" text-anchor="end" font-size="11" fill="#6b7a94">25</text><line x1="44" x2="802" y1="148.0" y2="148.0" stroke="#dfe5ee" stroke-dasharray="4 4"/><text x="36" y="152.0" text-anchor="end" font-size="11" fill="#6b7a94">50</text><line x1="44" x2="802" y1="82.0" y2="82.0" stroke="#dfe5ee" stroke-dasharray="4 4"/><text x="36" y="86.0" text-anchor="end" font-size="11" fill="#6b7a94">75</text><line x1="44" x2="802" y1="16.0" y2="16.0" stroke="#dfe5ee" stroke-dasharray="4 4"/><text x="36" y="20.0" text-anchor="end" font-size="11" fill="#6b7a94">100</text><text x="44.0" y="306" text-anchor="middle" font-size="11" fill="#6b7a94">11/18</text><text x="243.5" y="306" text-anchor="middle" font-size="11" fill="#6b7a94">11/26</text><text x="442.9" y="306" text-anchor="middle" font-size="11" fill="#6b7a94">12/3</text><text x="642.4" y="306" text-anchor="middle" font-size="11" fill="#6b7a94">12/10</text><text x="802.0" y="306" text-anchor="middle" font-size="11" fill="#6b7a94">12/16</text><polyline points="44.0,200.8 83.9,237.8 123.8,229.8 163.7,251.0 203.6,224.6 243.5,224.6 283.4,203.4 323.3,200.8 363.2,195.5 403.1,166.5 442.9,169.1 482.8,190.2 522.7,198.2 562.6,203.4 602.5,206.1 642.4,216.6 682.3,206.1 722.2,211.4 762.1,216.6 802.0,219.3" fill="none" stroke="#1f6fb2" stroke-width="2.2" stroke-linejoin="round"/><polyline points="44.0,237.8 83.9,237.8 123.8,237.8 163.7,243.0 203.6,248.3 243.5,253.6 283.4,253.6 323.3,245.7 363.2,237.8 403.1,229.8 442.9,221.9 482.8,219.3 522.7,206.1 562.6,200.8 602.5,195.5 642.4,203.4 682.3,216.6 722.2,221.9 762.1,227.2 802.0,219.3" fill="none" stroke="#14284b" stroke-width="2.8" stroke-linejoin="round"/><circle cx="802.0" cy="219.3" r="4.5" fill="#fff" stroke="#14284b" stroke-width="2.4"/><text x="794.0" y="210.3" text-anchor="end" font-size="13" font-weight="700" fill="#14284b">23</text><circle cx="802.0" cy="219.3" r="4.5" fill="#fff" stroke="#1f6fb2" stroke-width="2.4"/><text x="794.0" y="238.3" text-anchor="end" font-size="13" font-weight="700" fill="#1f6fb2">23</text><text x="52" y="30" font-size="12" font-weight="700" fill="#14284b">━ 日本株（3日平均）</text><text x="214" y="30" font-size="12" font-weight="700" fill="#1f6fb2">━ 米国株（CNN）</text></svg>
+<p>為替を除いた株価実力値は、3日平均で15.3→<strong>17.0</strong>に上がりました。円の下駄も+5.2から+5.8に広がっています。指数は23ですが、株の値動きだけで見た実力は17前後です。あすの日銀会合のあとに円高へ振れると、この約6ポイントの支えが先に縮みます。「恐怖」に戻ったとしても、それが株の回復によるものか、円安によるものかを分けて見る必要があります。</p>
+</section>
+<section id="s6"><h2>⑥ 米国：ダウ平均は6日ぶりに反発、でもCNNの指数は1ポイント上がっただけ</h2>
+<h3 class="tblcap">表11：12月16日の米国市場（報道で確認した値。騰落率は当サイトの計算）</h3><div class="table-scroll"><table class="doc"><thead><tr><th></th><th class="r">12/16の終値</th><th class="r">前日比</th><th class="r">騰落率</th></tr></thead><tbody><tr><td>ダウ平均</td><td class="r">47,916.42ドル</td><td class="r">+202.91ドル</td><td class="r">+0.43%</td></tr><tr><td>S&amp;P500</td><td class="r">6,974.08</td><td class="r">+80.62</td><td class="r">+1.17%</td></tr><tr><td>ナスダック総合指数</td><td class="r">23,448.50</td><td class="r">+342.07</td><td class="r"><strong>+1.48%</strong></td></tr><tr><td>米10年国債利回り</td><td class="r">4.903%</td><td class="r">—</td><td class="r">4.9%台</td></tr><tr><td>VIX指数（S&amp;P500の予想変動率）</td><td class="r">23.68</td><td class="r">低下</td><td class="r">—</td></tr></tbody></table></div>
+<h3 class="tblcap">表12：米国株の指数の7つの内訳と、指数への寄与（寄与＝点数の変化÷7。合計+0.43。CNN公表値から当サイトが計算）</h3><div class="table-scroll"><table class="doc"><thead><tr><th>内訳</th><th class="r">12/15</th><th class="r">12/16</th><th>12/16の区分</th><th class="r">指数への寄与</th></tr></thead><tbody><tr><td>市場モメンタム</td><td class="r">1</td><td class="r"><strong>3</strong></td><td><span class="chip ef">極度の恐怖</span></td><td class="r"><strong>+0.29</strong></td></tr><tr><td>株価の強さ</td><td class="r">34</td><td class="r"><strong>33</strong></td><td><span class="chip f">恐怖</span></td><td class="r"><strong>−0.14</strong></td></tr><tr><td>株価の幅</td><td class="r">44</td><td class="r"><strong>39</strong></td><td><span class="chip f">恐怖</span></td><td class="r"><strong>−0.71</strong></td></tr><tr><td>プット／コール</td><td class="r">13</td><td class="r"><strong>9</strong></td><td><span class="chip ef">極度の恐怖</span></td><td class="r"><strong>−0.57</strong></td></tr><tr><td>市場の変動性</td><td class="r">50</td><td class="r"><strong>50</strong></td><td><span class="chip n">中立</span></td><td class="r"><strong>±0.00</strong></td></tr><tr><td>ジャンクボンド需要</td><td class="r">5</td><td class="r"><strong>11</strong></td><td><span class="chip ef">極度の恐怖</span></td><td class="r"><strong>+0.86</strong></td></tr><tr><td>安全資産への需要</td><td class="r">8</td><td class="r"><strong>13</strong></td><td><span class="chip ef">極度の恐怖</span></td><td class="r"><strong>+0.71</strong></td></tr></tbody></table></div>
+<p>AI・半導体株が買い戻され、ナスダックの上昇が目立ちました。米11月小売売上高は前月比横ばいで、長期金利は4.9%台に上がっています。S&amp;P500が1.17%上がったのに、CNNの指数は22から23への小幅な上昇にとどまりました。</p>
+<p>理由は内訳にあります。「ジャンクボンド需要」（5→11）と「安全資産への需要」（8→13）は改善しましたが、<strong>「株価の幅」（44→39）と「プット／コール」（13→9）は悪化</strong>しました。株価の幅は、上がった銘柄と下がった銘柄のどちらに売買が集まっているかを見る指標です。株価指数は上がっても、買いの広がりは弱まり、値下がりへの備えは増えていたと読めます。2銘柄が日経平均を支えた東京市場と、似た構図です。</p>
+</section>
+<section id="s7"><h2>⑦ 2018年以降の統計：極度の恐怖の日と、恐怖の日のその後</h2>
+<h3 class="tblcap">表13：指数の区分ごとの、その後の日経平均の騰落率（2018年7月〜2026年12月16日、当サイトの stats.json）</h3><div class="table-scroll"><table class="doc"><thead><tr><th>区分</th><th class="r">日数</th><th class="r">5日後 中央値（上昇割合）</th><th class="r">20日後 中央値（上昇割合）</th><th class="r">60日後 中央値（上昇割合）</th><th class="r">5日後の下位10%〜上位10%</th></tr></thead><tbody><tr><td>極度の恐怖（0〜24）</td><td class="r">338</td><td class="r">+0.74%（59.6%）</td><td class="r">+1.72%（61.2%）</td><td class="r">+3.37%（63.4%）</td><td class="r">−4.7%〜+5.3%</td></tr><tr><td>恐怖（25〜44）</td><td class="r">531</td><td class="r">+0.49%（58.9%）</td><td class="r">+1.62%（62.4%）</td><td class="r">+1.62%（58.0%）</td><td class="r">−2.9%〜+3.4%</td></tr><tr><td>全期間</td><td class="r">2,052</td><td class="r">+0.35%（55.6%）</td><td class="r">+1.17%（59.4%）</td><td class="r">+2.06%（60.2%）</td><td class="r">−3.2%〜+3.7%</td></tr></tbody></table></div>
+<p>きょう指数が25を超えれば、区分は「恐怖」に変わります。過去の「恐怖」の期間は平均6日で、極度の恐怖の平均9.4日より短めです。先週も「恐怖」は4日で終わり、極度の恐怖に戻りました。5営業日後の騰落率の幅を見ると、極度の恐怖は−4.7%〜+5.3%、恐怖は−2.9%〜+3.4%です。区分が一つ変わるだけで、短期の振れ幅は小さくなる傾向がありました。60営業日後の中央値は極度の恐怖が+3.37%で、全期間の+2.06%を上回ります。ただし、過去の傾向が今回も当てはまるとは限りません。</p>
+</section>
+<section id="s8"><h2>⑧ きょう（12月17日）の見どころと境目の素値</h2>
+<h3 class="tblcap">表14：きょうからあすまでの主な予定</h3><div class="table-scroll"><table class="doc"><thead><tr><th>日付（日本時間）</th><th>主な予定</th><th>指数のどこに効くか</th></tr></thead><tbody><tr><td>12/17（木）</td><td>日銀金融政策決定会合（1日目）、JPX 投資部門別売買状況（12月第2週、取引終了後）</td><td>海外勢と個人の売買→株価の強さ</td></tr><tr><td>12/17（木）夜</td><td>欧州中央銀行とイングランド銀行の金融政策発表、米11月住宅着工件数</td><td>世界の金利→円相場</td></tr><tr><td>12/18（金）早朝</td><td>米マイクロンの決算（米国市場の17日取引終了後）</td><td>半導体株→日経平均</td></tr><tr><td>12/18（金）</td><td><strong>日銀会合の結果と植田総裁の会見</strong>、11月全国CPI</td><td>国債利回り・円相場→為替・安全資産への選好</td></tr></tbody></table></div>
+<p>日銀の政策金利はいま1.25%で、金利先物の値段からは、今回の会合での1.5%への利上げを市場がほぼ織り込んでいるとの集計があります（15日時点）。結果が出るのはあす18日です。きょうは様子見で値動きが止まりやすい一方、思惑で円相場が動けば「為替（円）」の点数が先に変わります。</p>
+<h3 class="tblcap">表15：きょうの終値と「株価の強さ」の材料になる20日騰落率（比べる相手は11月18日の59,024.28円。当サイトの試算）</h3><div class="table-scroll"><table class="doc"><thead><tr><th class="r">12月17日の終値（仮）</th><th>想定</th><th class="r">前日比</th><th class="r">20日騰落率</th><th>16日（−1.41%）と比べて</th></tr></thead><tbody><tr><td class="r">59,500円</td><td>一段高</td><td class="r">+1,467円</td><td class="r"><strong>+0.81%</strong></td><td>改善</td></tr><tr><td class="r">58,855円</td><td>シカゴ先物の水準</td><td class="r">+822円</td><td class="r"><strong>−0.29%</strong></td><td>改善</td></tr><tr><td class="r">58,033円</td><td>16日と同じ</td><td class="r">±0円</td><td class="r"><strong>−1.68%</strong></td><td>悪化</td></tr><tr><td class="r">57,500円</td><td>再び下落</td><td class="r">−533円</td><td class="r"><strong>−2.58%</strong></td><td>悪化</td></tr></tbody></table></div>
+<p>きょうの比べる相手は11月18日の59,024円で、きのうより約164円高くなります。2日続いた「相手が下がる」追い風は、いったん止まります。20日騰落率を保つには、終値で約58,195円、つまり前日より約162円の上昇が必要です。シカゴ先物の水準（58,855円）なら、これを上回ります。次の大きな追い風は21日（月）です。3,007円安となった11月20日の56,437円が相手になります。</p>
+<h3 class="tblcap">表16：12月17日（木）の素値と、表示される指数の関係（概算。±1程度ずれることがあります）</h3><div class="table-scroll"><table class="doc narrow"><thead><tr><th class="r">12月17日の素値</th><th class="r">表示される指数（目安）</th><th>区分</th></tr></thead><tbody><tr><td class="r">10</td><td class="r"><strong>19</strong></td><td><span class="chip ef">極度の恐怖</span></td></tr><tr><td class="r">11</td><td class="r"><strong>20</strong></td><td><span class="chip ef">極度の恐怖</span></td></tr><tr><td class="r">17</td><td class="r"><strong>22</strong></td><td><span class="chip ef">極度の恐怖</span></td></tr><tr><td class="r">20</td><td class="r"><strong>23</strong></td><td><span class="chip ef">極度の恐怖</span></td></tr><tr><td class="r">25</td><td class="r"><strong>24</strong></td><td><span class="chip ef">極度の恐怖</span></td></tr><tr><td class="r">26</td><td class="r"><strong>25</strong></td><td><span class="chip f">恐怖</span></td></tr><tr><td class="r">41</td><td class="r"><strong>30</strong></td><td><span class="chip f">恐怖</span></td></tr></tbody></table></div>
+<p>きょうの指数は12月15日・16日・17日の平均で、すでに決まった2日分の合計は約48.0です。素値が<strong>約26以上なら指数は25に届き、「恐怖」に戻ります</strong>。きのうの素値は25.00なので、あと1ポイントほどです。反対に、約17を下回ると21以下に、約11を下回ると20を割り込みます。今回外れるのは14日の20.40なので、きょうの素値がそれより高ければ、3日平均は上がります。先物どおりに800円ほど高く終われば「短期の過熱感」が上がりやすく、境目を越える可能性があります。ただし、円相場が円高に動けば「為替（円）」の低下がこれを打ち消します。</p>
+<div class="callout"><p><strong>データの更新について：</strong>この記事の指数は、けさ（17日）7時08分に更新されたデータです。8時53分にも更新を実行し、値に変わりがないことを確認しました。日本株は12月16日（水）の終値時点です。再計算により、12月15日の「為替（円）」の点数が78→77に変わり、15日の素値は23.10→<strong>23.00</strong>になりました（表示された指数20は変わりません）。財務省の統計では、11月29日〜12月5日の海外投資家の日本株が−2,608億円から−2,678億円に修正されています。</p></div>
+</section>
+<section id="operator" style="margin-top:36px"><div style="background:var(--surface);border:1px solid var(--line);border-left:5px solid var(--ink);border-radius:var(--radius);padding:20px 24px"><div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap"><span style="font-weight:900;font-size:16px">運営者のひとこと</span><span style="font-size:12.5px;color:var(--muted)">運営者 J</span></div><p style="margin:10px 0 0;line-height:1.95">朝の1,394円安をリアルタイムで見ていた人と、夕方のニュースで「165円安」とだけ聞いた人とでは、同じ一日でも受け止め方がまったく違うはずです。当サイトの指数は、後者の目で市場を見ています。私はそれでよいと思っています。長く積み立てる人にとって大切なのは、朝の10分間ではなく、引けたあとに何が残ったかだからです。</p><p style="margin:10px 0 0;line-height:1.95">けさの財務省の数字で印象に残ったのは、海外勢の「売りの増加」ではなく「買いの減少」でした。大事なイベントの前に、買う人が静かに手を引くのは自然なことです。あすの日銀会合で不透明さが晴れれば、その買いが戻るかもしれませんし、戻らないかもしれません。どちらになるかを当てにいくより、積立の設定をそのままにして、来週木曜日の同じ統計で答え合わせをするつもりです。</p><p style="margin:12px 0 0;font-size:12.5px;color:var(--muted)">※運営者の個人的な見方であり、特定の金融商品の売買を勧めるものではありません。</p></div></section>
+<section id="s9"><h2>今日のまとめ</h2><ol class="clauses"><li>日本株の指数は<strong>23</strong>（前日20）で「極度の恐怖」4日目。日経平均は一時1,394円安から、−165.10円の58,033.11円まで戻しました。</li><li>指数は終値だけで計算するため、日中の急落は入りません。素値は23.00→25.00で、上昇の約45%は円安によるものです。</li><li>財務省の統計で、海外投資家は12月6日〜12日に日本株を<strong>5,471億円売り越し</strong>、6週連続（合計約2兆1,929億円）。売りが増えたのではなく、買いがより大きく減りました。</li><li>J式4シグナルは8営業日続けて全消灯。きょうの素値が<strong>約26以上なら「恐怖」</strong>に戻り、約11を下回ると20割れです。</li></ol></section>
+<div class="sources"><strong>出典：</strong>財務省「対外及び対内証券売買契約等の状況（週次・指定報告機関ベース）」（2026年12月17日・12月10日公表）／日本取引所グループ「投資部門別売買状況」「信用取引現在高」（当サイトの12月12日・16日の記事で確認した値）／日経平均は続落、米利上げ警戒も後場は下げ幅縮小、日経平均寄与度ランキング（大引け）（財経新聞、12/16）／日経165円安も後場に急反転｜日経平均の概況【12月16日】（世界一やさしい投資の学校、12/16）／日経平均サマリー（16日）（OANDA証券、12/16）／米国株式市場は反発、ハイテクが回復（財経新聞、12/17）／【本日の東京株式市場見通し】（日本インタビュ新聞社、12/17）／日銀金融政策決定会合の日程と利上げの確率（jp-bond.com）／当サイトの恐怖と強欲指数（2026年12月17日 07:08更新）・統計データ（stats.json）・過去の市況記事／CNN Business（Fear &amp; Greed Index）。数値は各機関・各社の公表時点のもので、後日修正される場合があります。</div>
+<div class="callout warn"><p>本記事は公開情報と当サイトの算出データに基づく情報提供であり、特定の金融商品の売買を勧誘・推奨するものではありません。J式4シグナル・J式・株価実力値は売買のタイミングを示すものではありません。過去の統計は将来の値動きを保証するものではありません。投資に関する最終判断は、ご自身の責任で行ってください。</p></div>
+<div class="tags"><span>#恐怖と強欲指数</span><span>#J式4シグナル</span><span>#J式・株価実力値</span><span>#日経平均</span><span>#海外投資家</span><span>#対内証券投資</span><span>#財務省</span><span>#TOPIX</span><span>#ソフトバンクグループ</span><span>#日銀会合</span><span>#円安</span><span>#極度の恐怖</span><span>#朝の市況</span><span>#市況ブログ</span><span>#Fear &amp; Greed Index Japan</span></div>
+<div class="lead-links"><a href="/archive">市況アーカイブを見る</a><a class="sub" href="/">ダッシュボードで最新の指数を見る</a></div>
+<nav class="post-nav" aria-label="前後の記事"><a class="pn prev" rel="prev" href="/blog/20261216"><span class="pn-dir">← 前の記事</span><span class="pn-date">2026年12月16日（水）</span><span class="pn-title">日経平均485円安、恐怖と強欲指数は20に低下｜急落した週に信用買い残は1,634億円増、個人は「借りて買う」に動いた（12月16日）｜Fear & Greed Index Japan</span><span class="pn-sc">日本株 20（極度の恐怖）｜米国株 22（極度の恐怖）</span></a><div class="pn next empty"><span class="pn-dir">次の記事 →</span><span class="pn-title">次の記事は準備中です。次の営業日の市況をまとめ次第、公開します。</span></div></nav>
+<p class="pn-back"><a href="/blog">ブログ一覧へ戻る</a></p>
+    </article>
+
+    <div class="disclaimer">
+      <strong>ご利用にあたっての注意</strong>
+      本サイトの情報は、投資家心理を数値化した参考情報であり、特定の金融商品の売買を勧誘・推奨するものではありません。指数は過去のデータに基づく参考値で、将来の値動きを予測・保証するものではありません。掲載データの正確性には努めていますが、遅延・誤り・欠落が生じる場合があります。投資に関する最終判断は、ご自身の責任で行ってください。
+    </div>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-links">
+      <a href="/">ダッシュボード</a>
+      <a href="/archive">市況アーカイブ</a>
+      <a href="/blog">ブログ</a>
+      <a href="/guide">投資ガイド</a>
+      <a href="/about">サイトについて</a>
+      <a href="/terms">利用規約</a>
+      <a href="/privacy">プライバシーポリシー</a>
+      <a href="https://x.com/feargreedjapan" target="_blank" rel="me noopener">公式X（@feargreedjapan）</a>
+    </div>
+    <p class="footer-copy">© 2026 Fear &amp; Greed Index Japan. All rights reserved.<br>「日経225」は株式会社日本経済新聞社の登録商標です。本サイトは同社とは関係ありません。</p>
+  </div>
+</footer>
+
+</body>
+</html>
