@@ -106,9 +106,19 @@ git pull --rebase origin main && git -c push.negotiate=true push origin main
 
 ### B. 運営者 J の独自記事（東京の営業日 13:30 ごろ）
 - ファイル：`content/posts/blog_post_YYYYMMDD-<英語スラッグ>.py`、`ARCHIVE_LINK = False`、`CRUMB_LABEL = "<題>（投資ガイド）"`。
-- テーマ：その日の大きなニュース・一次資料（決算、適時開示、投資部門別売買、日銀、米国の指標など）・世界の出来事を、
+- テーマは**事前に決めず、その日の話題から選ぶ**：当日（または前日の夜）の大きなニュース・一次資料（決算、適時開示、投資部門別売買、日銀、米国の指標など）・世界の出来事を、
   当サイトのデータ（指数・6指標・J式4シグナル・株価実力値・stats.json の2018年以降の統計）で読み解く。
-- **既存のガイドと同じテーマは書かない**（`ls content/posts | grep -e "-[a-z]"` で確認）。
+- **テーマの重複は「直近4週間（28日以内）の独自記事」だけ避ける**。それより前の記事と同じテーマは、その日の話題と新しいデータで書き直すなら書いてよい（題とスラッグは変え、前の記事へのリンクを入れる）。
+  直近4週間の独自記事の一覧は次のコマンドで確認する：
+  ```bash
+  python3 -c "
+  import glob,re,datetime as d
+  lim=(d.datetime.now(d.timezone(d.timedelta(hours=9)))-d.timedelta(days=28)).strftime('%Y%m%d')
+  for f in sorted(glob.glob('content/posts/blog_post_*-*.py')):
+      m=re.search(r'blog_post_(\d{8})-',f)
+      if m and m[1]>=lim: print(m[1],re.search(r'^TITLE = .*',open(f,encoding='utf-8').read(),re.M)[0][8:120])
+  "
+  ```
 - NISA で積み立てる個人投資家に役立つ視点を必ず入れる。
 
 ### C. 週間まとめ（土曜 11:00）
