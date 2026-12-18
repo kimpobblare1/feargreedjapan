@@ -10,7 +10,7 @@
    {
     "name": "市場モメンタム",
     "value": 8,
-    "raw": -6.5,
+    "raw": -6.49,
     "median": 9.72,
     "low": -14.06,
     "high": 26.06
@@ -18,7 +18,7 @@
    {
     "name": "変動性",
     "value": 21,
-    "raw": 36.79,
+    "raw": 36.8,
     "median": 30.31,
     "low": 16.48,
     "high": 42.59
@@ -26,7 +26,7 @@
    {
     "name": "株価の強さ",
     "value": 38,
-    "raw": 1.18,
+    "raw": 1.13,
     "median": 1.9,
     "low": -14.53,
     "high": 12.52
@@ -34,15 +34,15 @@
    {
     "name": "短期の過熱感",
     "value": 37,
-    "raw": 52.47,
+    "raw": 52.5,
     "median": 52.26,
     "low": 25.94,
     "high": 75.1
    },
    {
     "name": "為替（円）",
-    "value": 74,
-    "raw": 0.84,
+    "value": 76,
+    "raw": 1.08,
     "median": 0.67,
     "low": -3.64,
     "high": 4.44
@@ -50,7 +50,7 @@
    {
     "name": "安全資産への選好",
     "value": 31,
-    "raw": -0.2,
+    "raw": -0.19,
     "median": 2.98,
     "low": -21.73,
     "high": 19.17
@@ -61,11 +61,11 @@
   "stale": false
  },
  "us": {
-  "score": 32,
-  "previous_close": 23,
-  "previous_1_week": 24,
-  "previous_1_month": 26,
-  "as_of": "2026-12-17",
+  "score": 31,
+  "previous_close": 32,
+  "previous_1_week": 28,
+  "previous_1_month": 30,
+  "as_of": "2026-12-18",
   "indicators": [
    {
     "name": "市場モメンタム",
@@ -89,7 +89,7 @@
    },
    {
     "name": "ジャンクボンド需要",
-    "value": 16
+    "value": 15
    },
    {
     "name": "安全資産への需要",
@@ -466,7 +466,7 @@
   {
    "date": "2026-12-17",
    "jp": 26,
-   "us": 32,
+   "us": 31,
    "parts": {
     "momentum": 9,
     "vol": 19,
@@ -479,18 +479,18 @@
   {
    "date": "2026-12-18",
    "jp": 29,
-   "us": 32,
+   "us": 31,
    "parts": {
     "momentum": 12,
     "vol": 18,
     "strength": 45,
     "rsi": 51,
-    "fx": 55,
+    "fx": 63,
     "safe": 35
    }
   }
  ],
- "hash": "701c1f404860673a",
- "updated_at": "2026-12-18T04:53:48+00:00",
- "updated_at_jst": "2026年12月18日 13:53"
+ "hash": "08681a8eaee0274f",
+ "updated_at": "2026-12-18T11:04:16+00:00",
+ "updated_at_jst": "2026年12月18日 20:04"
 }
