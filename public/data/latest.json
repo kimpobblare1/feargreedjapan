@@ -10,7 +10,7 @@
    {
     "name": "市場モメンタム",
     "value": 11,
-    "raw": -4.89,
+    "raw": -4.91,
     "median": 9.67,
     "low": -14.06,
     "high": 26.06
@@ -18,7 +18,7 @@
    {
     "name": "変動性",
     "value": 27,
-    "raw": 31.37,
+    "raw": 31.36,
     "median": 30.31,
     "low": 16.48,
     "high": 42.59
@@ -26,7 +26,7 @@
    {
     "name": "株価の強さ",
     "value": 58,
-    "raw": 7.64,
+    "raw": 7.66,
     "median": 1.92,
     "low": -14.53,
     "high": 12.52
@@ -34,7 +34,7 @@
    {
     "name": "短期の過熱感",
     "value": 51,
-    "raw": 55.92,
+    "raw": 55.87,
     "median": 52.26,
     "low": 25.94,
     "high": 75.1
@@ -42,7 +42,7 @@
    {
     "name": "為替（円）",
     "value": 80,
-    "raw": 1.82,
+    "raw": 1.67,
     "median": 0.67,
     "low": -3.64,
     "high": 4.44
@@ -50,7 +50,7 @@
    {
     "name": "安全資産への選好",
     "value": 49,
-    "raw": 7.66,
+    "raw": 7.63,
     "median": 3.03,
     "low": -21.73,
     "high": 19.17
@@ -61,11 +61,11 @@
   "stale": false
  },
  "us": {
-  "score": 40,
-  "previous_close": 32,
-  "previous_1_week": 28,
-  "previous_1_month": 30,
-  "as_of": "2026-12-18",
+  "score": 44,
+  "previous_close": 39,
+  "previous_1_week": 26,
+  "previous_1_month": 19,
+  "as_of": "2026-12-21",
   "indicators": [
    {
     "name": "市場モメンタム",
@@ -81,7 +81,7 @@
    },
    {
     "name": "プット／コール",
-    "value": 28
+    "value": 67
    },
    {
     "name": "市場の変動性",
@@ -466,7 +466,7 @@
   {
    "date": "2026-12-18",
    "jp": 29,
-   "us": 40,
+   "us": 44,
    "parts": {
     "momentum": 12,
     "vol": 18,
@@ -479,18 +479,18 @@
   {
    "date": "2026-12-21",
    "jp": 39,
-   "us": 40,
+   "us": 44,
    "parts": {
     "momentum": 13,
     "vol": 45,
     "strength": 89,
     "rsi": 60,
-    "fx": 88,
+    "fx": 86,
     "safe": 75
    }
   }
  ],
- "hash": "5fd2126d66529b38",
- "updated_at": "2026-12-21T05:00:17+00:00",
- "updated_at_jst": "2026年12月21日 14:00"
+ "hash": "ad4a6d68a0cb48e9",
+ "updated_at": "2026-12-21T12:48:50+00:00",
+ "updated_at_jst": "2026年12月21日 21:48"
 }
