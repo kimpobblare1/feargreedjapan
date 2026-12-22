@@ -1,40 +1,40 @@
 {
  "success": true,
  "jp": {
-  "score": 39,
-  "previous_close": 29,
-  "previous_1_week": 22,
+  "score": 45,
+  "previous_close": 38,
+  "previous_1_week": 20,
   "previous_1_month": 16,
-  "as_of": "2026-12-21",
+  "as_of": "2026-12-22",
   "indicators": [
    {
     "name": "市場モメンタム",
-    "value": 11,
-    "raw": -4.91,
-    "median": 9.67,
+    "value": 13,
+    "raw": -4.72,
+    "median": 9.58,
     "low": -14.06,
     "high": 26.06
    },
    {
     "name": "変動性",
-    "value": 27,
-    "raw": 31.36,
+    "value": 40,
+    "raw": 28.65,
     "median": 30.31,
     "low": 16.48,
     "high": 42.59
    },
    {
     "name": "株価の強さ",
-    "value": 58,
-    "raw": 7.66,
-    "median": 1.92,
+    "value": 65,
+    "raw": 5.99,
+    "median": 1.98,
     "low": -14.53,
     "high": 12.52
    },
    {
     "name": "短期の過熱感",
-    "value": 51,
-    "raw": 55.87,
+    "value": 57,
+    "raw": 56.05,
     "median": 52.26,
     "low": 25.94,
     "high": 75.1
@@ -42,16 +42,16 @@
    {
     "name": "為替（円）",
     "value": 80,
-    "raw": 1.74,
+    "raw": 1.71,
     "median": 0.67,
     "low": -3.64,
     "high": 4.44
    },
    {
     "name": "安全資産への選好",
-    "value": 49,
-    "raw": 7.63,
-    "median": 3.03,
+    "value": 57,
+    "raw": 4.0,
+    "median": 3.18,
     "low": -21.73,
     "high": 19.17
    }
@@ -99,19 +99,6 @@
   "stale": false
  },
  "history": [
-  {
-   "date": "2026-11-09",
-   "jp": 14,
-   "us": 32,
-   "parts": {
-    "momentum": 1,
-    "vol": 24,
-    "strength": 1,
-    "rsi": 1,
-    "fx": 40,
-    "safe": 1
-   }
-  },
   {
    "date": "2026-11-10",
    "jp": 10,
@@ -478,19 +465,32 @@
   },
   {
    "date": "2026-12-21",
-   "jp": 39,
+   "jp": 38,
    "us": 40,
    "parts": {
     "momentum": 13,
     "vol": 45,
-    "strength": 89,
+    "strength": 71,
     "rsi": 60,
     "fx": 87,
-    "safe": 75
+    "safe": 77
+   }
+  },
+  {
+   "date": "2026-12-22",
+   "jp": 45,
+   "us": 40,
+   "parts": {
+    "momentum": 14,
+    "vol": 57,
+    "strength": 78,
+    "rsi": 60,
+    "fx": 87,
+    "safe": 54
    }
   }
  ],
- "hash": "a3b6b762e581bfed",
- "updated_at": "2026-12-21T23:53:57+00:00",
- "updated_at_jst": "2026年12月22日 08:53"
+ "hash": "3715929a19396a96",
+ "updated_at": "2026-12-22T03:14:34+00:00",
+ "updated_at_jst": "2026年12月22日 12:14"
 }
