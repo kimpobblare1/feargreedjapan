@@ -10,7 +10,7 @@
    {
     "name": "市場モメンタム",
     "value": 13,
-    "raw": -5.36,
+    "raw": -5.45,
     "median": 9.58,
     "low": -14.06,
     "high": 26.06
@@ -18,7 +18,7 @@
    {
     "name": "変動性",
     "value": 40,
-    "raw": 28.8,
+    "raw": 28.84,
     "median": 30.31,
     "low": 16.48,
     "high": 42.59
@@ -26,7 +26,7 @@
    {
     "name": "株価の強さ",
     "value": 64,
-    "raw": 5.5,
+    "raw": 5.4,
     "median": 1.98,
     "low": -14.53,
     "high": 12.52
@@ -34,7 +34,7 @@
    {
     "name": "短期の過熱感",
     "value": 56,
-    "raw": 54.27,
+    "raw": 54.03,
     "median": 52.26,
     "low": 25.94,
     "high": 75.1
@@ -42,7 +42,7 @@
    {
     "name": "為替（円）",
     "value": 79,
-    "raw": 1.62,
+    "raw": 1.65,
     "median": 0.67,
     "low": -3.64,
     "high": 4.44
@@ -50,7 +50,7 @@
    {
     "name": "安全資産への選好",
     "value": 56,
-    "raw": 3.29,
+    "raw": 3.19,
     "median": 3.18,
     "low": -21.73,
     "high": 19.17
@@ -61,7 +61,7 @@
   "stale": false
  },
  "us": {
-  "score": 40,
+  "score": 45,
   "previous_close": 40,
   "previous_1_week": 24,
   "previous_1_month": 19,
@@ -69,19 +69,19 @@
   "indicators": [
    {
     "name": "市場モメンタム",
-    "value": 16
+    "value": 14
    },
    {
     "name": "株価の強さ",
-    "value": 43
-   },
-   {
-    "name": "株価の幅",
     "value": 45
    },
    {
+    "name": "株価の幅",
+    "value": 49
+   },
+   {
     "name": "プット／コール",
-    "value": 44
+    "value": 59
    },
    {
     "name": "市場の変動性",
@@ -89,11 +89,11 @@
    },
    {
     "name": "ジャンクボンド需要",
-    "value": 1
+    "value": 12
    },
    {
     "name": "安全資産への需要",
-    "value": 83
+    "value": 81
    }
   ],
   "stale": false
@@ -466,7 +466,7 @@
   {
    "date": "2026-12-21",
    "jp": 38,
-   "us": 40,
+   "us": 43,
    "parts": {
     "momentum": 13,
     "vol": 45,
@@ -479,18 +479,18 @@
   {
    "date": "2026-12-22",
    "jp": 45,
-   "us": 40,
+   "us": 45,
    "parts": {
     "momentum": 13,
     "vol": 57,
     "strength": 75,
     "rsi": 56,
-    "fx": 84,
+    "fx": 85,
     "safe": 51
    }
   }
  ],
- "hash": "93253e889ae91606",
- "updated_at": "2026-12-22T06:19:54+00:00",
- "updated_at_jst": "2026年12月22日 15:19"
+ "hash": "8ee8d0e4d0e925b3",
+ "updated_at": "2026-12-22T14:52:59+00:00",
+ "updated_at_jst": "2026年12月22日 23:52"
 }
