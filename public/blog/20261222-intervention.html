@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="google-site-verification" content="HoU_nbY9is8mGhPZ6eENVWpMUnDZx3JJAhnjUdSYqHg" />
+<title>為替介入なら恐怖と強欲指数はどう動く？｜ドル円161円台、2026年の介入27兆円と円の下駄から試算｜Fear &amp; Greed Index Japan</title>
+<meta name="description" content="ドル円は12月22日も161円台後半。財務相や財務官は円安をけん制しています。2026年は6日間で27.1兆円の円買い介入がありました。介入で円高に振れたら、当サイトの恐怖と強欲指数はどれだけ下がるのか。為替の点数と「円の下駄」から試算し、NISAで外国株に積み立てる人への影響もまとめます。">
+<link rel="canonical" href="https://feargreedjapan.com/blog/20261222-intervention">
+<meta property="og:title" content="為替介入なら恐怖と強欲指数はどう動く？｜ドル円161円台、2026年の介入27兆円と円の下駄から試算｜Fear &amp; Greed Index Japan">
+<meta property="og:description" content="ドル円は12月22日も161円台後半。財務相や財務官は円安をけん制しています。2026年は6日間で27.1兆円の円買い介入がありました。介入で円高に振れたら、当サイトの恐怖と強欲指数はどれだけ下がるのか。為替の点数と「円の下駄」から試算し、NISAで外国株に積み立てる人への影響もまとめます。">
+<meta property="og:url" content="https://feargreedjapan.com/blog/20261222-intervention">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Fear &amp; Greed Index Japan">
+<meta property="og:image" content="https://feargreedjapan.com/thumbnail.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="ja_JP">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@feargreedjapan">
+<meta name="twitter:title" content="為替介入なら恐怖と強欲指数はどう動く？｜ドル円161円台、2026年の介入27兆円と円の下駄から試算｜Fear &amp; Greed Index Japan">
+<meta name="twitter:description" content="ドル円は12月22日も161円台後半。財務相や財務官は円安をけん制しています。2026年は6日間で27.1兆円の円買い介入がありました。介入で円高に振れたら、当サイトの恐怖と強欲指数はどれだけ下がるのか。為替の点数と「円の下駄」から試算し、NISAで外国株に積み立てる人への影響もまとめます。">
+<meta name="twitter:image" content="https://feargreedjapan.com/thumbnail.png">
+<meta name="theme-color" content="#14284b">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta property="article:published_time" content="2026-12-22">
+<meta property="article:section" content="市況ブログ">
+<style>
+  .sc-asof { font-size: 13px; font-weight: 700; color: var(--ink-soft); margin: 22px 0 8px; letter-spacing: .02em; }
+  .scoreboard { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+  .sc-card { background: var(--surface); border: 1px solid var(--line); border-top: 5px solid var(--zc); border-radius: var(--radius); padding: 18px 22px 16px; }
+  .sc-top { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; }
+  .sc-name { font-weight: 900; font-size: 17px; }
+  .sc-src { font-size: 12px; color: var(--muted); }
+  .sc-main { display: flex; align-items: center; gap: 18px; margin-top: 8px; }
+  .sc-num { font-size: 76px; font-weight: 900; line-height: 1; color: var(--zc); font-variant-numeric: tabular-nums; letter-spacing: -.02em; }
+  .sc-side { display: flex; flex-direction: column; gap: 8px; align-items: flex-start; }
+  .sc-chip { display: inline-block; padding: 4px 16px; border-radius: 999px; background: var(--zc); color: #fff; font-weight: 700; font-size: 16px; white-space: nowrap; }
+  .sc-delta { font-size: 14px; font-weight: 700; white-space: nowrap; }
+  .sc-delta.up { color: var(--c-g); } .sc-delta.down { color: var(--c-ef); } .sc-delta.flat { color: var(--muted); }
+  .sc-bar { position: relative; height: 14px; border-radius: 7px; margin-top: 20px;
+    background: linear-gradient(to right, var(--c-ef) 0 25%, var(--c-f) 25% 45%, var(--c-n) 45% 55%, var(--c-g) 55% 75%, var(--c-eg) 75% 100%); }
+  .sc-pin { position: absolute; top: -7px; width: 5px; height: 28px; background: var(--ink); border-radius: 3px; transform: translateX(-50%); box-shadow: 0 0 0 2px #fff; }
+  .sc-ticks { position: relative; height: 16px; margin-top: 6px; font-size: 11px; color: var(--muted); }
+  .sc-ticks span { position: absolute; transform: translateX(-50%); font-variant-numeric: tabular-nums; }
+  .sc-ticks span:first-child { transform: none; } .sc-ticks span:last-child { transform: translateX(-100%); }
+  .sc-hist { display: flex; flex-wrap: wrap; gap: 6px 18px; margin-top: 12px; padding-top: 12px; border-top: 1px solid var(--line); font-size: 13px; color: var(--ink-soft); }
+  .sc-hist b { font-variant-numeric: tabular-nums; color: var(--ink); font-size: 14px; }
+  .sc-foot { font-size: 13.5px; color: var(--ink-soft); margin: 10px 2px 0; line-height: 1.85; }
+  .sc-foot strong { color: var(--ink); }
+  @media (max-width: 640px) { .scoreboard { grid-template-columns: 1fr; } .sc-num { font-size: 64px; } }
+</style>
+<style>
+  .pn-top { display: flex; justify-content: space-between; gap: 12px; margin: -4px 0 16px; font-size: 13.5px; }
+  .pn-top a { color: var(--c-eg); text-decoration: none; font-weight: 700; padding: 4px 0; }
+  .pn-top a:hover { text-decoration: underline; }
+  .post-nav { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-top: 40px; }
+  .pn { display: flex; flex-direction: column; gap: 5px; padding: 16px 18px; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); text-decoration: none; color: var(--ink); }
+  a.pn:hover { border-color: var(--ink-soft); }
+  .pn.next { text-align: right; }
+  .pn-dir { font-size: 12.5px; font-weight: 700; color: var(--c-eg); }
+  .pn-date { font-size: 13px; color: var(--muted); }
+  .pn-title { font-size: 14.5px; font-weight: 700; line-height: 1.65; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+  .pn-sc { font-size: 13px; color: var(--ink-soft); }
+  .pn.empty { background: transparent; border-style: dashed; }
+  .pn.empty .pn-dir, .pn.empty .pn-title { color: var(--muted); font-weight: 500; }
+  .pn-back { text-align: center; margin-top: 14px; font-size: 14px; }
+  .pn-back a { color: var(--c-eg); text-underline-offset: 3px; }
+  @media (max-width: 640px) { .post-nav { grid-template-columns: 1fr; } .pn.next { text-align: left; } }
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "ホーム",
+      "item": "https://feargreedjapan.com/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "ブログ",
+      "item": "https://feargreedjapan.com/blog"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "為替介入と恐怖と強欲指数（投資ガイド）",
+      "item": "https://feargreedjapan.com/blog/20261222-intervention"
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "ドル円161円台後半、為替介入なら恐怖と強欲指数はどう動く？｜2026年の介入6日・27兆円と「円の下駄」から試算、NISAの外国株への影響｜Fear & Greed Index Japan",
+  "description": "ドル円は12月22日も161円台後半。財務相や財務官は円安をけん制しています。2026年は6日間で27.1兆円の円買い介入がありました。介入で円高に振れたら、当サイトの恐怖と強欲指数はどれだけ下がるのか。為替の点数と「円の下駄」から試算し、NISAで外国株に積み立てる人への影響もまとめます。",
+  "datePublished": "2026-12-22",
+  "dateModified": "2026-12-22",
+  "inLanguage": "ja",
+  "mainEntityOfPage": "https://feargreedjapan.com/blog/20261222-intervention",
+  "image": "https://feargreedjapan.com/thumbnail.png",
+  "author": {
+    "@type": "Organization",
+    "name": "Fear & Greed Index Japan 運営事務局"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Fear & Greed Index Japan",
+    "url": "https://feargreedjapan.com/"
+  },
+  "keywords": "恐怖と強欲指数, 為替介入, 円安, ドル円, 161円, 財務省, 外国為替平衡操作, 日米協調介入, J式・株価実力値, 円の下駄, NISA, 積立投資, オルカン, S&P500, 投資ガイド, Fear & Greed Index Japan"
+}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;900&display=swap" rel="stylesheet">
+
+<!-- ▼ 公開前に、新しいGA4のIDに置き換える（index.html と同じ値） -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-1HCYV3JWGD"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-1HCYV3JWGD');</script>
+<!-- ▼ AdSense（審査と広告表示のためのコード。pub ID は public/ads.txt と同じ） -->
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9496300145102373" crossorigin="anonymous"></script>
+
+<style>
+  :root {
+    --ink: #14284b; --ink-soft: #3a4d70; --paper: #f6f8fb; --surface: #ffffff;
+    --line: #dfe5ee; --muted: #6b7a94;
+    --c-ef: #b3261e; --c-f: #d9822b; --c-n: #8a94a6; --c-g: #3b8f6b; --c-eg: #1f6fb2;
+    --radius: 10px;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+  body {
+    font-family: 'Noto Sans JP','Hiragino Kaku Gothic ProN','Yu Gothic',Meiryo,sans-serif;
+    background: var(--paper); color: var(--ink);
+    line-height: 1.8; font-size: 15px; -webkit-font-smoothing: antialiased;
+  }
+  a { color: inherit; }
+  a:focus-visible, button:focus-visible { outline: 3px solid var(--c-eg); outline-offset: 2px; }
+
+  .site-header { background: var(--ink); color: #fff; }
+  .site-header .inner {
+    max-width: 1080px; margin: 0 auto; padding: 0 24px; height: 60px;
+    display: flex; align-items: center; justify-content: space-between; gap: 24px;
+  }
+  .brand { font-weight: 900; font-size: 18px; letter-spacing: .02em; text-decoration: none; color: #fff; white-space: nowrap; }
+  .brand small { font-weight: 500; font-size: 12px; opacity: .7; margin-left: 10px; }
+  .nav { display: flex; gap: 4px; }
+  .nav a { color: #cdd7ea; text-decoration: none; font-size: 14px; font-weight: 500; padding: 8px 14px; border-radius: 6px; }
+  .nav a:hover { background: rgba(255,255,255,.08); color: #fff; }
+  .nav a[aria-current="page"] { color: #fff; background: rgba(255,255,255,.14); }
+  @media (max-width: 720px) {
+    .site-header .inner { height: auto; padding: 12px 16px; flex-direction: column; align-items: flex-start; gap: 8px; }
+    .brand small { display: none; }
+    .nav { flex-wrap: wrap; }
+    .nav a { padding: 6px 10px; font-size: 13px; }
+  }
+
+  .notice-bar { background: #eaf0f9; border-bottom: 1px solid var(--line); color: var(--ink-soft); font-size: 12.5px; text-align: center; padding: 8px 16px; }
+  .wrap { max-width: 1080px; margin: 0 auto; padding: 0 24px; }
+  @media (max-width: 720px) { .wrap { padding: 0 16px; } }
+
+  /* ── 記事レイアウト ── */
+  .article { max-width: 760px; margin: 0 auto; padding: 40px 0 8px; }
+  .crumbs { font-size: 12.5px; color: var(--muted); margin-bottom: 20px; }
+  .crumbs a { text-decoration: none; }
+  .crumbs a:hover { text-decoration: underline; }
+  .crumbs span { margin: 0 6px; }
+
+  .article h1 { font-size: clamp(26px, 4vw, 34px); font-weight: 900; line-height: 1.45; text-wrap: balance; }
+  .article .lead { margin-top: 16px; color: var(--ink-soft); font-size: 16px; line-height: 1.95; }
+
+  .toc { margin: 32px 0 8px; padding: 20px 24px; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); }
+  .article .toc h2 { font-size: 14px; font-weight: 700; color: var(--ink-soft); margin: 0 0 8px; padding: 0; border: none; line-height: 1.6; }
+  .toc ol { padding-left: 1.4em; font-size: 14.5px; }
+  .toc li { padding: 3px 0; }
+  .toc a { text-decoration: none; color: var(--ink); }
+  .toc a:hover { text-decoration: underline; }
+
+  .article section { padding-top: 44px; scroll-margin-top: 16px; }
+  .article h2 { font-size: 22px; font-weight: 900; line-height: 1.5; padding-left: 14px; border-left: 5px solid var(--ink); margin-bottom: 16px; }
+  .article h3 { font-size: 17px; font-weight: 700; margin: 26px 0 8px; }
+  .article p { font-size: 16px; line-height: 1.95; color: #24365a; margin-top: 14px; }
+  .article section > h2 + p { margin-top: 0; }
+  .article ul { margin: 14px 0 0 1.3em; }
+  .article li { font-size: 16px; line-height: 1.9; color: #24365a; padding: 2px 0; }
+  .article a.inline { color: var(--c-eg); text-underline-offset: 3px; }
+
+  .table-scroll { overflow-x: auto; margin-top: 16px; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); }
+  table.doc { width: 100%; border-collapse: collapse; font-size: 14.5px; min-width: 520px; }
+  table.doc th, table.doc td { text-align: left; padding: 12px 16px; border-bottom: 1px solid var(--line); vertical-align: top; line-height: 1.7; }
+  table.doc tr:last-child th, table.doc tr:last-child td { border-bottom: none; }
+  table.doc thead th { background: #f2f5fa; color: var(--ink-soft); font-weight: 700; white-space: nowrap; }
+  table.doc tbody th { font-weight: 700; white-space: nowrap; background: #fafbfd; width: 9em; }
+  .article ol.clauses { margin: 12px 0 0 1.7em; }
+  .article ol.clauses > li { padding: 3px 0 3px .2em; }
+  .article ol.paren { list-style: none; counter-reset: p; margin: 12px 0 0; }
+  .article ol.paren > li { counter-increment: p; position: relative; padding-left: 2.8em; }
+  .article ol.paren > li::before { content: "(" counter(p) ")"; position: absolute; left: 0; color: var(--ink-soft); font-variant-numeric: tabular-nums; }
+  .enact { margin-top: 36px; padding-top: 16px; border-top: 1px solid var(--line); font-size: 14px; color: var(--muted); }
+  @media (max-width: 720px) {
+    table.doc.stack { min-width: 0; }
+    table.doc.stack thead { display: none; }
+    table.doc.stack, table.doc.stack tbody, table.doc.stack tr, table.doc.stack th, table.doc.stack td { display: block; width: auto; }
+    table.doc.stack tr { padding: 12px 0; border-bottom: 1px solid var(--line); }
+    table.doc.stack tr:last-child { border-bottom: none; }
+    table.doc.stack tbody th { background: none; white-space: normal; border: none; padding: 2px 16px 6px; }
+    table.doc.stack td { border: none; padding: 4px 16px; }
+    table.doc.stack td::before { content: attr(data-label); display: block; font-size: 12px; font-weight: 700; color: var(--muted); margin-bottom: 1px; }
+  }
+  table.doc.narrow { min-width: 0; }
+  table.doc.narrow tbody th { width: 8em; white-space: normal; }
+  @media (max-width: 720px) { table.doc.narrow tbody th { width: 6.5em; } }
+  .zone-dot { display: inline-block; width: 10px; height: 10px; border-radius: 50%; margin-right: 8px; vertical-align: baseline; }
+
+  .callout { margin-top: 20px; padding: 16px 20px; background: #eef3fb; border-left: 4px solid var(--ink); border-radius: 4px; }
+  .callout p { margin: 0; font-size: 15px; line-height: 1.85; }
+  .callout.warn { background: #fff8ec; border-left-color: #d9a441; }
+  .callout.warn p { color: #6a5320; }
+
+  .faq { margin-top: 8px; }
+  .faq details { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); margin-top: 10px; }
+  .faq summary { cursor: pointer; padding: 16px 20px; font-weight: 700; font-size: 16px; line-height: 1.6; list-style: none; display: flex; gap: 12px; }
+  .faq summary::-webkit-details-marker { display: none; }
+  .faq summary::before { content: 'Q'; color: var(--c-eg); font-weight: 900; }
+  .faq details[open] summary { border-bottom: 1px solid var(--line); }
+  .faq .ans { padding: 14px 20px 18px 48px; font-size: 15.5px; line-height: 1.9; color: #24365a; }
+
+  .todo { background: #fff3a3; padding: 1px 6px; border-radius: 3px; font-weight: 700; color: #6b4e00; }
+
+  .cta { margin: 48px 0 0; padding: 24px; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); text-align: center; }
+  .cta p { margin: 0 0 14px; font-size: 15px; }
+  .cta a { display: inline-block; background: var(--ink); color: #fff; text-decoration: none; font-weight: 700; padding: 12px 28px; border-radius: 6px; }
+  .cta a:hover { background: #0e1d38; }
+
+  .disclaimer { margin: 40px auto 0; max-width: 760px; padding: 20px 24px; background: #fff8ec; border: 1px solid #f0dcb6; border-radius: var(--radius); font-size: 13px; color: #6a5320; }
+  .disclaimer strong { display: block; margin-bottom: 4px; }
+
+  footer.site-footer { margin-top: 56px; background: var(--ink); color: #b9c6df; padding: 36px 0 28px; font-size: 13px; }
+  .footer-links { display: flex; flex-wrap: wrap; gap: 8px 24px; margin-bottom: 16px; }
+  .footer-links a { color: #dbe4f5; text-decoration: none; }
+  .footer-links a:hover { text-decoration: underline; }
+  .footer-copy { opacity: .8; font-size: 12px; }
+
+  @media (max-width: 720px) {
+    .article { padding-top: 28px; }
+    .article h2 { font-size: 20px; }
+    .article p, .article li { font-size: 15.5px; }
+    .faq .ans { padding-left: 20px; }
+  }
+
+  .article.wide { max-width: 900px; }
+  .article h1 { text-wrap: balance; }
+  .article small.sub { color: var(--muted); font-size: 12.5px; }
+  .eyebrow { font-size: 13px; font-weight: 700; color: var(--c-eg); letter-spacing: .04em; margin-bottom: 8px; }
+
+  /* 区分チップ */
+  .chip { display: inline-block; font-size: 12px; font-weight: 700; padding: 2px 10px; border-radius: 999px; color: #fff; background: var(--c-n); white-space: nowrap; }
+  .chip.ef { background: var(--c-ef); } .chip.f { background: var(--c-f); } .chip.n { background: var(--c-n); }
+  .chip.g { background: var(--c-g); } .chip.eg { background: var(--c-eg); }
+  .num { font-variant-numeric: tabular-nums; }
+
+  /* 統計バー */
+  .stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(120px, 1fr)); gap: 12px; margin: 24px 0 8px; }
+  .stat { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 14px 16px; }
+  .stat b { display: block; font-size: 24px; font-weight: 900; line-height: 1.3; font-variant-numeric: tabular-nums; }
+  .stat span { font-size: 12px; color: var(--muted); }
+
+  /* フィルター・ページャー */
+  .filters { display: flex; flex-wrap: wrap; gap: 8px; margin: 20px 0 4px; align-items: center; }
+  .filters .lab { font-size: 13px; color: var(--muted); margin-right: 4px; }
+  .filters button, .pager button { font: inherit; font-size: 13.5px; font-weight: 700; padding: 7px 14px; border-radius: 999px; border: 1px solid var(--line); background: var(--surface); color: var(--ink-soft); cursor: pointer; }
+  .filters button:hover, .pager button:hover { border-color: var(--ink-soft); }
+  .filters button[aria-pressed="true"], .pager button[aria-current="true"] { background: var(--ink); color: #fff; border-color: var(--ink); }
+  .pager { display: flex; flex-wrap: wrap; gap: 6px; justify-content: center; margin: 24px 0 0; }
+  .pager button { min-width: 38px; padding: 6px 10px; border-radius: 8px; }
+
+  /* アーカイブの1日分 */
+  .day { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 16px 20px; margin-top: 12px; }
+  .day-head { display: flex; flex-wrap: wrap; gap: 8px 16px; align-items: center; }
+  .day-date { font-weight: 900; font-size: 16px; }
+  .day-score { font-size: 14px; color: var(--ink-soft); display: inline-flex; gap: 6px; align-items: center; }
+  .day-score b { font-size: 18px; font-variant-numeric: tabular-nums; color: var(--ink); }
+  .day p { margin-top: 8px; font-size: 14.5px; line-height: 1.85; color: #24365a; }
+  .day a.more { font-size: 13px; color: var(--c-eg); text-underline-offset: 3px; }
+  .note-small { font-size: 13px; color: var(--muted); margin-top: 16px; line-height: 1.8; }
+
+  /* ブログ一覧 */
+  .post-item { display: block; text-decoration: none; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 20px 22px; margin-top: 14px; }
+  .post-item:hover { border-color: var(--ink-soft); }
+  .post-meta { display: flex; flex-wrap: wrap; gap: 8px 12px; align-items: center; font-size: 13px; color: var(--muted); }
+  .post-title { font-size: 19px; font-weight: 900; line-height: 1.55; margin-top: 8px; color: var(--ink); }
+  .post-excerpt { font-size: 14.5px; color: var(--ink-soft); margin-top: 8px; line-height: 1.85; }
+
+  /* ブログ記事 */
+  .post-label { font-size: 13px; font-weight: 700; color: var(--c-eg); }
+  .summary-box { margin: 24px 0 8px; padding: 18px 22px; background: #eef3fb; border: 1px solid #d5e0f2; border-radius: var(--radius); }
+  .summary-box h2 { font-size: 15px !important; border: none !important; padding: 0 !important; margin: 0 0 8px !important; color: var(--ink-soft); }
+  .summary-box ul { margin: 0 0 0 1.2em; }
+  .summary-box li { font-size: 15.5px; padding: 3px 0; }
+  .tags { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 28px; }
+  .tags span { font-size: 13px; color: var(--ink-soft); background: #eef2f8; padding: 4px 12px; border-radius: 999px; }
+  .sources { margin-top: 36px; padding-top: 16px; border-top: 1px solid var(--line); font-size: 13px; color: var(--muted); line-height: 1.9; }
+  .article table.doc td.r, .article table.doc th.r { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+  .article h3.tblcap { font-size: 15px; margin: 22px 0 6px; color: var(--ink-soft); }
+  .lead-links { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 18px; }
+  .lead-links a { font-size: 14px; font-weight: 700; text-decoration: none; padding: 9px 18px; border-radius: 8px; background: var(--ink); color: #fff; }
+  .lead-links a.sub { background: var(--surface); color: var(--ink); border: 1px solid var(--line); }
+
+  @media (prefers-reduced-motion: reduce) { * { transition: none !important; scroll-behavior: auto !important; } }
+</style>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="inner">
+    <a class="brand" href="/">Fear &amp; Greed Index Japan<small>恐怖と強欲指数</small></a>
+    <nav class="nav" aria-label="メインメニュー">
+      <a href="/">ダッシュボード</a>
+      <a href="/archive">市況アーカイブ</a>
+      <a href="/blog" aria-current="page">ブログ</a>
+      <a href="/guide">投資ガイド</a>
+      <a href="/about">サイトについて</a>
+    </nav>
+  </div>
+</header>
+
+<div class="notice-bar">
+  本サイトは投資判断の助言を目的としたものではありません。投資はご自身の判断と責任でお願いします。
+</div>
+
+<main>
+  <div class="wrap">
+    <article class="article wide">
+      <nav class="crumbs" aria-label="パンくずリスト"><a href="/">ホーム</a><span>&gt;</span><a href="/blog">ブログ</a><span>&gt;</span>為替介入と恐怖と強欲指数（投資ガイド）</nav>
+<nav class="pn-top" aria-label="前後の記事"><a rel="prev" href="/blog/20261221">‹ 前の記事 12/21（月）</a><a rel="next" href="/blog/20261222">次の記事 12/22（火） ›</a></nav>
+<div class="post-label">投資ガイド ｜ 独自分析 ｜ 2026年12月22日（火）</div>
+<h1>ドル円161円台後半、為替介入なら恐怖と強欲指数はどう動く？<br><span style="font-size:.66em;font-weight:700;color:var(--ink-soft)">2026年の介入6日・27兆円と「円の下駄」から試算、NISAの外国株への影響｜Fear &amp; Greed Index Japan</span></h1>
+<p class="lead">12月22日の東京外国為替市場で、ドル円は1ドル＝161.68円前後と、161円台後半で取引されています。財務大臣や財務官は円安をけん制する発言を続けており、市場では「また為替介入があるのでは」という見方がくすぶっています。では、介入で急に円高になったら、当サイトの恐怖と強欲指数はどれだけ下がるのでしょうか。結論から言うと、<strong>指数への直接の影響は大きくありません</strong>。いまの素値52.55のうち、為替が支えている分は8.7だけです。投資家にとってもっと大事なのは、外国株の円での評価額と、介入がほかのショックと重なったときの株価の動きです。</p>
+<div class="callout"><p><strong>この記事の要点</strong><br>・2026年の円買い介入は6日間で合計27.1兆円。1年の額として1991年以降で最大<br>・為替の点数はいま87。介入でこれが5まで下がっても、指数の下げは計算上9ポイントほど<br>・「円の下駄」は12月16日の5.6から3.9に縮み、指数は円安頼みではなくなりつつある<br>・NISAで外国株に積み立てる人は、円高で評価額が減る一方、同じ金額で買える口数は増える</p></div>
+<div class="callout"><p><strong>データの更新について：</strong>この記事の日本株の指数は、12月22日12時14分に更新されたデータで、22日分は取引時間中の値による暫定値です。大引け後に変わることがあります。また、12月21日の値は再計算され、けさの記事でお伝えした39から38に変わりました（株価の強さ89→71、安全資産への選好75→77）。</p></div>
+<section id="s1"><h2>① きょうの市場：株は小動き、円は161円台後半</h2>
+<h3 class="tblcap">表1：12月22日の市場（株価は前引け、為替は共同通信の午前10時の値で、どちらも大引けの値ではありません）</h3><div class="table-scroll"><table class="doc"><thead><tr><th>項目</th><th class="r">値</th><th class="r">前の営業日との差</th></tr></thead><tbody><tr><td>日経平均（前引け）</td><td class="r"><strong>61,489.32円</strong></td><td class="r">+50.56円（+0.08%）</td></tr><tr><td>TOPIX（前引け）</td><td class="r">3,932.89</td><td class="r">+23.20（+0.59%）</td></tr><tr><td>東証プライムの売買代金（前場）</td><td class="r">約3.43兆円</td><td class="r">—</td></tr><tr><td>ドル円（午前10時）</td><td class="r"><strong>161.68円</strong></td><td class="r">0.05円の円高</td></tr><tr><td>ユーロ円（午前10時）</td><td class="r">173.01円</td><td class="r">0.37円の円安</td></tr><tr><td>恐怖と強欲指数（日本、暫定）</td><td class="r"><strong>45</strong>（中立）</td><td class="r">+7</td></tr><tr><td>恐怖と強欲指数（米国、CNN）</td><td class="r">40（恐怖）</td><td class="r">+1</td></tr></tbody></table></div>
+<p>日経平均は朝方に300円を超えて下げる場面がありましたが、値上がりする銘柄が多く、前引けは4日続けての上昇でした。半導体などAI関連の株が売られる一方で、ほかの銘柄に買いが広がった午前です。為替は、クリスマス休暇を前に欧米の参加者が少なく、大きな動きはありませんでした。それでも水準は161円台後半と高く、2026年の円安の最高値（7月23日の163.99円）まであと2円余りのところにいます。</p>
+<p>指数は取引時間中のデータで45まで上がり、10月14日以来の「中立」に入りました。11月20日の急落が計算の期間から外れたことで、変動性や株価の強さの点数が大きく戻っています。この流れは<a href="/blog/20261222">けさの市況</a>で詳しく説明しました。</p>
+</section>
+<section id="s2"><h2>② 一次資料：2026年の介入は6日で27兆円</h2>
+<p>まず、実際にどれだけの介入があったのかを確かめます。財務省は「外国為替平衡操作の実施状況」で、介入の日と金額を公表しています。為替介入とは、政府が日銀を通じてドルを売って円を買い、急な円安を抑えることです。</p>
+<h3 class="tblcap">表2：2026年の円買い介入（金額は財務省「外国為替平衡操作の実施状況」、7〜9月分は11月公表。高値・安値はOANDA証券の集計。下げ幅と割合は当サイトの計算）</h3><div class="table-scroll"><table class="doc"><thead><tr><th>実施日</th><th class="r">金額</th><th class="r">その日の高値</th><th class="r">その日の安値</th><th class="r">高値からの下げ</th><th>メモ</th></tr></thead><tbody><tr><td>4/30（木）</td><td class="r"><strong>6.28兆円</strong></td><td class="r">160.72円</td><td class="r">155.56円</td><td class="r">5.16円（-3.2%）</td><td>財務相が「断固たる措置を取るタイミングが近づいている」と発言した日</td></tr><tr><td>5/4（月）</td><td class="r"><strong>0.78兆円</strong></td><td class="r">157.30円</td><td class="r">155.71円</td><td class="r">1.59円（-1.0%）</td><td>日本は祝日</td></tr><tr><td>5/6（水）</td><td class="r"><strong>4.68兆円</strong></td><td class="r">157.92円</td><td class="r">155.03円</td><td class="r">2.89円（-1.8%）</td><td>連休明け</td></tr><tr><td>7/30（木）</td><td class="r"><strong>7.98兆円</strong></td><td class="r">163.74円</td><td class="r">157.97円</td><td class="r">5.77円（-3.5%）</td><td>1日の円買いとして過去最大</td></tr><tr><td>7/31（金）</td><td class="r"><strong>5.55兆円</strong></td><td class="r">160.88円</td><td class="r">157.17円</td><td class="r">3.71円（-2.3%）</td><td>米国と協調（米財務省も円買い）</td></tr><tr><td>8/3（月）</td><td class="r"><strong>1.87兆円</strong></td><td class="r">157.88円</td><td class="r">155.22円</td><td class="r">2.66円（-1.7%）</td><td>週明けの東京市場</td></tr><tr><td><strong>合計</strong></td><td class="r"><strong>27.13兆円</strong></td><td class="r"></td><td class="r"></td><td class="r"></td><td>6日間</td></tr></tbody></table></div>
+<svg viewBox="0 0 820 244" width="100%" role="img" aria-label="2026年の円買い介入の金額（兆円）" style="max-width:820px;display:block;margin:6px 0 4px"><line x1="154.0" x2="154.0" y1="10" y2="214" stroke="#9aa6b8" stroke-width="1.2"/><text x="140" y="31.0" text-anchor="end" font-size="13" fill="#14284b">4/30（木）</text><rect x="154.0" y="17" width="464.5" height="20" rx="3" fill="#1f6fb2" opacity="0.85"/><text x="612.5" y="31.0" text-anchor="end" font-size="12.5" font-weight="700" fill="#ffffff">6.28兆円</text><text x="140" y="65.0" text-anchor="end" font-size="13" fill="#14284b">5/4（月）</text><rect x="154.0" y="51" width="57.7" height="20" rx="3" fill="#1f6fb2" opacity="0.85"/><text x="217.7" y="65.0" text-anchor="start" font-size="12.5" font-weight="700" fill="#1f6fb2">0.78兆円</text><text x="140" y="99.0" text-anchor="end" font-size="13" fill="#14284b">5/6（水）</text><rect x="154.0" y="85" width="345.9" height="20" rx="3" fill="#1f6fb2" opacity="0.85"/><text x="505.9" y="99.0" text-anchor="start" font-size="12.5" font-weight="700" fill="#1f6fb2">4.68兆円</text><text x="140" y="133.0" text-anchor="end" font-size="13" fill="#14284b">7/30（木）</text><rect x="154.0" y="119" width="590.0" height="20" rx="3" fill="#1f6fb2" opacity="0.85"/><text x="738.0" y="133.0" text-anchor="end" font-size="12.5" font-weight="700" fill="#ffffff">7.98兆円</text><text x="140" y="167.0" text-anchor="end" font-size="13" fill="#14284b">7/31（金）</text><rect x="154.0" y="153" width="410.7" height="20" rx="3" fill="#1f6fb2" opacity="0.85"/><text x="570.7" y="167.0" text-anchor="start" font-size="12.5" font-weight="700" fill="#1f6fb2">5.55兆円</text><text x="140" y="201.0" text-anchor="end" font-size="13" fill="#14284b">8/3（月）</text><rect x="154.0" y="187" width="138.4" height="20" rx="3" fill="#1f6fb2" opacity="0.85"/><text x="298.4" y="201.0" text-anchor="start" font-size="12.5" font-weight="700" fill="#1f6fb2">1.87兆円</text><text x="150" y="236" font-size="11.5" fill="#6b7a94">財務省の公表値。7月30日の7.98兆円は1日の円買いとして過去最大</text></svg>
+<p>7月30日から8月3日までの3日間だけで15.4兆円です。7月31日は米国の財務省も円を買う「日米協調介入」で、報道によれば日米の協調は1998年以来28年ぶりでした。1日のうちに5円前後も円高に動いた日がある一方、どの回もその後に円安へ戻っています。4〜5月の介入の高値（160.72円）は、約1か月半後の6月に上回りました。7月の介入の高値（163.74円）はまだ超えていません。</p>
+<h3 class="tblcap">表3：2022年以降の円買い介入と外貨準備高（財務省の公表値。2026年は9月までの集計で、8月4日以降の介入の公表はありません）</h3><div class="table-scroll"><table class="doc"><thead><tr><th>年</th><th class="r">介入した日数</th><th class="r">金額（円買い）</th></tr></thead><tbody><tr><td>2022年</td><td class="r">3日</td><td class="r">9.19兆円</td></tr><tr><td>2023年</td><td class="r">0日</td><td class="r">なし</td></tr><tr><td>2024年</td><td class="r">4日</td><td class="r">15.32兆円</td></tr><tr><td>2025年</td><td class="r">0日</td><td class="r">なし</td></tr><tr><td>2026年（9月まで）</td><td class="r">6日</td><td class="r">27.13兆円</td></tr><tr><td>（参考）外貨準備高 2026年11月末</td><td class="r">—</td><td class="r">1,168.5億ドル（前月比-10.7億ドル）</td></tr></tbody></table></div>
+<p>外貨準備高は、介入に使えるお金の大もとです。11月末で1兆1,684億ドル（約189兆円）あります。27兆円を使った年でも、残高はまだ大きいことが分かります。ただし、介入は円安の流れを変えるものではなく、急すぎる動きをならすためのものとされています。介入があっても、金利の差など円安の大きな理由が変わらなければ、また円安に戻ることがあります。</p>
+</section>
+<section id="s3"><h2>③ 当局の発言：11月から「けん制」が続いている</h2>
+<h3 class="tblcap">表4：円安についての主な発言（東京報道新聞、神奈川新聞（共同通信）、みんかぶの記事から当サイトが整理）</h3><div class="table-scroll"><table class="doc"><thead><tr><th>日付</th><th>発言した人</th><th>主な内容</th><th>そのころのドル円</th></tr></thead><tbody><tr><td>11/12（木）</td><td>三村財務官</td><td>「ここ数日の動きは速過ぎる印象を強く持っている」。夏の介入にも触れて投機をけん制</td><td>160円に迫る</td></tr><tr><td>12/2（水）</td><td>片山財務相</td><td>円安について「断固たる措置を含めて私たちの立場は変わらない」</td><td>160円台</td></tr><tr><td>12/11（金）</td><td>片山財務相</td><td>必要があればいつでもためらわずに果断な措置を取る</td><td>161.60円付近</td></tr><tr><td>12/11（金）</td><td>三村財務官</td><td>米国の指標に為替が過剰に反応しており、行き過ぎた動きは是正される</td><td>同上</td></tr></tbody></table></div>
+<p>みんかぶの記事は、12月11日の発言への市場の反応は薄かったと伝えています。円が売られたというより、ドルが買われた動きだったためです。介入は円を買う手段なので、ドル高が原因の円安には効きにくいという見方もあります。発言が強まるほど介入が近いとは限りません。それでも、160円を超える水準が続くなかで「いつでも動ける」という姿勢は崩していない、と読むのが自然です。</p>
+</section>
+<section id="s4"><h2>④ 為替の点数と「円の下駄」はいまいくつ？</h2>
+<p>当サイトの日本株の指数では、6つの指標の1つが「為替（円）」です。ドル円の20営業日の変化率を、過去約250営業日の中で順位づけします。円安が速いほど点数が高く、「強欲」寄りになります。ウェイトは10%です。いまの変化率は+1.71%で、点数は87です。</p>
+<svg viewBox="0 0 820 226" width="100%" role="img" aria-label="12月22日（暫定）の6指標の点数" style="max-width:820px;display:block;margin:6px 0 4px"><line x1="150.0" x2="150.0" y1="18" y2="214" stroke="#dfe5ee" stroke-dasharray="3 3"/><text x="150.0" y="14" text-anchor="middle" font-size="10.5" fill="#6b7a94">0</text><line x1="305.0" x2="305.0" y1="18" y2="214" stroke="#dfe5ee" stroke-dasharray="3 3"/><text x="305.0" y="14" text-anchor="middle" font-size="10.5" fill="#6b7a94">25</text><line x1="429.0" x2="429.0" y1="18" y2="214" stroke="#dfe5ee" stroke-dasharray="3 3"/><text x="429.0" y="14" text-anchor="middle" font-size="10.5" fill="#6b7a94">45</text><line x1="491.0" x2="491.0" y1="18" y2="214" stroke="#dfe5ee" stroke-dasharray="3 3"/><text x="491.0" y="14" text-anchor="middle" font-size="10.5" fill="#6b7a94">55</text><line x1="615.0" x2="615.0" y1="18" y2="214" stroke="#dfe5ee" stroke-dasharray="3 3"/><text x="615.0" y="14" text-anchor="middle" font-size="10.5" fill="#6b7a94">75</text><line x1="770.0" x2="770.0" y1="18" y2="214" stroke="#dfe5ee" stroke-dasharray="3 3"/><text x="770.0" y="14" text-anchor="middle" font-size="10.5" fill="#6b7a94">100</text><text x="140" y="42.0" text-anchor="end" font-size="13" fill="#14284b">市場モメンタム</text><rect x="150" y="29" width="620" height="18" rx="3" fill="#eef2f7"/><rect x="150" y="29" width="86.8" height="18" rx="3" fill="#b3261e" opacity="0.9"/><text x="242.8" y="42.0" font-size="12.5" font-weight="700" fill="#b3261e">14</text><text x="140" y="74.0" text-anchor="end" font-size="13" fill="#14284b">変動性</text><rect x="150" y="61" width="620" height="18" rx="3" fill="#eef2f7"/><rect x="150" y="61" width="353.4" height="18" rx="3" fill="#3b8f6b" opacity="0.9"/><text x="509.4" y="74.0" font-size="12.5" font-weight="700" fill="#3b8f6b">57</text><text x="140" y="106.0" text-anchor="end" font-size="13" fill="#14284b">株価の強さ</text><rect x="150" y="93" width="620" height="18" rx="3" fill="#eef2f7"/><rect x="150" y="93" width="483.6" height="18" rx="3" fill="#1f6fb2" opacity="0.9"/><text x="639.6" y="106.0" font-size="12.5" font-weight="700" fill="#1f6fb2">78</text><text x="140" y="138.0" text-anchor="end" font-size="13" fill="#14284b">短期の過熱感</text><rect x="150" y="125" width="620" height="18" rx="3" fill="#eef2f7"/><rect x="150" y="125" width="372.0" height="18" rx="3" fill="#3b8f6b" opacity="0.9"/><text x="528.0" y="138.0" font-size="12.5" font-weight="700" fill="#3b8f6b">60</text><text x="140" y="170.0" text-anchor="end" font-size="13" fill="#14284b">為替（円）</text><rect x="150" y="157" width="620" height="18" rx="3" fill="#eef2f7"/><rect x="150" y="157" width="539.4" height="18" rx="3" fill="#1f6fb2" opacity="0.9"/><text x="695.4" y="170.0" font-size="12.5" font-weight="700" fill="#1f6fb2">87</text><text x="140" y="202.0" text-anchor="end" font-size="13" fill="#14284b">安全資産への選好</text><rect x="150" y="189" width="620" height="18" rx="3" fill="#eef2f7"/><rect x="150" y="189" width="334.8" height="18" rx="3" fill="#8a94a6" opacity="0.9"/><text x="490.8" y="202.0" font-size="12.5" font-weight="700" fill="#8a94a6">54</text></svg>
+<h3 class="tblcap">表5：為替の点数と「円の下駄」（為替の寄与＝点数×0.10。株価実力値＝為替以外の5指標の合計÷0.9の3日平均。円の下駄＝素値の3日平均−株価実力値。12月22日は暫定。当サイトの計算）</h3><div class="table-scroll"><table class="doc"><thead><tr><th>日付</th><th class="r">指数</th><th class="r">素値</th><th class="r">為替の点数</th><th class="r">為替の寄与</th><th class="r">為替の割合</th><th class="r">株価実力値（3日）</th><th class="r">円の下駄</th></tr></thead><tbody><tr><td>12/11（金）</td><td class="r"><strong>24</strong></td><td class="r">18.05</td><td class="r">63</td><td class="r">6.3</td><td class="r">34.9%</td><td class="r">19.9</td><td class="r">+4.4</td></tr><tr><td>12/14（月）</td><td class="r"><strong>22</strong></td><td class="r">20.40</td><td class="r">62</td><td class="r">6.2</td><td class="r">30.4%</td><td class="r">17.8</td><td class="r">+4.3</td></tr><tr><td>12/15（火）</td><td class="r"><strong>20</strong></td><td class="r">23.00</td><td class="r">77</td><td class="r">7.7</td><td class="r">33.5%</td><td class="r">15.3</td><td class="r">+5.2</td></tr><tr><td>12/16（水）</td><td class="r"><strong>22</strong></td><td class="r">24.30</td><td class="r">79</td><td class="r">7.9</td><td class="r">32.5%</td><td class="r">17.0</td><td class="r">+5.6</td></tr><tr><td>12/17（木）</td><td class="r"><strong>26</strong></td><td class="r">31.55</td><td class="r">87</td><td class="r">8.7</td><td class="r">27.6%</td><td class="r">20.2</td><td class="r">+6.1</td></tr><tr><td>12/18（金）</td><td class="r"><strong>29</strong></td><td class="r">32.40</td><td class="r">66</td><td class="r">6.6</td><td class="r">20.4%</td><td class="r">24.1</td><td class="r">+5.3</td></tr><tr><td>12/21（月）</td><td class="r"><strong>38</strong></td><td class="r">50.55</td><td class="r">87</td><td class="r">8.7</td><td class="r">17.2%</td><td class="r">33.5</td><td class="r">+4.6</td></tr><tr><td>12/22（火）</td><td class="r"><strong>45</strong></td><td class="r">52.55</td><td class="r">87</td><td class="r">8.7</td><td class="r">16.6%</td><td class="r">41.3</td><td class="r">+3.9</td></tr></tbody></table></div>
+<svg viewBox="0 0 820 312" width="100%" role="img" aria-label="円の下駄の推移" style="max-width:820px;display:block;margin:6px 0 4px"><line x1="154.0" x2="154.0" y1="10" y2="282" stroke="#9aa6b8" stroke-width="1.2"/><text x="140" y="31.0" text-anchor="end" font-size="13" fill="#14284b">12/11（金）</text><rect x="154.0" y="17" width="427.5" height="20" rx="3" fill="#1f6fb2" opacity="0.85"/><text x="587.5" y="31.0" text-anchor="start" font-size="12.5" font-weight="700" fill="#1f6fb2">+4.4</text><text x="140" y="65.0" text-anchor="end" font-size="13" fill="#14284b">12/14（月）</text><rect x="154.0" y="51" width="413.0" height="20" rx="3" fill="#1f6fb2" opacity="0.85"/><text x="573.0" y="65.0" text-anchor="start" font-size="12.5" font-weight="700" fill="#1f6fb2">+4.3</text><text x="140" y="99.0" text-anchor="end" font-size="13" fill="#14284b">12/15（火）</text><rect x="154.0" y="85" width="505.2" height="20" rx="3" fill="#1f6fb2" opacity="0.85"/><text x="653.2" y="99.0" text-anchor="end" font-size="12.5" font-weight="700" fill="#ffffff">+5.2</text><text x="140" y="133.0" text-anchor="end" font-size="13" fill="#14284b">12/16（水）</text><rect x="154.0" y="119" width="540.2" height="20" rx="3" fill="#1f6fb2" opacity="0.85"/><text x="688.2" y="133.0" text-anchor="end" font-size="12.5" font-weight="700" fill="#ffffff">+5.6</text><text x="140" y="167.0" text-anchor="end" font-size="13" fill="#14284b">12/17（木）</text><rect x="154.0" y="153" width="590.0" height="20" rx="3" fill="#1f6fb2" opacity="0.85"/><text x="738.0" y="167.0" text-anchor="end" font-size="12.5" font-weight="700" fill="#ffffff">+6.1</text><text x="140" y="201.0" text-anchor="end" font-size="13" fill="#14284b">12/18（金）</text><rect x="154.0" y="187" width="516.7" height="20" rx="3" fill="#1f6fb2" opacity="0.85"/><text x="664.7" y="201.0" text-anchor="end" font-size="12.5" font-weight="700" fill="#ffffff">+5.3</text><text x="140" y="235.0" text-anchor="end" font-size="13" fill="#14284b">12/21（月）</text><rect x="154.0" y="221" width="451.1" height="20" rx="3" fill="#1f6fb2" opacity="0.85"/><text x="599.1" y="235.0" text-anchor="end" font-size="12.5" font-weight="700" fill="#ffffff">+4.6</text><text x="140" y="269.0" text-anchor="end" font-size="13" fill="#14284b">12/22（火）</text><rect x="154.0" y="255" width="375.6" height="20" rx="3" fill="#1f6fb2" opacity="0.85"/><text x="535.6" y="269.0" text-anchor="start" font-size="12.5" font-weight="700" fill="#1f6fb2">+3.9</text><text x="150" y="304" font-size="11.5" fill="#6b7a94">素値の3日平均−株価実力値。プラスは円安が指数を押し上げている分</text></svg>
+<p>注目したいのは、為替の点数が87と高いままなのに、素値に占める為替の割合が16.6%まで下がったことです。12月上旬には30%を超え、J式4シグナルの「為替の下支え」（40%以上）が点灯したこともありました。いまは、株価の強さや変動性など、株そのものの指標が戻ってきました。円の下駄も5.6から3.9に縮んでいます。言いかえると、指数は「円安で底上げされた数字」から「株の動きで上がった数字」に変わりつつあります。このため、介入で円の支えが外れても、指数への打撃は前より小さくなります。</p>
+</section>
+<section id="s5"><h2>⑤ 試算：介入で円高になったら、指数はいくつになる？</h2>
+<p>表示される指数は、直近3営業日の素値の平均です。12月21日と22日の素値の合計は103.10です。ここで「ほかの5つの指標はきょうと同じ」と置き、為替の点数だけが変わった場合を計算しました。</p>
+<h3 class="tblcap">表6：為替の点数だけが変わった場合の指数の試算（ほかの5指標は12月22日の暫定値のまま。指数は四捨五入。当サイトの計算）</h3><div class="table-scroll"><table class="doc"><thead><tr><th>為替の点数</th><th class="r">点数</th><th class="r">その日の素値</th><th class="r">いまとの差</th><th class="r">翌営業日の指数</th><th class="r">3日続いたときの指数</th></tr></thead><tbody><tr><td>変わらない（いま）</td><td class="r">87</td><td class="r">52.55</td><td class="r">±0.00</td><td class="r"><strong>52</strong>（中立）</td><td class="r"><strong>53</strong>（中立）</td></tr><tr><td>過去1年の真ん中</td><td class="r">50</td><td class="r">48.85</td><td class="r">−3.70</td><td class="r"><strong>51</strong>（中立）</td><td class="r"><strong>49</strong>（中立）</td></tr><tr><td>円高ぎみ</td><td class="r">25</td><td class="r">46.35</td><td class="r">−6.20</td><td class="r"><strong>50</strong>（中立）</td><td class="r"><strong>46</strong>（中立）</td></tr><tr><td>過去1年でもっとも急な円高に近い</td><td class="r">5</td><td class="r">44.35</td><td class="r">−8.20</td><td class="r"><strong>49</strong>（中立）</td><td class="r"><strong>44</strong>（恐怖）</td></tr></tbody></table></div>
+<p>為替の点数が87から5まで下がっても、翌日の指数は49前後で「中立」のままです。同じ状態が3日続いて、ようやく44の「恐怖」に入ります。為替のウェイトは10%なので、どれだけ急な円高でも、指数を直接動かせるのは最大で約9ポイントです。ただし、これは「株価が動かなければ」という前提です。実際には、急な円高は輸出企業の株を下げ、市場モメンタムや変動性の点数も動かします。指数が大きく下がるとしたら、その原因の多くは為替そのものより、株価の反応のほうになります。</p>
+<p>では、ドル円がいくらになると為替の点数が下がるのでしょうか。変化率と円相場の関係から逆算すると、20営業日前のドル円は約159.0円です。</p>
+<h3 class="tblcap">表7：ドル円の水準と為替の点数の目安（20営業日前の値は、いまの変化率から逆算。最小・中央値・最大は過去約250営業日の値。20営業日前の値は日がたつと変わるため、あくまで目安です。当サイトの計算）</h3><div class="table-scroll"><table class="doc"><thead><tr><th>ドル円の水準</th><th class="r">20営業日の変化率</th><th>過去1年の中での位置</th><th>為替の点数の目安</th></tr></thead><tbody><tr><td>約166.0円</td><td class="r">+4.44%</td><td>過去1年でもっとも急な円安と同じ</td><td>100に近い</td></tr><tr><td><strong>161.68円（いま）</strong></td><td class="r">+1.71%</td><td>かなり速い円安</td><td>87</td></tr><tr><td>約160.0円</td><td class="r">+0.67%</td><td>過去1年の真ん中（中央値）</td><td>50</td></tr><tr><td>約159.0円</td><td class="r">±0.00%</td><td>20営業日前と同じ</td><td>50より下</td></tr><tr><td>約153.2円</td><td class="r">−3.64%</td><td>過去1年でもっとも急な円高と同じ</td><td>0に近い</td></tr></tbody></table></div>
+<p>7月30日の介入では、1日で163.74円から157.97円まで約3.5%円高になりました。いま同じ幅で動けば、ドル円は156円前後です。20営業日前の約159円よりも円高になるので、為替の点数は真ん中の50を大きく下回るとみられます。一方、2円ほどの円高なら、点数は真ん中の50前後に戻るだけです。「介入＝指数の急落」と考える必要はないということです。</p>
+</section>
+<section id="s6"><h2>⑥ 過去の介入のあと、日経平均はどう動いた？</h2>
+<p>次に、株価の反応を見ます。2026年夏と2024年夏では、同じ円買い介入でも、日本株の動きが正反対でした。</p>
+<h3 class="tblcap">表8：2026年7〜8月の介入の前後の日経平均（当サイトの過去の記事で確認した終値。8月6日〜14日は省略。騰落率は当サイトの計算）</h3><div class="table-scroll"><table class="doc"><thead><tr><th>日付</th><th class="r">日経平均の終値</th><th class="r">前の日との差</th><th class="r">7月29日からの騰落率</th><th>できごと</th></tr></thead><tbody><tr><td>7/29（水）</td><td class="r">61,434.19円</td><td class="r">—</td><td class="r">—</td><td>介入の前の日</td></tr><tr><td>7/30（木）</td><td class="r">61,867.43円</td><td class="r">+0.7%</td><td class="r"><strong>+0.7%</strong></td><td>円買い7.98兆円</td></tr><tr><td>7/31（金）</td><td class="r">64,362.02円</td><td class="r">+4.0%</td><td class="r"><strong>+4.8%</strong></td><td>日米協調介入 5.55兆円</td></tr><tr><td>8/3（月）</td><td class="r">63,754.90円</td><td class="r">−0.9%</td><td class="r"><strong>+3.8%</strong></td><td>円買い1.87兆円（この年の最後）</td></tr><tr><td>8/4（火）</td><td class="r">63,957.53円</td><td class="r">+0.3%</td><td class="r"><strong>+4.1%</strong></td><td></td></tr><tr><td>8/5（水）</td><td class="r">66,300.44円</td><td class="r">+3.7%</td><td class="r"><strong>+7.9%</strong></td><td></td></tr><tr><td>8/17（月）</td><td class="r">69,220.25円</td><td class="r">—</td><td class="r"><strong>+12.7%</strong></td><td>2週間後</td></tr></tbody></table></div>
+<p>2026年の夏は、介入のあとも日経平均は上がりました。協調介入の7月31日は+4.0%、2週間後の8月17日には7月29日から+12.7%です。円高は輸出企業には逆風ですが、「行き過ぎた円安が止まる」という安心感や、ほかの材料のほうが強かったとみられます。</p>
+<p>反対の例が2024年です。2024年7月11日に3.17兆円の介入があり、そのときのドル円は東京の夕方で161.63円でした。その後、米国の雇用統計が予想を大きく下回ったことなどが重なり、8月5日には一時142円台まで円高が進みました。この日の日経平均は4,451.28円安の31,458.42円（-12.4%）で、下げ幅は過去最大でした。161円台から142円台へは、約12%の円高です。介入だけでなく、米国の景気不安と円を借りた取引の巻き戻しが重なった結果でした。</p>
+<p>2つの例から言えるのは、介入そのものより、介入のあとに「何が重なるか」で株価の動きが決まるということです。年末年始は取引する人が少なく、相場が一方に動きやすい時期です。米国の指標や日銀の次の一手と重なったときに、値動きが大きくなりやすい点は覚えておきましょう。</p>
+</section>
+<section id="s7"><h2>⑦ NISAで外国株に積み立てる人への影響</h2>
+<p>全世界株やS&amp;P500の投資信託は、ドルなど外国のお金で株を持っています。円高になると、株価が変わらなくても、円で見た評価額は下がります。100万円分を持っている場合で計算しました。</p>
+<h3 class="tblcap">表9：円高になったときの外国株の評価額と、積立で買えるドルの量（為替の影響だけを取り出した試算。為替ヘッジなしの投資信託を想定。手数料・税金は含まない。当サイトの計算）</h3><div class="table-scroll"><table class="doc"><thead><tr><th>ドル円</th><th class="r">いまからの円高の幅</th><th class="r">100万円分の評価額（株価は変わらない場合）</th><th class="r">評価額の差</th><th class="r">毎月3万円で買えるドル</th></tr></thead><tbody><tr><td><strong>161.68円</strong></td><td class="r">—</td><td class="r">1,000,000円</td><td class="r">—</td><td class="r">185.6ドル</td></tr><tr><td>158円</td><td class="r">-2.3%</td><td class="r">977,239円</td><td class="r">-22,761円</td><td class="r">189.9ドル</td></tr><tr><td>155円</td><td class="r">-4.1%</td><td class="r">958,684円</td><td class="r">-41,316円</td><td class="r">193.5ドル</td></tr><tr><td>150円</td><td class="r">-7.2%</td><td class="r">927,759円</td><td class="r">-72,241円</td><td class="r">200.0ドル</td></tr><tr><td>145円</td><td class="r">-10.3%</td><td class="r">896,833円</td><td class="r">-103,167円</td><td class="r">206.9ドル</td></tr></tbody></table></div>
+<p>7月の介入の日と同じ約3.5%の円高なら、100万円は約96万5,000円になります。2024年夏のような約12%の円高なら、約88万円です。株価が同時に下がれば、減り方はもっと大きくなります。一方で、積立には良い面もあります。毎月3万円で買えるドルは、162円なら約186ドル、150円なら200ドルです。円高の時期に買った分は、同じお金でより多くの口数を買えたことになります。</p>
+<p>つまり、毎月決まった額を積み立てている人にとって、介入による円高は「評価額が一時的に減るできごと」であり、「安く買える月が来るできごと」でもあります。積立を止める理由にはなりません。注意したいのは、円安で評価額が膨らんだのを見て、まとまったお金を一度に外国株に入れる場合です。そのときは、いまの評価額の一部が円安の下駄であることを意識しておきたいところです。</p>
+</section>
+<section id="s8"><h2>⑧ J式4シグナルと、「中立」の日からの統計</h2>
+<h3 class="tblcap">表10：12月22日（暫定）のJ式4シグナル（定義は/blog/20261201-signals）</h3><div class="table-scroll"><table class="doc"><thead><tr><th>J式シグナル</th><th>状態</th><th>いまの値</th><th>ひとこと</th></tr></thead><tbody><tr><td><strong>① 恐怖の長期化</strong></td><td><span class="chip g">消灯</span></td><td>指数45（中立、暫定）</td><td>極度の恐怖は12月17日に終わった</td></tr><tr><td><strong>② 変動性ブレーキ</strong></td><td><span class="chip g">消灯</span></td><td>変動性の点数 57</td><td>10以下で点灯。値動きは落ち着いてきた</td></tr><tr><td><strong>③ 為替の下支え</strong></td><td><span class="chip g">消灯</span></td><td>為替の割合 16.6%</td><td>40%以上で点灯。円安への頼り方は小さくなった</td></tr><tr><td><strong>④ 日米温度差</strong></td><td><span class="chip g">消灯</span></td><td>日本45−米国40＝+5</td><td>15以上で点灯（第11回）</td></tr></tbody></table></div>
+<p>4つのシグナルはすべて消えています。とくに③は、介入の影響を考えるうえで大切です。為替の割合が40%を超えていた時期なら、介入は指数の半分近い支えを外すことになりました。いまは6分の1ほどです。</p>
+<h3 class="tblcap">表11：指数の区分ごとの、その後の日経平均の騰落率（2018年7月20日〜2026年12月21日、当サイト集計。配当・手数料・税金は含まない）</h3><div class="table-scroll"><table class="doc"><thead><tr><th>指数の区分</th><th class="r">日数</th><th class="r">5営業日後の中央値</th><th class="r">上がった割合</th><th class="r">20営業日後の中央値</th><th class="r">上がった割合</th><th class="r">下位10%</th><th class="r">60営業日後の中央値</th><th class="r">上がった割合</th></tr></thead><tbody><tr><td>恐怖（25〜44）</td><td class="r">533日</td><td class="r">+0.49%</td><td class="r">58.9%</td><td class="r">+1.64%</td><td class="r">62.5%</td><td class="r">−5.62%</td><td class="r">+1.61%</td><td class="r">57.8%</td></tr><tr><td>中立（45〜54）</td><td class="r">306日</td><td class="r">+0.30%</td><td class="r">54.6%</td><td class="r">+0.82%</td><td class="r">57.8%</td><td class="r">−3.82%</td><td class="r">+0.21%</td><td class="r">52.5%</td></tr><tr><td>全期間</td><td class="r">2,052日</td><td class="r">+0.35%</td><td class="r">55.7%</td><td class="r">+1.19%</td><td class="r">59.5%</td><td class="r">−5.47%</td><td class="r">+2.06%</td><td class="r">60.2%</td></tr></tbody></table></div>
+<p>「中立」の日からの成績は、全期間よりやや低めです。20営業日後の下位10%は−3.82%と、下げの幅も小さめです。大きく上がることも、大きく下がることも少ない、文字どおり「どちらでもない」時期だと言えます。恐怖の時期に積立を続けてきた人は、ここで方針を変える必要はありません。</p>
+</section>
+<section id="s9"><h2>⑨ 介入が気になるときの確認表</h2>
+<h3 class="tblcap">表12：為替介入が気になるときの6つの確認点（当サイトの整理）</h3><div class="table-scroll"><table class="doc"><thead><tr><th>確かめること</th><th>どこで見るか</th><th>読み方</th></tr></thead><tbody><tr><td>介入があったか</td><td>財務省「外国為替平衡操作の実施状況」（月末に1か月分、四半期ごとに日別）</td><td>介入の日はすぐには公表されない。急な円高と当局の発言で推測される</td></tr><tr><td>為替の点数</td><td>当サイトのダッシュボード</td><td>50を下回ると、為替は「強欲」の支えではなくなる</td></tr><tr><td>円の下駄</td><td>当サイトの市況記事</td><td>小さいほど、介入の直接の影響も小さい</td></tr><tr><td>株価の反応</td><td>日経平均と輸出株</td><td>介入の日に株が上がるか下がるかで、市場の受け止めが分かる</td></tr><tr><td>重なる材料</td><td>米国の雇用統計・CPI、日銀会合</td><td>2024年8月のように、ほかのショックと重なると値動きが大きくなる</td></tr><tr><td>自分の投資信託</td><td>月報の通貨の内訳</td><td>為替ヘッジなしなら、円高の分だけ評価額が減る</td></tr></tbody></table></div>
+<p>円の動きをもっと詳しく知りたい人は、<a href="/blog/20261130-fx">「為替（円）」の指標を読み解いた記事</a>と、<a href="/blog/20261206-jitsuryoku">J式・株価実力値の記事</a>も参考にしてください。円安の背景にある貿易の数字は<a href="/blog/20261216-trade">11月の貿易統計の記事</a>、日銀の利上げとの関係は<a href="/blog/20261218-boj-result">12月の日銀会合の記事</a>にまとめています。</p>
+</section>
+<section id="operator" style="margin-top:36px"><div style="background:var(--surface);border:1px solid var(--line);border-left:5px solid var(--ink);border-radius:var(--radius);padding:20px 24px"><div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap"><span style="font-weight:900;font-size:16px">運営者のひとこと</span><span style="font-size:12.5px;color:var(--muted)">運営者 J</span></div><p style="margin:10px 0 0;line-height:1.95">160円を超える円安が続くと、「介入が来たら株も一緒に崩れるのでは」と心配になります。私も数字を並べる前はそう思っていました。でも計算してみると、当サイトの指数に為替が直接効く分は、いまは素値で9ほどです。12月上旬のように為替が指数の3割以上を支えていたころと比べると、円安への頼り方はずいぶん小さくなりました。</p><p style="margin:10px 0 0;line-height:1.95">私なら、介入のニュースが出ても積立の設定はそのままにします。円高の月は、同じ金額で多くの口数を買える月だと考えます。気をつけたいのは、介入の日に米国の大きな指標が重なるときです。2024年8月のように、そこで相場が大きく動くことがあります。</p><p style="margin:12px 0 0;font-size:12.5px;color:var(--muted)">※運営者の個人的な見方であり、特定の金融商品の売買を勧めるものではありません。</p></div></section>
+<section id="s10"><h2>今日のまとめ</h2><ol class="clauses"><li>ドル円は161円台後半。2026年の円買い介入は<strong>6日間で27.1兆円</strong>と、1年の額として1991年以降で最大です。</li><li>指数は45（中立、暫定）。為替の寄与は素値で8.7、割合は16.6%まで下がりました。</li><li>介入で為替の点数が最低になっても、指数の直接の下げは<strong>最大で約9ポイント</strong>。指数を大きく動かすのは株価の反応です。</li><li>2026年夏は介入のあと日経平均が上がり、2024年夏は円高と米国の景気不安が重なって急落しました。</li><li>NISAの外国株は円高で評価額が減りますが、<strong>同じ金額で買える口数は増えます</strong>。積立を止める理由にはなりません。</li></ol></section>
+<div class="sources"><strong>出典：</strong>財務省「外国為替平衡操作の実施状況」（2026年4〜6月期、7〜9月期の日別データ）、「外貨準備等の状況」（2026年11月末）／OANDA証券「為替介入、7月30日に過去最大7.9兆円」（11月9日）、「日経平均サマリー（22日午前）」、共同通信「東京円、161円台後半」（12月22日）／金融情報サイト「為替介入の履歴【2026年】」（財務省の全データCSVの整理）／東京報道新聞（11月14日）、神奈川新聞（共同通信、12月2日）、みんかぶ（12月11日）／PayPay証券「株価が動いた理由」（2024年8月5日）／当サイトの過去の記事（2026年12月21日の投資ガイド）の日経平均の終値。当サイトの恐怖と強欲指数（latest.json 2026年12月22日 12:14更新）・統計データ（stats.json、2018年7月20日〜2026年12月21日）。素値、円の下駄、試算、騰落率は当サイトが独自に計算したものです。</div>
+<div class="callout warn"><p>本記事は公表資料と当サイトの算出データに基づく情報提供であり、特定の金融商品の売買や為替取引を勧誘・推奨するものではありません。12月22日の株価・為替・日本株の指数は取引時間中の値で、大引け後に変わる場合があります。為替介入の有無や時期を予想するものではありません。過去の値動きは将来の成果を保証しません。投資に関する最終判断は、ご自身の責任で行ってください。</p></div>
+<div class="tags"><span>#恐怖と強欲指数</span><span>#為替介入</span><span>#円安</span><span>#ドル円</span><span>#161円</span><span>#財務省</span><span>#外国為替平衡操作</span><span>#日米協調介入</span><span>#J式・株価実力値</span><span>#円の下駄</span><span>#NISA</span><span>#積立投資</span><span>#オルカン</span><span>#S&amp;P500</span><span>#投資ガイド</span><span>#Fear &amp; Greed Index Japan</span></div>
+<div class="lead-links"><a href="/">ダッシュボードで最新の指数を見る</a><a class="sub" href="/guide#guide-articles">解説記事の一覧を見る</a></div>
+<nav class="post-nav" aria-label="前後の記事"><a class="pn prev" rel="prev" href="/blog/20261221"><span class="pn-dir">← 前の記事</span><span class="pn-date">2026年12月21日（月）</span><span class="pn-title">日銀利上げの日も恐怖と強欲指数は29に上昇、為替の点数は87→66で「円の下駄」が縮む｜利上げ後の最初の週、株価の強さに追い風（12月21日）｜Fear & Greed Index Japan</span><span class="pn-sc">日本株 29（恐怖）｜米国株 40（恐怖）</span></a><a class="pn next" rel="next" href="/blog/20261222"><span class="pn-dir">次の記事 →</span><span class="pn-date">2026年12月22日（火）</span><span class="pn-title">恐怖と強欲指数は29→39、8月以降で最大の1日10ポイント上昇｜11月20日の急落が「20日の窓」から抜けた日（12月22日）｜Fear & Greed Index Japan</span><span class="pn-sc">日本株 39（恐怖）｜米国株 40（恐怖）</span></a></nav>
+<p class="pn-back"><a href="/blog">ブログ一覧へ戻る</a></p>
+    </article>
+
+    <div class="disclaimer">
+      <strong>ご利用にあたっての注意</strong>
+      本サイトの情報は、投資家心理を数値化した参考情報であり、特定の金融商品の売買を勧誘・推奨するものではありません。指数は過去のデータに基づく参考値で、将来の値動きを予測・保証するものではありません。掲載データの正確性には努めていますが、遅延・誤り・欠落が生じる場合があります。投資に関する最終判断は、ご自身の責任で行ってください。
+    </div>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-links">
+      <a href="/">ダッシュボード</a>
+      <a href="/archive">市況アーカイブ</a>
+      <a href="/blog">ブログ</a>
+      <a href="/guide">投資ガイド</a>
+      <a href="/about">サイトについて</a>
+      <a href="/terms">利用規約</a>
+      <a href="/privacy">プライバシーポリシー</a>
+      <a href="https://x.com/feargreedjapan" target="_blank" rel="me noopener">公式X（@feargreedjapan）</a>
+    </div>
+    <p class="footer-copy">© 2026 Fear &amp; Greed Index Japan. All rights reserved.<br>「日経225」は株式会社日本経済新聞社の登録商標です。本サイトは同社とは関係ありません。</p>
+  </div>
+</footer>
+
+</body>
+</html>
