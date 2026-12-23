@@ -10,7 +10,7 @@
    {
     "name": "市場モメンタム",
     "value": 12,
-    "raw": -6.6,
+    "raw": -6.71,
     "median": 9.58,
     "low": -14.06,
     "high": 26.06
@@ -18,15 +18,15 @@
    {
     "name": "変動性",
     "value": 39,
-    "raw": 29.67,
+    "raw": 29.78,
     "median": 30.31,
     "low": 16.48,
     "high": 42.59
    },
    {
     "name": "株価の強さ",
-    "value": 62,
-    "raw": 4.45,
+    "value": 58,
+    "raw": 3.04,
     "median": 1.98,
     "low": -14.53,
     "high": 12.52
@@ -34,23 +34,23 @@
    {
     "name": "短期の過熱感",
     "value": 52,
-    "raw": 51.08,
+    "raw": 50.82,
     "median": 52.19,
     "low": 25.94,
     "high": 75.1
    },
    {
     "name": "為替（円）",
-    "value": 78,
-    "raw": 1.52,
+    "value": 79,
+    "raw": 1.57,
     "median": 0.67,
     "low": -3.64,
     "high": 4.44
    },
    {
     "name": "安全資産への選好",
-    "value": 55,
-    "raw": 2.52,
+    "value": 54,
+    "raw": 2.4,
     "median": 3.03,
     "low": -21.73,
     "high": 19.17
@@ -61,7 +61,7 @@
   "stale": false
  },
  "us": {
-  "score": 44,
+  "score": 50,
   "previous_close": 44,
   "previous_1_week": 28,
   "previous_1_month": 15,
@@ -81,7 +81,7 @@
    },
    {
     "name": "プット／コール",
-    "value": 56
+    "value": 96
    },
    {
     "name": "市場の変動性",
@@ -479,18 +479,18 @@
   {
    "date": "2026-12-23",
    "jp": 43,
-   "us": 44,
+   "us": 50,
    "parts": {
     "momentum": 12,
     "vol": 53,
-    "strength": 69,
+    "strength": 57,
     "rsi": 46,
-    "fx": 82,
-    "safe": 48
+    "fx": 83,
+    "safe": 47
    }
   }
  ],
- "hash": "22faf4f155815a45",
- "updated_at": "2026-12-23T05:40:02+00:00",
- "updated_at_jst": "2026年12月23日 14:40"
+ "hash": "2b80eda3df7268c3",
+ "updated_at": "2026-12-23T13:29:24+00:00",
+ "updated_at_jst": "2026年12月23日 22:29"
 }
