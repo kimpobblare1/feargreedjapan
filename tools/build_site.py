@@ -25,7 +25,7 @@ PUBLIC = os.path.join(ROOT, "public")
 TOOLS = os.path.join(ROOT, "tools")
 MIN_PROSE = 1500          # 記事の「地の文」（表・図を除く）の最低文字数。これ未満の記事は公開しない
 HANGUL = re.compile(r"[\uac00-\ud7a3]")
-SYNC_EXT = (".html", ".txt", ".xml")
+SYNC_EXT = (".html", ".txt", ".xml", "_headers")   # _headers は Cloudflare のヘッダー設定（拡張子なし）
 
 
 def prose_len(page_html):

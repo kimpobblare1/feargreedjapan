@@ -400,6 +400,9 @@ def build_sitemap():
 
 ROBOTS = f"User-agent: *\nAllow: /\n\nSitemap: {SITE}/sitemap.xml\n"
 ADS = "google.com, pub-9496300145102373, DIRECT, f08c47fec0942fa0\n"
+# Cloudflare の静的アセット用のヘッダー設定。/data/ の JSON（ダッシュボードが読み込むデータ）は
+# 検索結果に出す必要がないので noindex にする。クロール自体は止めないので、Google がページを表示して確かめるときは今までどおり読める
+HEADERS = "/data/*\n  X-Robots-Tag: noindex\n"
 
 
 def main():
@@ -414,6 +417,7 @@ def main():
     open("sitemap.xml", "w", encoding="utf-8").write(build_sitemap())
     open("robots.txt", "w", encoding="utf-8").write(ROBOTS)
     open("ads.txt", "w", encoding="utf-8").write(ADS)
+    open("_headers", "w", encoding="utf-8").write(HEADERS)
     print("built archive, blog index, %d post(s), sitemap, robots, ads" % len(P.POSTS))
 
 
