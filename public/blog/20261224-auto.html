@@ -1,0 +1,436 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="google-site-verification" content="HoU_nbY9is8mGhPZ6eENVWpMUnDZx3JJAhnjUdSYqHg" />
+<title>再編観測で日産株14%高、恐怖と強欲指数は？｜本業赤字と信用買い残13倍、NISAで確かめること｜Fear &amp; Greed Index Japan</title>
+<meta name="description" content="トヨタと日産のエンジン分野の提携交渉、日産とホンダの経営統合協議の再開が相次いで報じられ、12月24日の日産株は前場で一時14%高となりました。報道と会社の回答の食い違い、日産の上期決算の中身、JPXの信用取引残高、2024年12月の統合報道のその後を当サイトのデータで調べ、恐怖と強欲指数42の相場でNISAの個人投資家が「再編テーマ株」とどう向き合うかをまとめます。">
+<link rel="canonical" href="https://feargreedjapan.com/blog/20261224-auto">
+<meta property="og:title" content="再編観測で日産株14%高、恐怖と強欲指数は？｜本業赤字と信用買い残13倍、NISAで確かめること｜Fear &amp; Greed Index Japan">
+<meta property="og:description" content="トヨタと日産のエンジン分野の提携交渉、日産とホンダの経営統合協議の再開が相次いで報じられ、12月24日の日産株は前場で一時14%高となりました。報道と会社の回答の食い違い、日産の上期決算の中身、JPXの信用取引残高、2024年12月の統合報道のその後を当サイトのデータで調べ、恐怖と強欲指数42の相場でNISAの個人投資家が「再編テーマ株」とどう向き合うかをまとめます。">
+<meta property="og:url" content="https://feargreedjapan.com/blog/20261224-auto">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Fear &amp; Greed Index Japan">
+<meta property="og:image" content="https://feargreedjapan.com/thumbnail.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="ja_JP">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@feargreedjapan">
+<meta name="twitter:title" content="再編観測で日産株14%高、恐怖と強欲指数は？｜本業赤字と信用買い残13倍、NISAで確かめること｜Fear &amp; Greed Index Japan">
+<meta name="twitter:description" content="トヨタと日産のエンジン分野の提携交渉、日産とホンダの経営統合協議の再開が相次いで報じられ、12月24日の日産株は前場で一時14%高となりました。報道と会社の回答の食い違い、日産の上期決算の中身、JPXの信用取引残高、2024年12月の統合報道のその後を当サイトのデータで調べ、恐怖と強欲指数42の相場でNISAの個人投資家が「再編テーマ株」とどう向き合うかをまとめます。">
+<meta name="twitter:image" content="https://feargreedjapan.com/thumbnail.png">
+<meta name="theme-color" content="#14284b">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta property="article:published_time" content="2026-12-24">
+<meta property="article:section" content="市況ブログ">
+<style>
+  .sc-asof { font-size: 13px; font-weight: 700; color: var(--ink-soft); margin: 22px 0 8px; letter-spacing: .02em; }
+  .scoreboard { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+  .sc-card { background: var(--surface); border: 1px solid var(--line); border-top: 5px solid var(--zc); border-radius: var(--radius); padding: 18px 22px 16px; }
+  .sc-top { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; }
+  .sc-name { font-weight: 900; font-size: 17px; }
+  .sc-src { font-size: 12px; color: var(--muted); }
+  .sc-main { display: flex; align-items: center; gap: 18px; margin-top: 8px; }
+  .sc-num { font-size: 76px; font-weight: 900; line-height: 1; color: var(--zc); font-variant-numeric: tabular-nums; letter-spacing: -.02em; }
+  .sc-side { display: flex; flex-direction: column; gap: 8px; align-items: flex-start; }
+  .sc-chip { display: inline-block; padding: 4px 16px; border-radius: 999px; background: var(--zc); color: #fff; font-weight: 700; font-size: 16px; white-space: nowrap; }
+  .sc-delta { font-size: 14px; font-weight: 700; white-space: nowrap; }
+  .sc-delta.up { color: var(--c-g); } .sc-delta.down { color: var(--c-ef); } .sc-delta.flat { color: var(--muted); }
+  .sc-bar { position: relative; height: 14px; border-radius: 7px; margin-top: 20px;
+    background: linear-gradient(to right, var(--c-ef) 0 25%, var(--c-f) 25% 45%, var(--c-n) 45% 55%, var(--c-g) 55% 75%, var(--c-eg) 75% 100%); }
+  .sc-pin { position: absolute; top: -7px; width: 5px; height: 28px; background: var(--ink); border-radius: 3px; transform: translateX(-50%); box-shadow: 0 0 0 2px #fff; }
+  .sc-ticks { position: relative; height: 16px; margin-top: 6px; font-size: 11px; color: var(--muted); }
+  .sc-ticks span { position: absolute; transform: translateX(-50%); font-variant-numeric: tabular-nums; }
+  .sc-ticks span:first-child { transform: none; } .sc-ticks span:last-child { transform: translateX(-100%); }
+  .sc-hist { display: flex; flex-wrap: wrap; gap: 6px 18px; margin-top: 12px; padding-top: 12px; border-top: 1px solid var(--line); font-size: 13px; color: var(--ink-soft); }
+  .sc-hist b { font-variant-numeric: tabular-nums; color: var(--ink); font-size: 14px; }
+  .sc-foot { font-size: 13.5px; color: var(--ink-soft); margin: 10px 2px 0; line-height: 1.85; }
+  .sc-foot strong { color: var(--ink); }
+  @media (max-width: 640px) { .scoreboard { grid-template-columns: 1fr; } .sc-num { font-size: 64px; } }
+</style>
+<style>
+  .pn-top { display: flex; justify-content: space-between; gap: 12px; margin: -4px 0 16px; font-size: 13.5px; }
+  .pn-top a { color: var(--c-eg); text-decoration: none; font-weight: 700; padding: 4px 0; }
+  .pn-top a:hover { text-decoration: underline; }
+  .post-nav { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-top: 40px; }
+  .pn { display: flex; flex-direction: column; gap: 5px; padding: 16px 18px; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); text-decoration: none; color: var(--ink); }
+  a.pn:hover { border-color: var(--ink-soft); }
+  .pn.next { text-align: right; }
+  .pn-dir { font-size: 12.5px; font-weight: 700; color: var(--c-eg); }
+  .pn-date { font-size: 13px; color: var(--muted); }
+  .pn-title { font-size: 14.5px; font-weight: 700; line-height: 1.65; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+  .pn-sc { font-size: 13px; color: var(--ink-soft); }
+  .pn.empty { background: transparent; border-style: dashed; }
+  .pn.empty .pn-dir, .pn.empty .pn-title { color: var(--muted); font-weight: 500; }
+  .pn-back { text-align: center; margin-top: 14px; font-size: 14px; }
+  .pn-back a { color: var(--c-eg); text-underline-offset: 3px; }
+  @media (max-width: 640px) { .post-nav { grid-template-columns: 1fr; } .pn.next { text-align: left; } }
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "ホーム",
+      "item": "https://feargreedjapan.com/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "ブログ",
+      "item": "https://feargreedjapan.com/blog"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "自動車の再編観測と恐怖と強欲指数（投資ガイド）",
+      "item": "https://feargreedjapan.com/blog/20261224-auto"
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "トヨタ・日産・ホンダの再編観測で日産株14%高、恐怖と強欲指数はどう読む？｜本業赤字の決算と信用買い残13倍、NISAで「再編テーマ株」を買う前に確かめること｜Fear & Greed Index Japan",
+  "description": "トヨタと日産のエンジン分野の提携交渉、日産とホンダの経営統合協議の再開が相次いで報じられ、12月24日の日産株は前場で一時14%高となりました。報道と会社の回答の食い違い、日産の上期決算の中身、JPXの信用取引残高、2024年12月の統合報道のその後を当サイトのデータで調べ、恐怖と強欲指数42の相場でNISAの個人投資家が「再編テーマ株」とどう向き合うかをまとめます。",
+  "datePublished": "2026-12-24",
+  "dateModified": "2026-12-24",
+  "inLanguage": "ja",
+  "mainEntityOfPage": "https://feargreedjapan.com/blog/20261224-auto",
+  "image": "https://feargreedjapan.com/thumbnail.png",
+  "author": {
+    "@type": "Organization",
+    "name": "Fear & Greed Index Japan 運営事務局"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Fear & Greed Index Japan",
+    "url": "https://feargreedjapan.com/"
+  },
+  "keywords": "恐怖と強欲指数, 日産自動車, トヨタ自動車, ホンダ, 自動車再編, 経営統合, ハイブリッド車, 資本提携, 信用買い残, 信用倍率, 適時開示, 日経平均, 海外投資家, NISA, 成長投資枠, 積立投資, 投資ガイド, Fear & Greed Index Japan"
+}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;900&display=swap" rel="stylesheet">
+
+<!-- ▼ 公開前に、新しいGA4のIDに置き換える（index.html と同じ値） -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-1HCYV3JWGD"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-1HCYV3JWGD');</script>
+<!-- ▼ AdSense（審査と広告表示のためのコード。pub ID は public/ads.txt と同じ） -->
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9496300145102373" crossorigin="anonymous"></script>
+
+<style>
+  :root {
+    --ink: #14284b; --ink-soft: #3a4d70; --paper: #f6f8fb; --surface: #ffffff;
+    --line: #dfe5ee; --muted: #6b7a94;
+    --c-ef: #b3261e; --c-f: #d9822b; --c-n: #8a94a6; --c-g: #3b8f6b; --c-eg: #1f6fb2;
+    --radius: 10px;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+  body {
+    font-family: 'Noto Sans JP','Hiragino Kaku Gothic ProN','Yu Gothic',Meiryo,sans-serif;
+    background: var(--paper); color: var(--ink);
+    line-height: 1.8; font-size: 15px; -webkit-font-smoothing: antialiased;
+  }
+  a { color: inherit; }
+  a:focus-visible, button:focus-visible { outline: 3px solid var(--c-eg); outline-offset: 2px; }
+
+  .site-header { background: var(--ink); color: #fff; }
+  .site-header .inner {
+    max-width: 1080px; margin: 0 auto; padding: 0 24px; height: 60px;
+    display: flex; align-items: center; justify-content: space-between; gap: 24px;
+  }
+  .brand { font-weight: 900; font-size: 18px; letter-spacing: .02em; text-decoration: none; color: #fff; white-space: nowrap; }
+  .brand small { font-weight: 500; font-size: 12px; opacity: .7; margin-left: 10px; }
+  .nav { display: flex; gap: 4px; }
+  .nav a { color: #cdd7ea; text-decoration: none; font-size: 14px; font-weight: 500; padding: 8px 14px; border-radius: 6px; }
+  .nav a:hover { background: rgba(255,255,255,.08); color: #fff; }
+  .nav a[aria-current="page"] { color: #fff; background: rgba(255,255,255,.14); }
+  @media (max-width: 720px) {
+    .site-header .inner { height: auto; padding: 12px 16px; flex-direction: column; align-items: flex-start; gap: 8px; }
+    .brand small { display: none; }
+    .nav { flex-wrap: wrap; }
+    .nav a { padding: 6px 10px; font-size: 13px; }
+  }
+
+  .notice-bar { background: #eaf0f9; border-bottom: 1px solid var(--line); color: var(--ink-soft); font-size: 12.5px; text-align: center; padding: 8px 16px; }
+  .wrap { max-width: 1080px; margin: 0 auto; padding: 0 24px; }
+  @media (max-width: 720px) { .wrap { padding: 0 16px; } }
+
+  /* ── 記事レイアウト ── */
+  .article { max-width: 760px; margin: 0 auto; padding: 40px 0 8px; }
+  .crumbs { font-size: 12.5px; color: var(--muted); margin-bottom: 20px; }
+  .crumbs a { text-decoration: none; }
+  .crumbs a:hover { text-decoration: underline; }
+  .crumbs span { margin: 0 6px; }
+
+  .article h1 { font-size: clamp(26px, 4vw, 34px); font-weight: 900; line-height: 1.45; text-wrap: balance; }
+  .article .lead { margin-top: 16px; color: var(--ink-soft); font-size: 16px; line-height: 1.95; }
+
+  .toc { margin: 32px 0 8px; padding: 20px 24px; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); }
+  .article .toc h2 { font-size: 14px; font-weight: 700; color: var(--ink-soft); margin: 0 0 8px; padding: 0; border: none; line-height: 1.6; }
+  .toc ol { padding-left: 1.4em; font-size: 14.5px; }
+  .toc li { padding: 3px 0; }
+  .toc a { text-decoration: none; color: var(--ink); }
+  .toc a:hover { text-decoration: underline; }
+
+  .article section { padding-top: 44px; scroll-margin-top: 16px; }
+  .article h2 { font-size: 22px; font-weight: 900; line-height: 1.5; padding-left: 14px; border-left: 5px solid var(--ink); margin-bottom: 16px; }
+  .article h3 { font-size: 17px; font-weight: 700; margin: 26px 0 8px; }
+  .article p { font-size: 16px; line-height: 1.95; color: #24365a; margin-top: 14px; }
+  .article section > h2 + p { margin-top: 0; }
+  .article ul { margin: 14px 0 0 1.3em; }
+  .article li { font-size: 16px; line-height: 1.9; color: #24365a; padding: 2px 0; }
+  .article a.inline { color: var(--c-eg); text-underline-offset: 3px; }
+
+  .table-scroll { overflow-x: auto; margin-top: 16px; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); }
+  table.doc { width: 100%; border-collapse: collapse; font-size: 14.5px; min-width: 520px; }
+  table.doc th, table.doc td { text-align: left; padding: 12px 16px; border-bottom: 1px solid var(--line); vertical-align: top; line-height: 1.7; }
+  table.doc tr:last-child th, table.doc tr:last-child td { border-bottom: none; }
+  table.doc thead th { background: #f2f5fa; color: var(--ink-soft); font-weight: 700; white-space: nowrap; }
+  table.doc tbody th { font-weight: 700; white-space: nowrap; background: #fafbfd; width: 9em; }
+  .article ol.clauses { margin: 12px 0 0 1.7em; }
+  .article ol.clauses > li { padding: 3px 0 3px .2em; }
+  .article ol.paren { list-style: none; counter-reset: p; margin: 12px 0 0; }
+  .article ol.paren > li { counter-increment: p; position: relative; padding-left: 2.8em; }
+  .article ol.paren > li::before { content: "(" counter(p) ")"; position: absolute; left: 0; color: var(--ink-soft); font-variant-numeric: tabular-nums; }
+  .enact { margin-top: 36px; padding-top: 16px; border-top: 1px solid var(--line); font-size: 14px; color: var(--muted); }
+  @media (max-width: 720px) {
+    table.doc.stack { min-width: 0; }
+    table.doc.stack thead { display: none; }
+    table.doc.stack, table.doc.stack tbody, table.doc.stack tr, table.doc.stack th, table.doc.stack td { display: block; width: auto; }
+    table.doc.stack tr { padding: 12px 0; border-bottom: 1px solid var(--line); }
+    table.doc.stack tr:last-child { border-bottom: none; }
+    table.doc.stack tbody th { background: none; white-space: normal; border: none; padding: 2px 16px 6px; }
+    table.doc.stack td { border: none; padding: 4px 16px; }
+    table.doc.stack td::before { content: attr(data-label); display: block; font-size: 12px; font-weight: 700; color: var(--muted); margin-bottom: 1px; }
+  }
+  table.doc.narrow { min-width: 0; }
+  table.doc.narrow tbody th { width: 8em; white-space: normal; }
+  @media (max-width: 720px) { table.doc.narrow tbody th { width: 6.5em; } }
+  .zone-dot { display: inline-block; width: 10px; height: 10px; border-radius: 50%; margin-right: 8px; vertical-align: baseline; }
+
+  .callout { margin-top: 20px; padding: 16px 20px; background: #eef3fb; border-left: 4px solid var(--ink); border-radius: 4px; }
+  .callout p { margin: 0; font-size: 15px; line-height: 1.85; }
+  .callout.warn { background: #fff8ec; border-left-color: #d9a441; }
+  .callout.warn p { color: #6a5320; }
+
+  .faq { margin-top: 8px; }
+  .faq details { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); margin-top: 10px; }
+  .faq summary { cursor: pointer; padding: 16px 20px; font-weight: 700; font-size: 16px; line-height: 1.6; list-style: none; display: flex; gap: 12px; }
+  .faq summary::-webkit-details-marker { display: none; }
+  .faq summary::before { content: 'Q'; color: var(--c-eg); font-weight: 900; }
+  .faq details[open] summary { border-bottom: 1px solid var(--line); }
+  .faq .ans { padding: 14px 20px 18px 48px; font-size: 15.5px; line-height: 1.9; color: #24365a; }
+
+  .todo { background: #fff3a3; padding: 1px 6px; border-radius: 3px; font-weight: 700; color: #6b4e00; }
+
+  .cta { margin: 48px 0 0; padding: 24px; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); text-align: center; }
+  .cta p { margin: 0 0 14px; font-size: 15px; }
+  .cta a { display: inline-block; background: var(--ink); color: #fff; text-decoration: none; font-weight: 700; padding: 12px 28px; border-radius: 6px; }
+  .cta a:hover { background: #0e1d38; }
+
+  .disclaimer { margin: 40px auto 0; max-width: 760px; padding: 20px 24px; background: #fff8ec; border: 1px solid #f0dcb6; border-radius: var(--radius); font-size: 13px; color: #6a5320; }
+  .disclaimer strong { display: block; margin-bottom: 4px; }
+
+  footer.site-footer { margin-top: 56px; background: var(--ink); color: #b9c6df; padding: 36px 0 28px; font-size: 13px; }
+  .footer-links { display: flex; flex-wrap: wrap; gap: 8px 24px; margin-bottom: 16px; }
+  .footer-links a { color: #dbe4f5; text-decoration: none; }
+  .footer-links a:hover { text-decoration: underline; }
+  .footer-copy { opacity: .8; font-size: 12px; }
+
+  @media (max-width: 720px) {
+    .article { padding-top: 28px; }
+    .article h2 { font-size: 20px; }
+    .article p, .article li { font-size: 15.5px; }
+    .faq .ans { padding-left: 20px; }
+  }
+
+  .article.wide { max-width: 900px; }
+  .article h1 { text-wrap: balance; }
+  .article small.sub { color: var(--muted); font-size: 12.5px; }
+  .eyebrow { font-size: 13px; font-weight: 700; color: var(--c-eg); letter-spacing: .04em; margin-bottom: 8px; }
+
+  /* 区分チップ */
+  .chip { display: inline-block; font-size: 12px; font-weight: 700; padding: 2px 10px; border-radius: 999px; color: #fff; background: var(--c-n); white-space: nowrap; }
+  .chip.ef { background: var(--c-ef); } .chip.f { background: var(--c-f); } .chip.n { background: var(--c-n); }
+  .chip.g { background: var(--c-g); } .chip.eg { background: var(--c-eg); }
+  .num { font-variant-numeric: tabular-nums; }
+
+  /* 統計バー */
+  .stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(120px, 1fr)); gap: 12px; margin: 24px 0 8px; }
+  .stat { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 14px 16px; }
+  .stat b { display: block; font-size: 24px; font-weight: 900; line-height: 1.3; font-variant-numeric: tabular-nums; }
+  .stat span { font-size: 12px; color: var(--muted); }
+
+  /* フィルター・ページャー */
+  .filters { display: flex; flex-wrap: wrap; gap: 8px; margin: 20px 0 4px; align-items: center; }
+  .filters .lab { font-size: 13px; color: var(--muted); margin-right: 4px; }
+  .filters button, .pager button { font: inherit; font-size: 13.5px; font-weight: 700; padding: 7px 14px; border-radius: 999px; border: 1px solid var(--line); background: var(--surface); color: var(--ink-soft); cursor: pointer; }
+  .filters button:hover, .pager button:hover { border-color: var(--ink-soft); }
+  .filters button[aria-pressed="true"], .pager button[aria-current="true"] { background: var(--ink); color: #fff; border-color: var(--ink); }
+  .pager { display: flex; flex-wrap: wrap; gap: 6px; justify-content: center; margin: 24px 0 0; }
+  .pager button { min-width: 38px; padding: 6px 10px; border-radius: 8px; }
+
+  /* アーカイブの1日分 */
+  .day { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 16px 20px; margin-top: 12px; }
+  .day-head { display: flex; flex-wrap: wrap; gap: 8px 16px; align-items: center; }
+  .day-date { font-weight: 900; font-size: 16px; }
+  .day-score { font-size: 14px; color: var(--ink-soft); display: inline-flex; gap: 6px; align-items: center; }
+  .day-score b { font-size: 18px; font-variant-numeric: tabular-nums; color: var(--ink); }
+  .day p { margin-top: 8px; font-size: 14.5px; line-height: 1.85; color: #24365a; }
+  .day a.more { font-size: 13px; color: var(--c-eg); text-underline-offset: 3px; }
+  .note-small { font-size: 13px; color: var(--muted); margin-top: 16px; line-height: 1.8; }
+
+  /* ブログ一覧 */
+  .post-item { display: block; text-decoration: none; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 20px 22px; margin-top: 14px; }
+  .post-item:hover { border-color: var(--ink-soft); }
+  .post-meta { display: flex; flex-wrap: wrap; gap: 8px 12px; align-items: center; font-size: 13px; color: var(--muted); }
+  .post-title { font-size: 19px; font-weight: 900; line-height: 1.55; margin-top: 8px; color: var(--ink); }
+  .post-excerpt { font-size: 14.5px; color: var(--ink-soft); margin-top: 8px; line-height: 1.85; }
+
+  /* ブログ記事 */
+  .post-label { font-size: 13px; font-weight: 700; color: var(--c-eg); }
+  .summary-box { margin: 24px 0 8px; padding: 18px 22px; background: #eef3fb; border: 1px solid #d5e0f2; border-radius: var(--radius); }
+  .summary-box h2 { font-size: 15px !important; border: none !important; padding: 0 !important; margin: 0 0 8px !important; color: var(--ink-soft); }
+  .summary-box ul { margin: 0 0 0 1.2em; }
+  .summary-box li { font-size: 15.5px; padding: 3px 0; }
+  .tags { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 28px; }
+  .tags span { font-size: 13px; color: var(--ink-soft); background: #eef2f8; padding: 4px 12px; border-radius: 999px; }
+  .sources { margin-top: 36px; padding-top: 16px; border-top: 1px solid var(--line); font-size: 13px; color: var(--muted); line-height: 1.9; }
+  .article table.doc td.r, .article table.doc th.r { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+  .article h3.tblcap { font-size: 15px; margin: 22px 0 6px; color: var(--ink-soft); }
+  .lead-links { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 18px; }
+  .lead-links a { font-size: 14px; font-weight: 700; text-decoration: none; padding: 9px 18px; border-radius: 8px; background: var(--ink); color: #fff; }
+  .lead-links a.sub { background: var(--surface); color: var(--ink); border: 1px solid var(--line); }
+
+  @media (prefers-reduced-motion: reduce) { * { transition: none !important; scroll-behavior: auto !important; } }
+</style>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="inner">
+    <a class="brand" href="/">Fear &amp; Greed Index Japan<small>恐怖と強欲指数</small></a>
+    <nav class="nav" aria-label="メインメニュー">
+      <a href="/">ダッシュボード</a>
+      <a href="/archive">市況アーカイブ</a>
+      <a href="/blog" aria-current="page">ブログ</a>
+      <a href="/guide">投資ガイド</a>
+      <a href="/about">サイトについて</a>
+    </nav>
+  </div>
+</header>
+
+<div class="notice-bar">
+  本サイトは投資判断の助言を目的としたものではありません。投資はご自身の判断と責任でお願いします。
+</div>
+
+<main>
+  <div class="wrap">
+    <article class="article wide">
+      <nav class="crumbs" aria-label="パンくずリスト"><a href="/">ホーム</a><span>&gt;</span><a href="/blog">ブログ</a><span>&gt;</span>自動車の再編観測と恐怖と強欲指数（投資ガイド）</nav>
+<nav class="pn-top" aria-label="前後の記事"><a rel="prev" href="/blog/20261223">‹ 前の記事 12/23（水）</a><a rel="next" href="/blog/20261224">次の記事 12/24（木） ›</a></nav>
+<div class="post-label">投資ガイド ｜ 独自分析 ｜ 2026年12月24日（木）</div>
+<h1>トヨタ・日産・ホンダの再編観測で日産株14%高、恐怖と強欲指数はどう読む？<br><span style="font-size:.66em;font-weight:700;color:var(--ink-soft)">本業赤字の決算と信用買い残13倍、NISAで「再編テーマ株」を買う前に確かめること｜Fear &amp; Greed Index Japan</span></h1>
+<p class="lead">12月23日の夕方から、日本の自動車業界の再編につながる報道が相次ぎました。日本経済新聞は、日産自動車がトヨタ自動車とエンジン分野の提携交渉に入ったと伝え、英フィナンシャル・タイムズは日産がホンダとの経営統合の協議を再開したと報じました。12月24日の東京市場で日産株は一時<strong>292.8円（+14.6%）</strong>まで上がり、前引けも<strong>285.2円（+11.6%）</strong>です。ただし、トヨタは資本提携の検討を否定しており、正式に決まったことはまだ1つもありません。結論から言うと、きょうの日産株の上げは「決まったこと」ではなく「期待」の値段です。当サイトの恐怖と強欲指数と一次資料を使って、この期待をどう読むか、NISAで投資する人は何を確かめればよいかを整理します。</p>
+<div class="callout"><p><strong>この記事の要点</strong><br>・報道は「提携交渉」「統合協議の再開」の段階。トヨタは「具体的な決定事項はない」「資本提携を検討している事実はない」と回答<br>・日産の上期の営業利益800億円は販売金融の1,614億円に支えられ、自動車事業は814億円の赤字。提携が必要な理由は決算に出ている<br>・日産の信用買い残は12月4日申込で8,115万株、売り残の約14倍。9月から66%増えた<br>・2024年12月の統合報道の日もストップ高だったが、いまの株価はその前日を16%下回る<br>・日本株の指数は42（恐怖）。自動車の再編観測は、日経平均をもとにした指数をほとんど動かさない</p></div>
+<div class="callout"><p><strong>データの更新について：</strong>この記事の指数は、けさ9時10分に更新されたデータ（12月23日の終値時点）です。8時54分の更新をもとにした朝の市況記事では指数を43としましたが、9時10分の更新で12月23日の「為替（円）」の点数が84から81に再計算され、表示は<strong>42</strong>になりました。公開している推移データから12月22日の行が抜けている点は、朝の市況記事でお知らせしたとおりで、まだ直っていません。</p></div>
+<section id="s1"><h2>① きょうの市場：日産は一時14%高、ホンダは上場来高値のあと下げに転じる</h2>
+<h3 class="tblcap">表1：12月24日の市場（株価は前引けで、大引けの値ではありません。前日比の率は当サイトの計算。日産の前日終値255.6円は、10時37分の280.8円・25.2円高から逆算）</h3><div class="table-scroll"><table class="doc"><thead><tr><th>項目</th><th class="r">値</th><th class="r">前の営業日との差</th></tr></thead><tbody><tr><td>日経平均（前引け）</td><td class="r"><strong>60,517.11円</strong></td><td class="r">+320.48円（+0.53%）</td></tr><tr><td>TOPIX（前引け）</td><td class="r">3,915.00</td><td class="r">+15.41（+0.40%）</td></tr><tr><td>東証プライムの売買代金（前場、概算）</td><td class="r">約2.91兆円</td><td class="r">—</td></tr><tr><td><strong>日産自動車（前引け）</strong></td><td class="r"><strong>285.2円</strong></td><td class="r">+29.6円（+11.6%）</td></tr><tr><td>日産自動車（前場の高値）</td><td class="r">292.8円</td><td class="r">+37.2円（+14.6%）</td></tr><tr><td>ホンダ（前引け）</td><td class="r">1,893円</td><td class="r">−42円（−2.2%）</td></tr><tr><td>ホンダ（朝の高値）</td><td class="r">1,966円</td><td class="r">+31円（+1.6%）。取引時間中の上場来高値を更新</td></tr><tr><td>恐怖と強欲指数（日本、12/23終値時点）</td><td class="r"><strong>42</strong>（恐怖）</td><td class="r">前の営業日は38</td></tr><tr><td>恐怖と強欲指数（米国、CNN）</td><td class="r">49（中立）</td><td class="r">前の営業日は44</td></tr></tbody></table></div>
+<p>日産株は朝方の278円を安値に上げ幅を広げ、前場の売買高はふだんの1日分の2倍を超えました。ホンダは朝に1,966円まで上がって上場来高値を更新したあと、1,849.5円まで下げる荒い動きです。日産をめぐって「トヨタかホンダか」という見方が広がり、ホンダにとっては良い話にも悪い話にもなりうるため、売り買いが交錯しました。日経平均は米国株高を受けて+320円と3日ぶりに反発しましたが、クリスマスで海外の投資家が少なく、売買代金は前場で約2.9兆円と多くありません。</p>
+</section>
+<section id="s2"><h2>② 報道と会社の回答：決まったことはまだない</h2>
+<p>今回の話は、いくつもの報道が少しずつ違う中身を伝えているのが特徴です。何が報じられ、会社が何と答えたのかを分けて整理しました。</p>
+<h3 class="tblcap">表2：自動車の再編をめぐる報道と会社の回答（各社の報道、ベストカーWeb・レスポンスの整理、日産の適時開示から当サイトが整理）</h3><div class="table-scroll"><table class="doc"><thead><tr><th>出どころ</th><th>伝えた内容・回答</th><th>時点</th></tr></thead><tbody><tr><td>日本経済新聞</td><td>日産がトヨタとエンジン分野の提携交渉に入った。ハイブリッド車（HV）向けのエンジンの調達が中心で、トヨタからの資本の受け入れも視野</td><td>12月23日夕方</td></tr><tr><td>共同通信・ロイター</td><td>トヨタが日産に、HVシステムやエンジンの協業を提案した。ロイターは関係者の話として、資本提携は検討されていないと伝えた</td><td>12月23〜24日</td></tr><tr><td>フィナンシャル・タイムズ（英）</td><td>日産がホンダとの経営統合の協議を再開した。出資を念頭に近く協議する</td><td>12月23日</td></tr><tr><td><strong>トヨタ（広報）</strong></td><td><strong>現時点で具体的な決定事項はない。資本提携を検討している事実はない</strong></td><td>12月24日の報道</td></tr><tr><td><strong>日産</strong></td><td><strong>憶測にはコメントを控える。競争力を高めるため、さまざまな可能性を常に検討している</strong></td><td>12月24日の報道</td></tr><tr><td>日産とホンダ（適時開示）</td><td>次世代の車の頭脳にあたる部品（ECU）とソフトウェアの共通化に向けた共同開発契約を結んだ。2029年度以降の車への採用をめざす</td><td>2026年8月31日</td></tr></tbody></table></div>
+<p>表から分かるのは、「HVのしくみを日産に供給する話がある」ことまでは複数の報道が一致している一方、「資本提携」については報道と会社の回答が食い違っていることです。日産とホンダは2024年12月に経営統合の協議を始めましたが、約2か月で打ち切りました。その後も協業の話し合いは続き、8月にはソフトウェアの共同開発契約を結んでいます。つまり「ホンダとの関係が切れた日産に、トヨタが近づいた」という単純な話ではありません。水面下の交渉は事前に漏れると壊れることも多く、成立するかどうかはまだ分かりません。</p>
+</section>
+<section id="s3"><h2>③ 一次資料：日産の決算に出ている「提携が必要な理由」</h2>
+<p>日産がなぜ提携相手を探しているのかは、11月11日に適時開示（TDnet）で公表された2026年度上期（4〜9月）の決算を見ると分かります。</p>
+<h3 class="tblcap">表3：日産自動車の2026年度上期決算（日産「2026年度上期決算を発表」2026年11月11日、TDnet。差は当サイトの計算）</h3><div class="table-scroll"><table class="doc"><thead><tr><th>項目</th><th class="r">2026年度上期</th><th class="r">前年同期</th><th class="r">差</th></tr></thead><tbody><tr><td>売上高</td><td class="r">60,720億円</td><td class="r">55,787億円</td><td class="r">+8.8%</td></tr><tr><td>世界の販売台数</td><td class="r">141万台</td><td class="r">148万台</td><td class="r">−4.7%</td></tr><tr><td><strong>営業利益（全体）</strong></td><td class="r"><strong>800億円</strong></td><td class="r">−277億円</td><td class="r">+1,077億円</td></tr><tr><td>　うち自動車事業</td><td class="r">−814億円</td><td class="r">−1,766億円</td><td class="r">+952億円</td></tr><tr><td>　うち販売金融（自動車ローンなど）</td><td class="r">+1,614億円</td><td class="r">+1,490億円</td><td class="r">+124億円</td></tr><tr><td>最終損益</td><td class="r">−397億円</td><td class="r">−2,219億円</td><td class="r">+1,822億円</td></tr><tr><td>自動車事業のフリーキャッシュフロー</td><td class="r">−4,929億円</td><td class="r">−5,928億円</td><td class="r">+999億円</td></tr><tr><td>自動車事業のネットキャッシュ</td><td class="r">8,312億円（9月末）</td><td class="r">11,704億円（3月末）</td><td class="r">−3,392億円</td></tr></tbody></table></div>
+<svg viewBox="0 0 820 142" width="100%" role="img" aria-label="日産の2026年度上期の営業利益の内訳（億円）" style="max-width:820px;display:block;margin:6px 0 4px"><line x1="450.0" x2="450.0" y1="10" y2="112" stroke="#9aa6b8" stroke-width="1.2"/><text x="140" y="31.0" text-anchor="end" font-size="13" fill="#14284b">販売金融</text><rect x="450.0" y="17" width="294.0" height="20" rx="3" fill="#1f6fb2" opacity="0.85"/><text x="738.0" y="31.0" text-anchor="end" font-size="12.5" font-weight="700" fill="#ffffff">+1614億円</text><text x="140" y="65.0" text-anchor="end" font-size="13" fill="#14284b">自動車事業</text><rect x="301.7" y="51" width="148.3" height="20" rx="3" fill="#b3261e" opacity="0.85"/><text x="295.7" y="65.0" text-anchor="end" font-size="12.5" font-weight="700" fill="#b3261e">−814億円</text><text x="140" y="99.0" text-anchor="end" font-size="13" fill="#14284b">営業利益（全体）</text><rect x="450.0" y="85" width="145.7" height="20" rx="3" fill="#1f6fb2" opacity="0.85"/><text x="601.7" y="99.0" text-anchor="start" font-size="12.5" font-weight="700" fill="#1f6fb2">+800億円</text><text x="150" y="134" font-size="11.5" fill="#6b7a94">全体の黒字800億円は、販売金融の1,614億円が自動車事業の814億円の赤字を埋めた結果</text></svg>
+<p>グラフのとおり、日産の黒字は自動車ローンなどの販売金融が稼いだもので、車をつくって売る本業は814億円の赤字です。前の年より赤字は952億円縮みましたが、これは「Re:Nissan」と呼ぶ再建策でのコスト削減の効果が大きく、販売台数は減っています。お金の面でも、自動車事業のネットキャッシュ（手元の現金から借入金を引いた額）は半年で3,392億円減りました。日産は2027年に多額の借入金の返済を控えていると報じられています。北米で人気のHVを自前で一から開発するより、トヨタのしくみを使うほうが早く安い。報道の中身は、決算の数字と筋が合っています。</p>
+<h3 class="tblcap">表4：日産の2026年度の会社の見通し（同じ決算資料。下期に必要な額は当サイトの計算）</h3><div class="table-scroll"><table class="doc"><thead><tr><th>項目</th><th class="r">2026年度の見通し</th><th>読み方</th></tr></thead><tbody><tr><td>売上高</td><td class="r">130,000億円</td><td>上期の6兆720億円の約2.1倍</td></tr><tr><td>営業利益</td><td class="r">2,000億円</td><td>上期800億円 → 下期に1,200億円が必要</td></tr><tr><td>最終損益</td><td class="r">200億円</td><td>上期の397億円の赤字を下期に取り返す計画</td></tr><tr><td>年間の配当</td><td class="r">0円</td><td>NISAで持っても、非課税になる配当はない</td></tr></tbody></table></div>
+<p>通期の計画を達成するには、下期だけで上期の1.5倍の営業利益を出す必要があります。配当は0円の見通しです。NISAの大きな利点の1つは配当が非課税になることですが、日産株ではいまのところその利点はありません。この点は⑦でもう一度取り上げます。</p>
+</section>
+<section id="s4"><h2>④ 2024年12月の統合報道、そのあと日産株はどうなった？</h2>
+<p>日産株が再編の報道で急騰するのは初めてではありません。2024年12月18日、ホンダとの経営統合の報道で日産株はストップ高（1日の値幅の上限）になりました。その日からいままでの節目を並べます。</p>
+<h3 class="tblcap">表5：日産株の節目（2024年12月の値はPayPay証券、2026年の高値・安値はcoinotakuの記事で確認。差は当サイトの計算）</h3><div class="table-scroll"><table class="doc"><thead><tr><th>日付</th><th>できごと</th><th class="r">日産の株価</th><th class="r">2024年12月17日の終値との差</th></tr></thead><tbody><tr><td>2024年12月17日</td><td>ホンダとの統合報道の前日（終値）</td><td class="r">337.6円</td><td class="r">±0.0%</td></tr><tr><td>2024年12月18日</td><td>統合報道でストップ高（終値）</td><td class="r">417.6円</td><td class="r">+23.7%</td></tr><tr><td>2026年11月5日</td><td>この秋の高値（取引時間中）</td><td class="r">292.8円</td><td class="r">−13.3%</td></tr><tr><td>2026年12月9日</td><td>上場来安値（取引時間中）</td><td class="r">226.0円</td><td class="r">−33.1%</td></tr><tr><td>2026年12月23日</td><td>きのうの終値</td><td class="r">255.6円</td><td class="r">−24.3%</td></tr><tr><td>2026年12月24日</td><td>きょうの前引け</td><td class="r">285.2円</td><td class="r">−15.5%</td></tr></tbody></table></div>
+<p>2024年12月18日の終値417.6円は、前日から+23.7%の上げでした。ところが統合の協議は約2か月で打ち切られ、日産株は2026年12月9日に上場来安値の226円まで下げています。きょうの前引け285.2円は、統合報道の日の終値より32%安く、報道の前日と比べても16%安い水準です。「再編の報道で急騰した株は、話が決まらなければ元に戻る」。2年前の例は、その典型でした。きょうの高値292.8円は、11月5日の高値とちょうど同じ値で止まっています。過去5年で日産株が1日に8%以上上がった日は11回あったと報じられており、急騰はこの銘柄では珍しいことではありません。</p>
+</section>
+<section id="s5"><h2>⑤ 一次資料：誰が日産株を買っているのか</h2>
+<p>再編の期待で動く株を誰が持っているのかは、日本取引所グループ（JPX）が毎週公表する信用取引残高で分かります。信用取引は、証券会社からお金や株を借りて売買するしくみで、主に個人投資家が使います。買い残は「借りたお金で買い、まだ返していない株」、売り残は「借りた株で売り、まだ買い戻していない株」です。</p>
+<h3 class="tblcap">表6：日産自動車の信用取引残高（JPXの公表値を postation.jp の整理で確認。増え方・倍率・割合は当サイトの計算）</h3><div class="table-scroll"><table class="doc"><thead><tr><th>申込日</th><th class="r">信用買い残</th><th class="r">信用売り残</th><th class="r">信用倍率（買い残÷売り残）</th></tr></thead><tbody><tr><td>9月4日申込</td><td class="r">4,895万株</td><td class="r">—</td><td class="r">—</td></tr><tr><td>12月4日申込</td><td class="r"><strong>8,115万株</strong></td><td class="r">593万株</td><td class="r"><strong>13.7倍</strong></td></tr><tr><td>増え方</td><td class="r">+66%（約3か月）</td><td class="r">—</td><td class="r">—</td></tr><tr><td>発行済株式に占める買い残</td><td class="r">約2.3%</td><td class="r">—</td><td class="r">発行済株式は約34億9,638万株</td></tr></tbody></table></div>
+<p>日産株の信用買い残は、9月から12月にかけて66%増えました。株価が上場来安値に向かう途中で、個人が「安くなったから買う」動きを続けていたことになります。信用倍率は約14倍で、買い残が売り残を大きく上回っています。売り残が多いと、株価が上がったときに買い戻しが入り、さらに上がりやすくなります。いまの日産株はその逆で、上がった場面では「借りたお金で買った人の利益確定や戻り売り」が出やすい形です。制度信用取引の買いは6か月以内に返済する決まりのため、秋に買った分の期限は来年の春から夏にかけて来ます。信用残と相場全体の心理の関係は、<a href="/blog/20261211-margin">信用買い残の記事</a>で詳しく見ています。</p>
+<p>次に、相場全体のお金の流れです。財務省の「対外及び対内証券売買契約等の状況」は、海外の投資家が日本の株をどれだけ買ったか・売ったかを週ごとに示します。</p>
+<h3 class="tblcap">表7：海外投資家による日本の株式・投資ファンド持分の売買（財務省「対外及び対内証券売買契約等の状況（週次）」12月17日公表分。11/29〜12/5は修正値。合計は当サイトの計算）</h3><div class="table-scroll"><table class="doc"><thead><tr><th>週</th><th class="r">海外投資家の取得（買い）</th><th class="r">処分（売り）</th><th class="r">差し引き</th></tr></thead><tbody><tr><td>11/8〜11/14</td><td class="r">413,247億円</td><td class="r">415,627億円</td><td class="r"><strong>−2,380億円</strong></td></tr><tr><td>11/15〜11/21</td><td class="r">387,204億円</td><td class="r">392,910億円</td><td class="r"><strong>−5,707億円</strong></td></tr><tr><td>11/22〜11/28</td><td class="r">290,479億円</td><td class="r">295,150億円</td><td class="r"><strong>−4,670億円</strong></td></tr><tr><td>11/29〜12/5</td><td class="r">445,926億円</td><td class="r">448,604億円</td><td class="r"><strong>−2,678億円</strong></td></tr><tr><td>12/6〜12/12</td><td class="r">343,818億円</td><td class="r">349,289億円</td><td class="r"><strong>−5,471億円</strong></td></tr><tr><td><strong>5週の合計</strong></td><td class="r">—</td><td class="r">—</td><td class="r"><strong>−20,906億円</strong></td></tr></tbody></table></div>
+<p>海外投資家は11月から週次で売り越しを続け、5週の合計は約2.1兆円の売り越しです。JPXの投資部門別売買状況（東証プライム、現物）でも、海外投資家は11月2日〜12月11日の6週で合計27,695億円の売り越しで、その売りを信託銀行（年金など）や事業法人（自社株買い）が受け止めてきました。恐怖と強欲指数が11月に「極度の恐怖」に沈んだ背景には、この海外勢の売りがありました。日産の再編観測は個別の話で、この大きな流れを変えるものではありません。きょうは12月第3週（12月14〜18日）の投資部門別売買が公表される日で、海外勢の売り越しが続くかどうかが次の注目点です。</p>
+</section>
+<section id="s6"><h2>⑥ 恐怖と強欲指数への効き方：自動車の再編は指数をほとんど動かさない</h2>
+<p>当サイトの日本株の指数は、日経平均の値動きから4つ、ドル円と国債の利回りから2つの指標を計算しています。日経平均は株価の高い銘柄の影響が大きく、株価が300円に満たない日産の値動きはほとんど効きません。まず、いまの指数がどこにいるのかを確かめます。</p>
+<svg viewBox="0 0 820 320" width="100%" role="img" aria-label="恐怖と強欲指数の推移（2026年11月10日〜12月23日、日本株は3日平均、米国株はCNN）" style="max-width:820px;display:block"><rect x="44" y="214.0" width="758" height="66.0" fill="#b3261e" opacity="0.08"/><rect x="44" y="161.2" width="758" height="52.8" fill="#d9822b" opacity="0.08"/><rect x="44" y="134.8" width="758" height="26.4" fill="#8a94a6" opacity="0.08"/><rect x="44" y="82.0" width="758" height="52.8" fill="#3b8f6b" opacity="0.08"/><rect x="44" y="16.0" width="758" height="66.0" fill="#1f6fb2" opacity="0.08"/><line x1="44" x2="802" y1="280.0" y2="280.0" stroke="#dfe5ee" stroke-dasharray="4 4"/><text x="36" y="284.0" text-anchor="end" font-size="11" fill="#6b7a94">0</text><line x1="44" x2="802" y1="214.0" y2="214.0" stroke="#dfe5ee" stroke-dasharray="4 4"/><text x="36" y="218.0" text-anchor="end" font-size="11" fill="#6b7a94">25</text><line x1="44" x2="802" y1="148.0" y2="148.0" stroke="#dfe5ee" stroke-dasharray="4 4"/><text x="36" y="152.0" text-anchor="end" font-size="11" fill="#6b7a94">50</text><line x1="44" x2="802" y1="82.0" y2="82.0" stroke="#dfe5ee" stroke-dasharray="4 4"/><text x="36" y="86.0" text-anchor="end" font-size="11" fill="#6b7a94">75</text><line x1="44" x2="802" y1="16.0" y2="16.0" stroke="#dfe5ee" stroke-dasharray="4 4"/><text x="36" y="20.0" text-anchor="end" font-size="11" fill="#6b7a94">100</text><text x="44.0" y="306" text-anchor="middle" font-size="11" fill="#6b7a94">11/10</text><text x="174.7" y="306" text-anchor="middle" font-size="11" fill="#6b7a94">11/17</text><text x="305.4" y="306" text-anchor="middle" font-size="11" fill="#6b7a94">11/25</text><text x="436.1" y="306" text-anchor="middle" font-size="11" fill="#6b7a94">12/2</text><text x="566.8" y="306" text-anchor="middle" font-size="11" fill="#6b7a94">12/9</text><text x="697.4" y="306" text-anchor="middle" font-size="11" fill="#6b7a94">12/16</text><text x="802.0" y="306" text-anchor="middle" font-size="11" fill="#6b7a94">12/23</text><polyline points="44.0,182.3 70.1,185.0 96.3,174.4 122.4,182.3 148.6,198.2 174.7,211.4 200.8,200.8 227.0,237.8 253.1,229.8 279.2,251.0 305.4,224.6 331.5,224.6 357.7,203.4 383.8,200.8 409.9,195.5 436.1,166.5 462.2,169.1 488.3,190.2 514.5,198.2 540.6,203.4 566.8,206.1 592.9,216.6 619.0,206.1 645.2,211.4 671.3,216.6 697.4,206.1 723.6,182.3 749.7,163.8 775.9,166.5 802.0,150.6" fill="none" stroke="#1f6fb2" stroke-width="2.2" stroke-linejoin="round"/><polyline points="44.0,253.6 70.1,251.0 96.3,248.3 122.4,240.4 148.6,235.1 174.7,235.1 200.8,237.8 227.0,237.8 253.1,237.8 279.2,243.0 305.4,248.3 331.5,253.6 357.7,253.6 383.8,245.7 409.9,237.8 436.1,229.8 462.2,221.9 488.3,219.3 514.5,206.1 540.6,200.8 566.8,195.5 592.9,203.4 619.0,216.6 645.2,221.9 671.3,227.2 697.4,221.9 723.6,211.4 749.7,203.4 775.9,179.7 802.0,169.1" fill="none" stroke="#14284b" stroke-width="2.8" stroke-linejoin="round"/><circle cx="802.0" cy="169.1" r="4.5" fill="#fff" stroke="#14284b" stroke-width="2.4"/><text x="794.0" y="188.1" text-anchor="end" font-size="13" font-weight="700" fill="#14284b">42</text><circle cx="802.0" cy="150.6" r="4.5" fill="#fff" stroke="#1f6fb2" stroke-width="2.4"/><text x="794.0" y="141.6" text-anchor="end" font-size="13" font-weight="700" fill="#1f6fb2">49</text><text x="52" y="30" font-size="12" font-weight="700" fill="#14284b">━ 日本株（3日平均）</text><text x="214" y="30" font-size="12" font-weight="700" fill="#1f6fb2">━ 米国株（CNN）</text></svg>
+<p>グラフから分かるのは、日本株の指数が11月の「極度の恐怖」（10〜17）から、12月に入って少しずつ戻り、12月23日には42まで上がってきたことです。米国株（CNN）は49で「中立」です。日本株の戻りを主に引っ張ったのは、12月17日の急反発と、そのあとの株価の強さの回復でした。12月22日のデータが推移から抜けているため、グラフは12月21日から23日へ直接つながっています。</p>
+<svg viewBox="0 0 820 226" width="100%" role="img" aria-label="12月23日（終値時点）の6指標の点数" style="max-width:820px;display:block;margin:6px 0 4px"><line x1="150.0" x2="150.0" y1="18" y2="214" stroke="#dfe5ee" stroke-dasharray="3 3"/><text x="150.0" y="14" text-anchor="middle" font-size="10.5" fill="#6b7a94">0</text><line x1="305.0" x2="305.0" y1="18" y2="214" stroke="#dfe5ee" stroke-dasharray="3 3"/><text x="305.0" y="14" text-anchor="middle" font-size="10.5" fill="#6b7a94">25</text><line x1="429.0" x2="429.0" y1="18" y2="214" stroke="#dfe5ee" stroke-dasharray="3 3"/><text x="429.0" y="14" text-anchor="middle" font-size="10.5" fill="#6b7a94">45</text><line x1="491.0" x2="491.0" y1="18" y2="214" stroke="#dfe5ee" stroke-dasharray="3 3"/><text x="491.0" y="14" text-anchor="middle" font-size="10.5" fill="#6b7a94">55</text><line x1="615.0" x2="615.0" y1="18" y2="214" stroke="#dfe5ee" stroke-dasharray="3 3"/><text x="615.0" y="14" text-anchor="middle" font-size="10.5" fill="#6b7a94">75</text><line x1="770.0" x2="770.0" y1="18" y2="214" stroke="#dfe5ee" stroke-dasharray="3 3"/><text x="770.0" y="14" text-anchor="middle" font-size="10.5" fill="#6b7a94">100</text><text x="140" y="42.0" text-anchor="end" font-size="13" fill="#14284b">市場モメンタム</text><rect x="150" y="29" width="620" height="18" rx="3" fill="#eef2f7"/><rect x="150" y="29" width="74.4" height="18" rx="3" fill="#b3261e" opacity="0.9"/><text x="230.4" y="42.0" font-size="12.5" font-weight="700" fill="#b3261e">12</text><text x="140" y="74.0" text-anchor="end" font-size="13" fill="#14284b">変動性</text><rect x="150" y="61" width="620" height="18" rx="3" fill="#eef2f7"/><rect x="150" y="61" width="328.6" height="18" rx="3" fill="#8a94a6" opacity="0.9"/><text x="484.6" y="74.0" font-size="12.5" font-weight="700" fill="#8a94a6">53</text><text x="140" y="106.0" text-anchor="end" font-size="13" fill="#14284b">株価の強さ</text><rect x="150" y="93" width="620" height="18" rx="3" fill="#eef2f7"/><rect x="150" y="93" width="353.4" height="18" rx="3" fill="#3b8f6b" opacity="0.9"/><text x="509.4" y="106.0" font-size="12.5" font-weight="700" fill="#3b8f6b">57</text><text x="140" y="138.0" text-anchor="end" font-size="13" fill="#14284b">短期の過熱感</text><rect x="150" y="125" width="620" height="18" rx="3" fill="#eef2f7"/><rect x="150" y="125" width="285.2" height="18" rx="3" fill="#8a94a6" opacity="0.9"/><text x="441.2" y="138.0" font-size="12.5" font-weight="700" fill="#8a94a6">46</text><text x="140" y="170.0" text-anchor="end" font-size="13" fill="#14284b">為替（円）</text><rect x="150" y="157" width="620" height="18" rx="3" fill="#eef2f7"/><rect x="150" y="157" width="502.2" height="18" rx="3" fill="#1f6fb2" opacity="0.9"/><text x="658.2" y="170.0" font-size="12.5" font-weight="700" fill="#1f6fb2">81</text><text x="140" y="202.0" text-anchor="end" font-size="13" fill="#14284b">安全資産への選好</text><rect x="150" y="189" width="620" height="18" rx="3" fill="#eef2f7"/><rect x="150" y="189" width="291.4" height="18" rx="3" fill="#8a94a6" opacity="0.9"/><text x="447.4" y="202.0" font-size="12.5" font-weight="700" fill="#8a94a6">47</text></svg>
+<h3 class="tblcap">表8：6指標の点数と素値（素値＝点数×ウェイトの合計。12/21・12/23は latest.json、12/22は12月23日の朝の市況記事の値。素値は当サイトの計算）</h3><div class="table-scroll"><table class="doc"><thead><tr><th>指標</th><th class="r">12/21</th><th class="r">12/22</th><th class="r">12/23</th><th class="r">ウェイト</th><th class="r">12/23の素値への寄与</th></tr></thead><tbody><tr><td>市場モメンタム</td><td class="r">13</td><td class="r">13</td><td class="r"><strong>12</strong></td><td class="r">0.25</td><td class="r">3.00</td></tr><tr><td>変動性</td><td class="r">45</td><td class="r">57</td><td class="r"><strong>53</strong></td><td class="r">0.25</td><td class="r">13.25</td></tr><tr><td>株価の強さ</td><td class="r">71</td><td class="r">75</td><td class="r"><strong>57</strong></td><td class="r">0.15</td><td class="r">8.55</td></tr><tr><td>短期の過熱感</td><td class="r">60</td><td class="r">56</td><td class="r"><strong>46</strong></td><td class="r">0.15</td><td class="r">6.90</td></tr><tr><td>為替（円）</td><td class="r">87</td><td class="r">85</td><td class="r"><strong>81</strong></td><td class="r">0.10</td><td class="r">8.10</td></tr><tr><td>安全資産への選好</td><td class="r">77</td><td class="r">51</td><td class="r"><strong>47</strong></td><td class="r">0.10</td><td class="r">4.70</td></tr><tr><td><strong>素値</strong></td><td class="r">50.55</td><td class="r">50.75</td><td class="r"><strong>44.50</strong></td><td class="r">1.00</td><td class="r"><strong>44.50</strong></td></tr></tbody></table></div>
+<p>点数を見ると、「為替（円）」が81、「変動性」が53、「株価の強さ」が57と中立から強欲の側にある一方、125日移動平均との差を見る「市場モメンタム」は12と低いままです。日経平均は秋の高値から大きく下げたあと戻ってきた途中で、長い目で見た流れはまだ弱いという姿です。為替以外の5指標から計算する当サイトの「株価実力値」は12月23日の当日の値で40.4（3日平均は38.5）、素値に占める為替の割合は18.2%で、いまの指数は円安の下駄ではなく株の戻りで決まっています。</p>
+<h3 class="tblcap">表9：12月24日の終値で決まる指数の目安（いまの推移データの並びで、12月21日と12月23日の素値の合計95.05に12月24日の素値を足して3で割り、四捨五入。当サイトの計算）</h3><div class="table-scroll"><table class="doc"><thead><tr><th>あすの値動き（12/24終値）</th><th class="r">12/24の素値の例</th><th class="r">指数の目安</th><th>区分</th></tr></thead><tbody><tr><td>大きく反発</td><td class="r">60.0</td><td class="r"><strong>52</strong></td><td>中立</td></tr><tr><td>小幅高</td><td class="r">50.0</td><td class="r"><strong>48</strong></td><td>中立</td></tr><tr><td>12/23と同じくらい</td><td class="r">44.5</td><td class="r"><strong>47</strong></td><td>中立</td></tr><tr><td>下げ</td><td class="r">35.0</td><td class="r"><strong>43</strong></td><td>恐怖</td></tr></tbody></table></div>
+<p>きょうの素値が39前後を超えると、指数は「中立」（45以上）に入ります。前場の日経平均は小幅高で、変動性の点数が上がれば中立も見えてきます。一方で、日産の上げはこの計算にはほとんど入りません。指数が中立に戻るかどうかを決めるのは、半導体などの値がさ株と、日経平均全体の値動きです。</p>
+</section>
+<section id="s7"><h2>⑦ NISAで「再編テーマ株」を買う前に確かめること</h2>
+<p>再編の報道が出ると、「いま買えば大きく上がるかもしれない」と考えるのは自然です。日産株は1単元（100株）で約2.9万円と少ない金額で買えるため、NISAの成長投資枠で買う人もいるでしょう。ただ、NISAには通常の口座と違う決まりがあり、テーマ株と相性が良いとは限りません。</p>
+<h3 class="tblcap">表10：NISAで再編テーマ株を買う前の確認点（日産の数字は表3〜表6、NISAの決まりは金融庁の制度による。当サイトの整理）</h3><div class="table-scroll"><table class="doc"><thead><tr><th>確かめること</th><th>日産の場合</th><th>NISAでの意味</th></tr></thead><tbody><tr><td>正式な発表があったか</td><td>まだない。トヨタは資本提携の検討を否定</td><td>報道だけで上がった株は、否定や破談で元に戻りやすい（表5）</td></tr><tr><td>配当があるか</td><td>年間0円の見通し</td><td>配当の非課税というNISAの利点が使えない</td></tr><tr><td>損をしたときの扱い</td><td>株価の上下が大きい</td><td>NISAの損失はほかの口座の利益と相殺できず、損失の繰り越しもできない</td></tr><tr><td>信用買い残の大きさ</td><td>売り残の約14倍</td><td>上がった場面で戻り売りが出やすい</td></tr><tr><td>枠の使い方</td><td>1単元 約2.9万円</td><td>成長投資枠は年240万円、生涯で1,800万円。売った分の枠は翌年に戻る</td></tr></tbody></table></div>
+<p>とくに大事なのは3つ目です。通常の口座なら、ある株の損をほかの株の利益と相殺して税金を減らせます。NISAではそれができません。大きく上下する株をNISAで買って損をすると、税金の面でも取り返しがききません。NISAに向いているのは、長く持つほど配当や成長が積み上がる資産だと考えておきましょう。</p>
+<p>当サイトの2018年以降の統計で、指数の区分ごとのその後の日経平均の動きも確かめておきます。</p>
+<h3 class="tblcap">表11：指数の区分ごとの、その後の日経平均の騰落率（stats.json、2018年7月24日〜2026年12月23日、当サイト集計。配当・手数料・税金は含まない）</h3><div class="table-scroll"><table class="doc"><thead><tr><th>指数の区分</th><th class="r">日数</th><th class="r">20営業日後の中央値</th><th class="r">上がった割合</th><th class="r">20営業日後の下位10%</th><th class="r">60営業日後の中央値</th><th class="r">上がった割合</th></tr></thead><tbody><tr><td>極度の恐怖（0〜24）</td><td class="r">338日</td><td class="r">+1.76%</td><td class="r">61.7%</td><td class="r">−4.91%</td><td class="r">+3.37%</td><td class="r">63.4%</td></tr><tr><td><strong>恐怖（25〜44）</strong></td><td class="r">534日</td><td class="r">+1.64%</td><td class="r">62.5%</td><td class="r">−5.62%</td><td class="r">+1.59%</td><td class="r">57.6%</td></tr><tr><td>中立（45〜54）</td><td class="r">304日</td><td class="r">+0.84%</td><td class="r">58.2%</td><td class="r">−3.84%</td><td class="r">+0.19%</td><td class="r">52.2%</td></tr><tr><td>強欲（55〜74）</td><td class="r">537日</td><td class="r">+0.02%</td><td class="r">50.1%</td><td class="r">−5.93%</td><td class="r">+1.52%</td><td class="r">59.2%</td></tr><tr><td>極度の強欲（75〜100）</td><td class="r">338日</td><td class="r">+2.46%</td><td class="r">69.5%</td><td class="r">−4.81%</td><td class="r">+5.61%</td><td class="r">69.5%</td></tr><tr><td>全期間</td><td class="r">2,051日</td><td class="r">+1.20%</td><td class="r">59.6%</td><td class="r">−5.47%</td><td class="r">+2.08%</td><td class="r">60.1%</td></tr></tbody></table></div>
+<p>いまの「恐怖」（25〜44）の区分から20営業日後に日経平均が上がっていた割合は62.5%で、全期間の59.6%より少し高めです。個別の再編テーマ株に賭けなくても、指数に連動する投資信託を積み立てていれば、この統計の恩恵は受けられます。日産のような銘柄に投資するなら、NISAの積立とは分けて、なくなっても困らない金額にとどめるのが現実的です。まとまった資金の入れ方は、<a href="/blog/20261214-bonus">ボーナスの投資の記事</a>で一括と分割を比べています。</p>
+</section>
+<section id="s8"><h2>⑧ J式4シグナル</h2>
+<h3 class="tblcap">表12：12月23日終値時点のJ式4シグナル（定義は/blog/20261201-signals）</h3><div class="table-scroll"><table class="doc"><thead><tr><th>J式シグナル</th><th>状態</th><th>いまの値</th><th>ひとこと</th></tr></thead><tbody><tr><td><strong>① 恐怖の長期化</strong></td><td><span class="chip g">消灯</span></td><td>指数42（恐怖）</td><td>極度の恐怖は12月17日に終わり、いまは連続0日</td></tr><tr><td><strong>② 変動性ブレーキ</strong></td><td><span class="chip g">消灯</span></td><td>変動性の点数 53</td><td>10以下で点灯。11月の1〜5からは大きく戻った</td></tr><tr><td><strong>③ 為替の下支え</strong></td><td><span class="chip g">消灯</span></td><td>為替の割合 18.2%</td><td>40%以上で点灯。指数は株の戻りで決まっている</td></tr><tr><td><strong>④ 日米温度差</strong></td><td><span class="chip g">消灯</span></td><td>日本42−米国49＝−7</td><td>15以上で点灯。日米の差は小さい</td></tr></tbody></table></div>
+<p>4つのシグナルはすべて消えています。11月の「極度の恐怖」のときは、変動性ブレーキや恐怖の長期化が点灯していました。いまはそこから抜け、指数は中立の手前まで戻っています。相場全体が落ち着きを取り戻すなかで、個別の話題に資金が集まりやすくなっているのが、きょうの日産株の動きの背景とも言えます。</p>
+</section>
+<section id="operator" style="margin-top:36px"><div style="background:var(--surface);border:1px solid var(--line);border-left:5px solid var(--ink);border-radius:var(--radius);padding:20px 24px"><div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap"><span style="font-weight:900;font-size:16px">運営者のひとこと</span><span style="font-size:12.5px;color:var(--muted)">運営者 J</span></div><p style="margin:10px 0 0;line-height:1.95">私は以前、法人向けの営業をしていたので、取引先の「提携の話」がどれだけ途中で形を変えるかを見てきました。最初の報道と最後に決まる中身は、たいてい違います。今回も、日経は資本の受け入れまで書き、トヨタは否定しています。どちらが正しいかは、会社が適時開示を出すまで分かりません。私は報道ではなく開示を待つことにしています。</p><p style="margin:10px 0 0;line-height:1.95">数字を見ていちばん気になったのは、信用買い残が3か月で7割近く増えていたことです。安値に向かう途中でも個人が買い続けていて、きょうの上げはその人たちにとっての「やれやれの売り場」にもなります。NISAの積立はこのままにして、再編の行方は表2の会社の回答が変わるかどうかで見ていくつもりです。</p><p style="margin:12px 0 0;font-size:12.5px;color:var(--muted)">※運営者の個人的な見方であり、特定の金融商品の売買を勧めるものではありません。</p></div></section>
+<section id="s9"><h2>今日のまとめ</h2><ol class="clauses"><li>トヨタと日産の提携交渉、日産とホンダの統合協議の再開が報じられ、日産株は前場で一時<strong>+14.6%</strong>。ただし決まったことはまだありません。</li><li>日産の上期は、営業黒字800億円でも<strong>本業の自動車事業は814億円の赤字</strong>。提携を探す理由は決算に出ています。</li><li>2024年12月の統合報道の日もストップ高でしたが、いまの株価はその前日より16%安い水準です。</li><li>信用買い残は売り残の約14倍。上がった場面では戻り売りが出やすい形です。</li><li>指数は42（恐怖）で、自動車の再編観測はほとんど効きません。<strong>NISAは配当0円・損益通算なしの点を確かめ、積立とテーマ株は分けて考えましょう</strong>。</li></ol></section>
+<div class="sources"><strong>出典：</strong>日本経済新聞「日産、トヨタと提携交渉」（12月23日、レスポンス「新聞ウォッチ」12月24日の紹介で確認）／ベストカーWeb「トヨタが日産にHV供給!? 決まったことは？ 両社の回答」（12月24日）／本家いなてい「日産がトヨタ傘下に？資本提携は食い違う報道」（12月24日）／Investing.com「日産、ホンダ統合再交渉とトヨタ提携報道で株価10%超急騰」（12月24日）／フィスコ「日産---大幅続伸」（ザイ・オンライン、12月24日）／coinotaku「日産株、一時14%高で292円台」（12月24日）／ヘッドトピックス「トヨタと日産の業務提携報道で日産株急伸」（12月24日）／OANDA証券「日経平均サマリー（24日午前）」（12月24日）／みんかぶ「日本株ADR・円換算終値」（12月24日）／PayPay証券「日産自動車 +23.69%」（2024年12月18日）／日産自動車「2026年度上期決算を発表」（2026年11月11日、適時開示）／日産自動車・本田技研工業「次世代SDVのECUやソフトウェアの共通化に向けた共同開発契約締結のお知らせ」（2026年8月31日、適時開示）／postation.jp「日産の信用買い残が膨らむ」（JPXの信用取引残高の整理）／財務省「対外及び対内証券売買契約等の状況（週次・指定報告機関ベース）」（12月17日公表）／日本取引所グループ「投資部門別売買状況」（ifaiai.jp の整理で確認）／金融庁「NISA特設ウェブサイト」。当サイトの恐怖と強欲指数（latest.json 2026年12月24日 09:10更新）・統計データ（stats.json、2018年7月24日〜2026年12月23日）。前日比の率、決算の差、信用倍率、素値、指数の目安は当サイトが独自に計算したものです。</div>
+<div class="callout warn"><p>本記事は公表資料と当サイトの算出データに基づく情報提供であり、特定の金融商品の売買を勧誘・推奨するものではありません。12月24日の株価は前場の値で、大引け後に変わる場合があります。報道された提携・統合の成否や時期を予想するものではありません。過去の値動きは将来の成果を保証しません。投資に関する最終判断は、ご自身の責任で行ってください。</p></div>
+<div class="tags"><span>#恐怖と強欲指数</span><span>#日産自動車</span><span>#トヨタ自動車</span><span>#ホンダ</span><span>#自動車再編</span><span>#経営統合</span><span>#ハイブリッド車</span><span>#資本提携</span><span>#信用買い残</span><span>#信用倍率</span><span>#適時開示</span><span>#日経平均</span><span>#海外投資家</span><span>#NISA</span><span>#成長投資枠</span><span>#積立投資</span><span>#投資ガイド</span><span>#Fear &amp; Greed Index Japan</span></div>
+<div class="lead-links"><a href="/">ダッシュボードで最新の指数を見る</a><a class="sub" href="/guide#guide-articles">解説記事の一覧を見る</a></div>
+<nav class="post-nav" aria-label="前後の記事"><a class="pn prev" rel="prev" href="/blog/20261223"><span class="pn-dir">← 前の記事</span><span class="pn-date">2026年12月23日（水）</span><span class="pn-title">恐怖と強欲指数は38→45、10月14日以来の「中立」に｜日経425円安でも上がった理由と、株高の週に信用買い残1,622億円減（12月23日）｜Fear & Greed Index Japan</span><span class="pn-sc">日本株 45（中立）｜米国株 44（恐怖）</span></a><a class="pn next" rel="next" href="/blog/20261224"><span class="pn-dir">次の記事 →</span><span class="pn-date">2026年12月24日（木）</span><span class="pn-title">恐怖と強欲指数は43、半導体安で日経816円安｜ただし12月22日のデータが抜け落ちた影響を検証、米国は49で「中立」（12月24日）｜Fear & Greed Index Japan</span><span class="pn-sc">日本株 43（恐怖）｜米国株 49（中立）</span></a></nav>
+<p class="pn-back"><a href="/blog">ブログ一覧へ戻る</a></p>
+    </article>
+
+    <div class="disclaimer">
+      <strong>ご利用にあたっての注意</strong>
+      本サイトの情報は、投資家心理を数値化した参考情報であり、特定の金融商品の売買を勧誘・推奨するものではありません。指数は過去のデータに基づく参考値で、将来の値動きを予測・保証するものではありません。掲載データの正確性には努めていますが、遅延・誤り・欠落が生じる場合があります。投資に関する最終判断は、ご自身の責任で行ってください。
+    </div>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-links">
+      <a href="/">ダッシュボード</a>
+      <a href="/archive">市況アーカイブ</a>
+      <a href="/blog">ブログ</a>
+      <a href="/guide">投資ガイド</a>
+      <a href="/about">サイトについて</a>
+      <a href="/terms">利用規約</a>
+      <a href="/privacy">プライバシーポリシー</a>
+      <a href="https://x.com/feargreedjapan" target="_blank" rel="me noopener">公式X（@feargreedjapan）</a>
+    </div>
+    <p class="footer-copy">© 2026 Fear &amp; Greed Index Japan. All rights reserved.<br>「日経225」は株式会社日本経済新聞社の登録商標です。本サイトは同社とは関係ありません。</p>
+  </div>
+</footer>
+
+</body>
+</html>
