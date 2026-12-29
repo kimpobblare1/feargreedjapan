@@ -1,0 +1,425 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="google-site-verification" content="HoU_nbY9is8mGhPZ6eENVWpMUnDZx3JJAhnjUdSYqHg" />
+<title>2026年の日本株を恐怖と強欲指数で振り返る｜年初来19%高、指数95日の半分は極度の恐怖。NISA2027年枠の始め方｜Fear &amp; Greed Index Japan</title>
+<meta name="description" content="大納会の前日に、2026年の日本株を当サイトの恐怖と強欲指数で振り返ります。日経平均は年初から約19%上がった一方、6月の最高値からは約17%下にあり、指数を記録した8月以降の95営業日のうち約半分が「極度の恐怖」でした。月ごとの騰落、恐怖の局面、その後の値動き、一括と積立の差を検証し、2027年のNISA枠が使い始められるきょう、個人投資家が確かめたいことをまとめます。">
+<link rel="canonical" href="https://feargreedjapan.com/blog/20261229-review">
+<meta property="og:title" content="2026年の日本株を恐怖と強欲指数で振り返る｜年初来19%高、指数95日の半分は極度の恐怖。NISA2027年枠の始め方｜Fear &amp; Greed Index Japan">
+<meta property="og:description" content="大納会の前日に、2026年の日本株を当サイトの恐怖と強欲指数で振り返ります。日経平均は年初から約19%上がった一方、6月の最高値からは約17%下にあり、指数を記録した8月以降の95営業日のうち約半分が「極度の恐怖」でした。月ごとの騰落、恐怖の局面、その後の値動き、一括と積立の差を検証し、2027年のNISA枠が使い始められるきょう、個人投資家が確かめたいことをまとめます。">
+<meta property="og:url" content="https://feargreedjapan.com/blog/20261229-review">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Fear &amp; Greed Index Japan">
+<meta property="og:image" content="https://feargreedjapan.com/thumbnail.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="ja_JP">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@feargreedjapan">
+<meta name="twitter:title" content="2026年の日本株を恐怖と強欲指数で振り返る｜年初来19%高、指数95日の半分は極度の恐怖。NISA2027年枠の始め方｜Fear &amp; Greed Index Japan">
+<meta name="twitter:description" content="大納会の前日に、2026年の日本株を当サイトの恐怖と強欲指数で振り返ります。日経平均は年初から約19%上がった一方、6月の最高値からは約17%下にあり、指数を記録した8月以降の95営業日のうち約半分が「極度の恐怖」でした。月ごとの騰落、恐怖の局面、その後の値動き、一括と積立の差を検証し、2027年のNISA枠が使い始められるきょう、個人投資家が確かめたいことをまとめます。">
+<meta name="twitter:image" content="https://feargreedjapan.com/thumbnail.png">
+<meta name="theme-color" content="#14284b">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta property="article:published_time" content="2026-12-29">
+<meta property="article:section" content="市況ブログ">
+<style>
+  .sc-asof { font-size: 13px; font-weight: 700; color: var(--ink-soft); margin: 22px 0 8px; letter-spacing: .02em; }
+  .scoreboard { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+  .sc-card { background: var(--surface); border: 1px solid var(--line); border-top: 5px solid var(--zc); border-radius: var(--radius); padding: 18px 22px 16px; }
+  .sc-top { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; }
+  .sc-name { font-weight: 900; font-size: 17px; }
+  .sc-src { font-size: 12px; color: var(--muted); }
+  .sc-main { display: flex; align-items: center; gap: 18px; margin-top: 8px; }
+  .sc-num { font-size: 76px; font-weight: 900; line-height: 1; color: var(--zc); font-variant-numeric: tabular-nums; letter-spacing: -.02em; }
+  .sc-side { display: flex; flex-direction: column; gap: 8px; align-items: flex-start; }
+  .sc-chip { display: inline-block; padding: 4px 16px; border-radius: 999px; background: var(--zc); color: #fff; font-weight: 700; font-size: 16px; white-space: nowrap; }
+  .sc-delta { font-size: 14px; font-weight: 700; white-space: nowrap; }
+  .sc-delta.up { color: var(--c-g); } .sc-delta.down { color: var(--c-ef); } .sc-delta.flat { color: var(--muted); }
+  .sc-bar { position: relative; height: 14px; border-radius: 7px; margin-top: 20px;
+    background: linear-gradient(to right, var(--c-ef) 0 25%, var(--c-f) 25% 45%, var(--c-n) 45% 55%, var(--c-g) 55% 75%, var(--c-eg) 75% 100%); }
+  .sc-pin { position: absolute; top: -7px; width: 5px; height: 28px; background: var(--ink); border-radius: 3px; transform: translateX(-50%); box-shadow: 0 0 0 2px #fff; }
+  .sc-ticks { position: relative; height: 16px; margin-top: 6px; font-size: 11px; color: var(--muted); }
+  .sc-ticks span { position: absolute; transform: translateX(-50%); font-variant-numeric: tabular-nums; }
+  .sc-ticks span:first-child { transform: none; } .sc-ticks span:last-child { transform: translateX(-100%); }
+  .sc-hist { display: flex; flex-wrap: wrap; gap: 6px 18px; margin-top: 12px; padding-top: 12px; border-top: 1px solid var(--line); font-size: 13px; color: var(--ink-soft); }
+  .sc-hist b { font-variant-numeric: tabular-nums; color: var(--ink); font-size: 14px; }
+  .sc-foot { font-size: 13.5px; color: var(--ink-soft); margin: 10px 2px 0; line-height: 1.85; }
+  .sc-foot strong { color: var(--ink); }
+  @media (max-width: 640px) { .scoreboard { grid-template-columns: 1fr; } .sc-num { font-size: 64px; } }
+</style>
+<style>
+  .pn-top { display: flex; justify-content: space-between; gap: 12px; margin: -4px 0 16px; font-size: 13.5px; }
+  .pn-top a { color: var(--c-eg); text-decoration: none; font-weight: 700; padding: 4px 0; }
+  .pn-top a:hover { text-decoration: underline; }
+  .post-nav { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-top: 40px; }
+  .pn { display: flex; flex-direction: column; gap: 5px; padding: 16px 18px; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); text-decoration: none; color: var(--ink); }
+  a.pn:hover { border-color: var(--ink-soft); }
+  .pn.next { text-align: right; }
+  .pn-dir { font-size: 12.5px; font-weight: 700; color: var(--c-eg); }
+  .pn-date { font-size: 13px; color: var(--muted); }
+  .pn-title { font-size: 14.5px; font-weight: 700; line-height: 1.65; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+  .pn-sc { font-size: 13px; color: var(--ink-soft); }
+  .pn.empty { background: transparent; border-style: dashed; }
+  .pn.empty .pn-dir, .pn.empty .pn-title { color: var(--muted); font-weight: 500; }
+  .pn-back { text-align: center; margin-top: 14px; font-size: 14px; }
+  .pn-back a { color: var(--c-eg); text-underline-offset: 3px; }
+  @media (max-width: 640px) { .post-nav { grid-template-columns: 1fr; } .pn.next { text-align: left; } }
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "ホーム",
+      "item": "https://feargreedjapan.com/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "ブログ",
+      "item": "https://feargreedjapan.com/blog"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "2026年の日本株と恐怖と強欲指数の振り返り（投資ガイド）",
+      "item": "https://feargreedjapan.com/blog/20261229-review"
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "2026年の日本株を恐怖と強欲指数で振り返る｜日経平均は年初から19%高でも、指数の記録95日の半分は「極度の恐怖」。NISA2027年枠が始まるきょう確かめること｜Fear & Greed Index Japan",
+  "description": "大納会の前日に、2026年の日本株を当サイトの恐怖と強欲指数で振り返ります。日経平均は年初から約19%上がった一方、6月の最高値からは約17%下にあり、指数を記録した8月以降の95営業日のうち約半分が「極度の恐怖」でした。月ごとの騰落、恐怖の局面、その後の値動き、一括と積立の差を検証し、2027年のNISA枠が使い始められるきょう、個人投資家が確かめたいことをまとめます。",
+  "datePublished": "2026-12-29",
+  "dateModified": "2026-12-29",
+  "inLanguage": "ja",
+  "mainEntityOfPage": "https://feargreedjapan.com/blog/20261229-review",
+  "image": "https://feargreedjapan.com/thumbnail.png",
+  "author": {
+    "@type": "Organization",
+    "name": "Fear & Greed Index Japan 運営事務局"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Fear & Greed Index Japan",
+    "url": "https://feargreedjapan.com/"
+  },
+  "keywords": "恐怖と強欲指数, 2026年の振り返り, 日経平均, 年間騰落率, 大納会, 大発会, 極度の恐怖, J式4シグナル, J式・株価実力値, NISA, 2027年のNISA枠, 成長投資枠, 積立投資, 一括投資, キューバ, 円安, 投資ガイド, Fear & Greed Index Japan"
+}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;900&display=swap" rel="stylesheet">
+
+<!-- ▼ 公開前に、新しいGA4のIDに置き換える（index.html と同じ値） -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-1HCYV3JWGD"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-1HCYV3JWGD');</script>
+<!-- ▼ AdSense（審査と広告表示のためのコード。pub ID は public/ads.txt と同じ） -->
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9496300145102373" crossorigin="anonymous"></script>
+
+<style>
+  :root {
+    --ink: #14284b; --ink-soft: #3a4d70; --paper: #f6f8fb; --surface: #ffffff;
+    --line: #dfe5ee; --muted: #6b7a94;
+    --c-ef: #b3261e; --c-f: #d9822b; --c-n: #8a94a6; --c-g: #3b8f6b; --c-eg: #1f6fb2;
+    --radius: 10px;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+  body {
+    font-family: 'Noto Sans JP','Hiragino Kaku Gothic ProN','Yu Gothic',Meiryo,sans-serif;
+    background: var(--paper); color: var(--ink);
+    line-height: 1.8; font-size: 15px; -webkit-font-smoothing: antialiased;
+  }
+  a { color: inherit; }
+  a:focus-visible, button:focus-visible { outline: 3px solid var(--c-eg); outline-offset: 2px; }
+
+  .site-header { background: var(--ink); color: #fff; }
+  .site-header .inner {
+    max-width: 1080px; margin: 0 auto; padding: 0 24px; height: 60px;
+    display: flex; align-items: center; justify-content: space-between; gap: 24px;
+  }
+  .brand { font-weight: 900; font-size: 18px; letter-spacing: .02em; text-decoration: none; color: #fff; white-space: nowrap; }
+  .brand small { font-weight: 500; font-size: 12px; opacity: .7; margin-left: 10px; }
+  .nav { display: flex; gap: 4px; }
+  .nav a { color: #cdd7ea; text-decoration: none; font-size: 14px; font-weight: 500; padding: 8px 14px; border-radius: 6px; }
+  .nav a:hover { background: rgba(255,255,255,.08); color: #fff; }
+  .nav a[aria-current="page"] { color: #fff; background: rgba(255,255,255,.14); }
+  @media (max-width: 720px) {
+    .site-header .inner { height: auto; padding: 12px 16px; flex-direction: column; align-items: flex-start; gap: 8px; }
+    .brand small { display: none; }
+    .nav { flex-wrap: wrap; }
+    .nav a { padding: 6px 10px; font-size: 13px; }
+  }
+
+  .notice-bar { background: #eaf0f9; border-bottom: 1px solid var(--line); color: var(--ink-soft); font-size: 12.5px; text-align: center; padding: 8px 16px; }
+  .wrap { max-width: 1080px; margin: 0 auto; padding: 0 24px; }
+  @media (max-width: 720px) { .wrap { padding: 0 16px; } }
+
+  /* ── 記事レイアウト ── */
+  .article { max-width: 760px; margin: 0 auto; padding: 40px 0 8px; }
+  .crumbs { font-size: 12.5px; color: var(--muted); margin-bottom: 20px; }
+  .crumbs a { text-decoration: none; }
+  .crumbs a:hover { text-decoration: underline; }
+  .crumbs span { margin: 0 6px; }
+
+  .article h1 { font-size: clamp(26px, 4vw, 34px); font-weight: 900; line-height: 1.45; text-wrap: balance; }
+  .article .lead { margin-top: 16px; color: var(--ink-soft); font-size: 16px; line-height: 1.95; }
+
+  .toc { margin: 32px 0 8px; padding: 20px 24px; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); }
+  .article .toc h2 { font-size: 14px; font-weight: 700; color: var(--ink-soft); margin: 0 0 8px; padding: 0; border: none; line-height: 1.6; }
+  .toc ol { padding-left: 1.4em; font-size: 14.5px; }
+  .toc li { padding: 3px 0; }
+  .toc a { text-decoration: none; color: var(--ink); }
+  .toc a:hover { text-decoration: underline; }
+
+  .article section { padding-top: 44px; scroll-margin-top: 16px; }
+  .article h2 { font-size: 22px; font-weight: 900; line-height: 1.5; padding-left: 14px; border-left: 5px solid var(--ink); margin-bottom: 16px; }
+  .article h3 { font-size: 17px; font-weight: 700; margin: 26px 0 8px; }
+  .article p { font-size: 16px; line-height: 1.95; color: #24365a; margin-top: 14px; }
+  .article section > h2 + p { margin-top: 0; }
+  .article ul { margin: 14px 0 0 1.3em; }
+  .article li { font-size: 16px; line-height: 1.9; color: #24365a; padding: 2px 0; }
+  .article a.inline { color: var(--c-eg); text-underline-offset: 3px; }
+
+  .table-scroll { overflow-x: auto; margin-top: 16px; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); }
+  table.doc { width: 100%; border-collapse: collapse; font-size: 14.5px; min-width: 520px; }
+  table.doc th, table.doc td { text-align: left; padding: 12px 16px; border-bottom: 1px solid var(--line); vertical-align: top; line-height: 1.7; }
+  table.doc tr:last-child th, table.doc tr:last-child td { border-bottom: none; }
+  table.doc thead th { background: #f2f5fa; color: var(--ink-soft); font-weight: 700; white-space: nowrap; }
+  table.doc tbody th { font-weight: 700; white-space: nowrap; background: #fafbfd; width: 9em; }
+  .article ol.clauses { margin: 12px 0 0 1.7em; }
+  .article ol.clauses > li { padding: 3px 0 3px .2em; }
+  .article ol.paren { list-style: none; counter-reset: p; margin: 12px 0 0; }
+  .article ol.paren > li { counter-increment: p; position: relative; padding-left: 2.8em; }
+  .article ol.paren > li::before { content: "(" counter(p) ")"; position: absolute; left: 0; color: var(--ink-soft); font-variant-numeric: tabular-nums; }
+  .enact { margin-top: 36px; padding-top: 16px; border-top: 1px solid var(--line); font-size: 14px; color: var(--muted); }
+  @media (max-width: 720px) {
+    table.doc.stack { min-width: 0; }
+    table.doc.stack thead { display: none; }
+    table.doc.stack, table.doc.stack tbody, table.doc.stack tr, table.doc.stack th, table.doc.stack td { display: block; width: auto; }
+    table.doc.stack tr { padding: 12px 0; border-bottom: 1px solid var(--line); }
+    table.doc.stack tr:last-child { border-bottom: none; }
+    table.doc.stack tbody th { background: none; white-space: normal; border: none; padding: 2px 16px 6px; }
+    table.doc.stack td { border: none; padding: 4px 16px; }
+    table.doc.stack td::before { content: attr(data-label); display: block; font-size: 12px; font-weight: 700; color: var(--muted); margin-bottom: 1px; }
+  }
+  table.doc.narrow { min-width: 0; }
+  table.doc.narrow tbody th { width: 8em; white-space: normal; }
+  @media (max-width: 720px) { table.doc.narrow tbody th { width: 6.5em; } }
+  .zone-dot { display: inline-block; width: 10px; height: 10px; border-radius: 50%; margin-right: 8px; vertical-align: baseline; }
+
+  .callout { margin-top: 20px; padding: 16px 20px; background: #eef3fb; border-left: 4px solid var(--ink); border-radius: 4px; }
+  .callout p { margin: 0; font-size: 15px; line-height: 1.85; }
+  .callout.warn { background: #fff8ec; border-left-color: #d9a441; }
+  .callout.warn p { color: #6a5320; }
+
+  .faq { margin-top: 8px; }
+  .faq details { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); margin-top: 10px; }
+  .faq summary { cursor: pointer; padding: 16px 20px; font-weight: 700; font-size: 16px; line-height: 1.6; list-style: none; display: flex; gap: 12px; }
+  .faq summary::-webkit-details-marker { display: none; }
+  .faq summary::before { content: 'Q'; color: var(--c-eg); font-weight: 900; }
+  .faq details[open] summary { border-bottom: 1px solid var(--line); }
+  .faq .ans { padding: 14px 20px 18px 48px; font-size: 15.5px; line-height: 1.9; color: #24365a; }
+
+  .todo { background: #fff3a3; padding: 1px 6px; border-radius: 3px; font-weight: 700; color: #6b4e00; }
+
+  .cta { margin: 48px 0 0; padding: 24px; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); text-align: center; }
+  .cta p { margin: 0 0 14px; font-size: 15px; }
+  .cta a { display: inline-block; background: var(--ink); color: #fff; text-decoration: none; font-weight: 700; padding: 12px 28px; border-radius: 6px; }
+  .cta a:hover { background: #0e1d38; }
+
+  .disclaimer { margin: 40px auto 0; max-width: 760px; padding: 20px 24px; background: #fff8ec; border: 1px solid #f0dcb6; border-radius: var(--radius); font-size: 13px; color: #6a5320; }
+  .disclaimer strong { display: block; margin-bottom: 4px; }
+
+  footer.site-footer { margin-top: 56px; background: var(--ink); color: #b9c6df; padding: 36px 0 28px; font-size: 13px; }
+  .footer-links { display: flex; flex-wrap: wrap; gap: 8px 24px; margin-bottom: 16px; }
+  .footer-links a { color: #dbe4f5; text-decoration: none; }
+  .footer-links a:hover { text-decoration: underline; }
+  .footer-copy { opacity: .8; font-size: 12px; }
+
+  @media (max-width: 720px) {
+    .article { padding-top: 28px; }
+    .article h2 { font-size: 20px; }
+    .article p, .article li { font-size: 15.5px; }
+    .faq .ans { padding-left: 20px; }
+  }
+
+  .article.wide { max-width: 900px; }
+  .article h1 { text-wrap: balance; }
+  .article small.sub { color: var(--muted); font-size: 12.5px; }
+  .eyebrow { font-size: 13px; font-weight: 700; color: var(--c-eg); letter-spacing: .04em; margin-bottom: 8px; }
+
+  /* 区分チップ */
+  .chip { display: inline-block; font-size: 12px; font-weight: 700; padding: 2px 10px; border-radius: 999px; color: #fff; background: var(--c-n); white-space: nowrap; }
+  .chip.ef { background: var(--c-ef); } .chip.f { background: var(--c-f); } .chip.n { background: var(--c-n); }
+  .chip.g { background: var(--c-g); } .chip.eg { background: var(--c-eg); }
+  .num { font-variant-numeric: tabular-nums; }
+
+  /* 統計バー */
+  .stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(120px, 1fr)); gap: 12px; margin: 24px 0 8px; }
+  .stat { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 14px 16px; }
+  .stat b { display: block; font-size: 24px; font-weight: 900; line-height: 1.3; font-variant-numeric: tabular-nums; }
+  .stat span { font-size: 12px; color: var(--muted); }
+
+  /* フィルター・ページャー */
+  .filters { display: flex; flex-wrap: wrap; gap: 8px; margin: 20px 0 4px; align-items: center; }
+  .filters .lab { font-size: 13px; color: var(--muted); margin-right: 4px; }
+  .filters button, .pager button { font: inherit; font-size: 13.5px; font-weight: 700; padding: 7px 14px; border-radius: 999px; border: 1px solid var(--line); background: var(--surface); color: var(--ink-soft); cursor: pointer; }
+  .filters button:hover, .pager button:hover { border-color: var(--ink-soft); }
+  .filters button[aria-pressed="true"], .pager button[aria-current="true"] { background: var(--ink); color: #fff; border-color: var(--ink); }
+  .pager { display: flex; flex-wrap: wrap; gap: 6px; justify-content: center; margin: 24px 0 0; }
+  .pager button { min-width: 38px; padding: 6px 10px; border-radius: 8px; }
+
+  /* アーカイブの1日分 */
+  .day { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 16px 20px; margin-top: 12px; }
+  .day-head { display: flex; flex-wrap: wrap; gap: 8px 16px; align-items: center; }
+  .day-date { font-weight: 900; font-size: 16px; }
+  .day-score { font-size: 14px; color: var(--ink-soft); display: inline-flex; gap: 6px; align-items: center; }
+  .day-score b { font-size: 18px; font-variant-numeric: tabular-nums; color: var(--ink); }
+  .day p { margin-top: 8px; font-size: 14.5px; line-height: 1.85; color: #24365a; }
+  .day a.more { font-size: 13px; color: var(--c-eg); text-underline-offset: 3px; }
+  .note-small { font-size: 13px; color: var(--muted); margin-top: 16px; line-height: 1.8; }
+
+  /* ブログ一覧 */
+  .post-item { display: block; text-decoration: none; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 20px 22px; margin-top: 14px; }
+  .post-item:hover { border-color: var(--ink-soft); }
+  .post-meta { display: flex; flex-wrap: wrap; gap: 8px 12px; align-items: center; font-size: 13px; color: var(--muted); }
+  .post-title { font-size: 19px; font-weight: 900; line-height: 1.55; margin-top: 8px; color: var(--ink); }
+  .post-excerpt { font-size: 14.5px; color: var(--ink-soft); margin-top: 8px; line-height: 1.85; }
+
+  /* ブログ記事 */
+  .post-label { font-size: 13px; font-weight: 700; color: var(--c-eg); }
+  .summary-box { margin: 24px 0 8px; padding: 18px 22px; background: #eef3fb; border: 1px solid #d5e0f2; border-radius: var(--radius); }
+  .summary-box h2 { font-size: 15px !important; border: none !important; padding: 0 !important; margin: 0 0 8px !important; color: var(--ink-soft); }
+  .summary-box ul { margin: 0 0 0 1.2em; }
+  .summary-box li { font-size: 15.5px; padding: 3px 0; }
+  .tags { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 28px; }
+  .tags span { font-size: 13px; color: var(--ink-soft); background: #eef2f8; padding: 4px 12px; border-radius: 999px; }
+  .sources { margin-top: 36px; padding-top: 16px; border-top: 1px solid var(--line); font-size: 13px; color: var(--muted); line-height: 1.9; }
+  .article table.doc td.r, .article table.doc th.r { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+  .article h3.tblcap { font-size: 15px; margin: 22px 0 6px; color: var(--ink-soft); }
+  .lead-links { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 18px; }
+  .lead-links a { font-size: 14px; font-weight: 700; text-decoration: none; padding: 9px 18px; border-radius: 8px; background: var(--ink); color: #fff; }
+  .lead-links a.sub { background: var(--surface); color: var(--ink); border: 1px solid var(--line); }
+
+  @media (prefers-reduced-motion: reduce) { * { transition: none !important; scroll-behavior: auto !important; } }
+</style>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="inner">
+    <a class="brand" href="/">Fear &amp; Greed Index Japan<small>恐怖と強欲指数</small></a>
+    <nav class="nav" aria-label="メインメニュー">
+      <a href="/">ダッシュボード</a>
+      <a href="/archive">市況アーカイブ</a>
+      <a href="/blog" aria-current="page">ブログ</a>
+      <a href="/guide">投資ガイド</a>
+      <a href="/about">サイトについて</a>
+    </nav>
+  </div>
+</header>
+
+<div class="notice-bar">
+  本サイトは投資判断の助言を目的としたものではありません。投資はご自身の判断と責任でお願いします。
+</div>
+
+<main>
+  <div class="wrap">
+    <article class="article wide">
+      <nav class="crumbs" aria-label="パンくずリスト"><a href="/">ホーム</a><span>&gt;</span><a href="/blog">ブログ</a><span>&gt;</span>2026年の日本株と恐怖と強欲指数の振り返り（投資ガイド）</nav>
+<nav class="pn-top" aria-label="前後の記事"><a rel="prev" href="/blog/20261228">‹ 前の記事 12/28（月）</a><a rel="next" href="/blog/20261229">次の記事 12/29（火） ›</a></nav>
+<div class="post-label">投資ガイド ｜ 独自分析 ｜ 2026年12月29日（火）</div>
+<h1>2026年の日本株を恐怖と強欲指数で振り返る<br><span style="font-size:.66em;font-weight:700;color:var(--ink-soft)">日経平均は年初から19%高でも、指数の記録95日の半分は「極度の恐怖」。NISA2027年枠が始まるきょう確かめること｜Fear &amp; Greed Index Japan</span></h1>
+<p class="lead">あすの大納会で、2026年の東京市場は終わります。日経平均は12月28日の終値で59,947.27円と、2025年の大納会（50,339.5円）から<strong>+19.1%</strong>上がりました。数字だけを見ると「いい年」です。ところが、当サイトが指数を記録した8月7日から12月28日までの95営業日のうち、<strong>47日（49%）が「極度の恐怖」</strong>でした。結論から言うと、2026年は「1年では上がったが、後半は高値から17%下げ、恐怖の時間が長かった年」です。きょうは、国内株をNISAで買うと<strong>2027年の投資枠が使われる最初の日</strong>でもあります。1年の記録を当サイトのデータで並べ、来年の始め方を考えます。</p>
+<div class="callout"><p><strong>この記事の要点</strong><br>・日経平均は年初来+19.1%。最高値は6月25日の72,366円で、いまはそこから−17.2%<br>・指数を記録した95日のうち「恐怖」と「極度の恐怖」で86%。2018年以降の平均（42%）の約2.0倍<br>・2026年後半は「極度の恐怖」の日に買っても、20営業日後は中央値−1.83%。2018年以降の平均的な傾向（+1.80%）とは逆だった<br>・年初に一括で買った人は+15.7%、毎月同じ額を積み立てた人は−1.2%。1年だけの結果で来年の方法を決めないことが大切</p></div>
+<section id="s1"><h2>① きょうの市場：3日ぶりに6万円台、円は162円台後半へ</h2>
+<h3 class="tblcap">表1：12月29日の市場（株価は前引けで、大引けの値ではありません。年初来の騰落率は当サイトの計算）</h3><div class="table-scroll"><table class="doc"><thead><tr><th>項目</th><th class="r">値</th><th class="r">前の営業日との差</th></tr></thead><tbody><tr><td>日経平均（前引け）</td><td class="r"><strong>60,563.83円</strong></td><td class="r">+616.56円（+1.03%）</td></tr><tr><td>TOPIX（前引け）</td><td class="r">3,946.16</td><td class="r">+29.59（+0.76%）</td></tr><tr><td>ドル円（午前）</td><td class="r">一時1ドル＝162円90銭台</td><td class="r">約1円の円安（有事のドル買い）</td></tr><tr><td>日経平均の年初来（前引けで計算）</td><td class="r">+20.31%</td><td class="r">2025年12月30日の終値50,339.5円から</td></tr><tr><td>恐怖と強欲指数（日本、12月28日終値時点）</td><td class="r"><strong>48</strong>（中立）</td><td class="r">中立は5日目</td></tr><tr><td>恐怖と強欲指数（米国、CNN）</td><td class="r">52（中立）</td><td class="r">12月28日の米国市場の終値時点</td></tr></tbody></table></div>
+<p>米国によるキューバの軍事施設への攻撃が伝わりましたが、東京市場では「経済への影響は限られる」との見方から半導体株や主力株が買われました。年内に損益を確定させる「損出し」の売りは12月28日の約定分で締め切られ（受渡日が年内になる最後の日）、その売りが一巡したことも支えになったと報じられています。きょうは12月決算企業の権利落ち日で、配当の権利が落ちた銘柄の一部は下げました。為替は「有事のドル買い」で円が売られ、介入への警戒が続いています。</p>
+<p>当サイトの指数は、日本時間の朝に更新した12月28日の終値時点で48です。12月25日と28日の素値の合計は92.45なので、きょうの素値がおよそ43以上なら、あすの表示値も45以上の「中立」に残ります。前場の反発がこのまま続けば、年内は「中立」で終わる可能性が高そうです。</p>
+</section>
+<section id="s2"><h2>② 2026年の日経平均：上がった年、でも荒れた年</h2>
+<h3 class="tblcap">表2：2026年の日経平均の記録（2025年12月30日〜2026年12月28日の終値から当サイトが計算。配当・手数料・税金は含まない）</h3><div class="table-scroll"><table class="doc"><thead><tr><th>項目</th><th class="r">値</th><th>メモ</th></tr></thead><tbody><tr><td>2025年の大納会の終値</td><td class="r">50,339.50円</td><td>2026年の出発点</td></tr><tr><td>12月28日の終値</td><td class="r"><strong>59,947.27円</strong></td><td>年初来<strong>+19.09%</strong></td></tr><tr><td>2026年の最高値（終値）</td><td class="r">72,366.34円</td><td>6月25日。いまはそこから−17.16%</td></tr><tr><td>2026年の最安値（終値）</td><td class="r">51,117.26円</td><td>1月8日。年初の水準</td></tr><tr><td>取引のあった日</td><td class="r">238日</td><td>上がった日は122日（51.3%）</td></tr><tr><td>1日で2%以上動いた日</td><td class="r">65日</td><td>約3.7日に1日</td></tr><tr><td>いちばん上がった日</td><td class="r">5月7日</td><td>+5.58%</td></tr><tr><td>いちばん下がった日</td><td class="r">11月6日</td><td>−5.96%</td></tr></tbody></table></div>
+<svg viewBox="0 0 820 448" width="100%" role="img" aria-label="2026年の日経平均の月間騰落率（前の月末の終値からの変化、％。12月は28日まで）" style="max-width:820px;display:block;margin:6px 0 4px"><line x1="450.0" x2="450.0" y1="10" y2="418" stroke="#9aa6b8" stroke-width="1.2"/><text x="140" y="31.0" text-anchor="end" font-size="13" fill="#14284b">1月</text><rect x="450.0" y="17" width="112.6" height="20" rx="3" fill="#1f6fb2" opacity="0.85"/><text x="568.6" y="31.0" text-anchor="start" font-size="12.5" font-weight="700" fill="#1f6fb2">+5.93%</text><text x="140" y="65.0" text-anchor="end" font-size="13" fill="#14284b">2月</text><rect x="450.0" y="51" width="196.9" height="20" rx="3" fill="#1f6fb2" opacity="0.85"/><text x="652.9" y="65.0" text-anchor="start" font-size="12.5" font-weight="700" fill="#1f6fb2">+10.37%</text><text x="140" y="99.0" text-anchor="end" font-size="13" fill="#14284b">3月</text><rect x="225.2" y="85" width="224.8" height="20" rx="3" fill="#b3261e" opacity="0.85"/><text x="231.2" y="99.0" text-anchor="start" font-size="12.5" font-weight="700" fill="#ffffff">−11.83%</text><text x="140" y="133.0" text-anchor="end" font-size="13" fill="#14284b">4月</text><rect x="450.0" y="119" width="294.0" height="20" rx="3" fill="#1f6fb2" opacity="0.85"/><text x="738.0" y="133.0" text-anchor="end" font-size="12.5" font-weight="700" fill="#ffffff">+15.48%</text><text x="140" y="167.0" text-anchor="end" font-size="13" fill="#14284b">5月</text><rect x="450.0" y="153" width="203.3" height="20" rx="3" fill="#1f6fb2" opacity="0.85"/><text x="659.3" y="167.0" text-anchor="start" font-size="12.5" font-weight="700" fill="#1f6fb2">+10.70%</text><text x="140" y="201.0" text-anchor="end" font-size="13" fill="#14284b">6月</text><rect x="450.0" y="187" width="106.9" height="20" rx="3" fill="#1f6fb2" opacity="0.85"/><text x="562.9" y="201.0" text-anchor="start" font-size="12.5" font-weight="700" fill="#1f6fb2">+5.63%</text><text x="140" y="235.0" text-anchor="end" font-size="13" fill="#14284b">7月</text><rect x="295.5" y="221" width="154.5" height="20" rx="3" fill="#b3261e" opacity="0.85"/><text x="289.5" y="235.0" text-anchor="end" font-size="12.5" font-weight="700" fill="#b3261e">−8.14%</text><text x="140" y="269.0" text-anchor="end" font-size="13" fill="#14284b">8月</text><rect x="450.0" y="255" width="57.5" height="20" rx="3" fill="#1f6fb2" opacity="0.85"/><text x="513.5" y="269.0" text-anchor="start" font-size="12.5" font-weight="700" fill="#1f6fb2">+3.03%</text><text x="140" y="303.0" text-anchor="end" font-size="13" fill="#14284b">9月</text><rect x="450.0" y="289" width="12.7" height="20" rx="3" fill="#1f6fb2" opacity="0.85"/><text x="468.7" y="303.0" text-anchor="start" font-size="12.5" font-weight="700" fill="#1f6fb2">+0.67%</text><text x="140" y="337.0" text-anchor="end" font-size="13" fill="#14284b">10月</text><rect x="351.5" y="323" width="98.5" height="20" rx="3" fill="#b3261e" opacity="0.85"/><text x="345.5" y="337.0" text-anchor="end" font-size="12.5" font-weight="700" fill="#b3261e">−5.19%</text><text x="140" y="371.0" text-anchor="end" font-size="13" fill="#14284b">11月</text><rect x="353.4" y="357" width="96.6" height="20" rx="3" fill="#b3261e" opacity="0.85"/><text x="347.4" y="371.0" text-anchor="end" font-size="12.5" font-weight="700" fill="#b3261e">−5.09%</text><text x="140" y="405.0" text-anchor="end" font-size="13" fill="#14284b">12月</text><rect x="446.1" y="391" width="3.9" height="20" rx="3" fill="#b3261e" opacity="0.85"/><text x="440.1" y="405.0" text-anchor="end" font-size="12.5" font-weight="700" fill="#b3261e">−0.21%</text><text x="150" y="440" font-size="11.5" fill="#6b7a94">青＝上昇した月／赤＝下落した月。12か月のうち上がったのは7か月</text></svg>
+<p>グラフから分かるのは、2026年の上げが前半に集中していたことです。4月（+15.5%）と5月（+10.7%）で大きく上がり、6月に最高値をつけました。7月以降の6か月は、上がった月が8月と9月の2回だけで、10月から12月は3か月続けて下げています。ただし前半も一本調子ではなく、1年でいちばん下げたのは3月の−11.8%でした。1日で2%以上動いた日は65日あり、およそ4営業日に1回は大きく動いた計算です。年間の数字は「上昇」でも、持っている人が感じた揺れは小さくありませんでした。</p>
+<h3 class="tblcap">表3：2026年の月ごとの日経平均（太字はいちばん上がった4月と、いちばん下げた3月。当サイトの計算）</h3><div class="table-scroll"><table class="doc"><thead><tr><th>月</th><th class="r">月末の終値</th><th class="r">月間の騰落率</th></tr></thead><tbody><tr><td>1月</td><td class="r">53,322.85円</td><td class="r">+5.93%</td></tr><tr><td>2月</td><td class="r">58,850.27円</td><td class="r">+10.37%</td></tr><tr><td>3月</td><td class="r">51,885.85円</td><td class="r"><strong>−11.83%</strong></td></tr><tr><td>4月</td><td class="r">59,917.46円</td><td class="r"><strong>+15.48%</strong></td></tr><tr><td>5月</td><td class="r">66,329.50円</td><td class="r">+10.70%</td></tr><tr><td>6月</td><td class="r">70,062.32円</td><td class="r">+5.63%</td></tr><tr><td>7月</td><td class="r">64,362.02円</td><td class="r">−8.14%</td></tr><tr><td>8月</td><td class="r">66,311.93円</td><td class="r">+3.03%</td></tr><tr><td>9月</td><td class="r">66,753.72円</td><td class="r">+0.67%</td></tr><tr><td>10月</td><td class="r">63,290.11円</td><td class="r">−5.19%</td></tr><tr><td>11月</td><td class="r">60,070.75円</td><td class="r">−5.09%</td></tr><tr><td>12月（28日まで）</td><td class="r">59,947.27円</td><td class="r">−0.21%</td></tr></tbody></table></div>
+</section>
+<section id="s3"><h2>③ 恐怖と強欲指数の95日：「恐怖」の時間が平均の約2.0倍</h2>
+<svg viewBox="0 0 820 320" width="100%" role="img" aria-label="日本株と米国株の恐怖と強欲指数の推移（2026年8月7日〜12月28日、当サイトの公表値）。日本株は10〜67、米国株は11〜66" style="max-width:820px;display:block"><rect x="44" y="214.0" width="758" height="66.0" fill="#b3261e" opacity="0.08"/><rect x="44" y="161.2" width="758" height="52.8" fill="#d9822b" opacity="0.08"/><rect x="44" y="134.8" width="758" height="26.4" fill="#8a94a6" opacity="0.08"/><rect x="44" y="82.0" width="758" height="52.8" fill="#3b8f6b" opacity="0.08"/><rect x="44" y="16.0" width="758" height="66.0" fill="#1f6fb2" opacity="0.08"/><line x1="44" x2="802" y1="280.0" y2="280.0" stroke="#dfe5ee" stroke-dasharray="4 4"/><text x="36" y="284.0" text-anchor="end" font-size="11" fill="#6b7a94">0</text><line x1="44" x2="802" y1="214.0" y2="214.0" stroke="#dfe5ee" stroke-dasharray="4 4"/><text x="36" y="218.0" text-anchor="end" font-size="11" fill="#6b7a94">25</text><line x1="44" x2="802" y1="148.0" y2="148.0" stroke="#dfe5ee" stroke-dasharray="4 4"/><text x="36" y="152.0" text-anchor="end" font-size="11" fill="#6b7a94">50</text><line x1="44" x2="802" y1="82.0" y2="82.0" stroke="#dfe5ee" stroke-dasharray="4 4"/><text x="36" y="86.0" text-anchor="end" font-size="11" fill="#6b7a94">75</text><line x1="44" x2="802" y1="16.0" y2="16.0" stroke="#dfe5ee" stroke-dasharray="4 4"/><text x="36" y="20.0" text-anchor="end" font-size="11" fill="#6b7a94">100</text><text x="44.0" y="306" text-anchor="middle" font-size="11" fill="#6b7a94">8/7</text><text x="84.3" y="306" text-anchor="middle" font-size="11" fill="#6b7a94">8/17</text><text x="124.6" y="306" text-anchor="middle" font-size="11" fill="#6b7a94">8/24</text><text x="165.0" y="306" text-anchor="middle" font-size="11" fill="#6b7a94">8/31</text><text x="205.3" y="306" text-anchor="middle" font-size="11" fill="#6b7a94">9/7</text><text x="245.6" y="306" text-anchor="middle" font-size="11" fill="#6b7a94">9/14</text><text x="285.9" y="306" text-anchor="middle" font-size="11" fill="#6b7a94">9/24</text><text x="326.2" y="306" text-anchor="middle" font-size="11" fill="#6b7a94">10/1</text><text x="366.6" y="306" text-anchor="middle" font-size="11" fill="#6b7a94">10/8</text><text x="406.9" y="306" text-anchor="middle" font-size="11" fill="#6b7a94">10/16</text><text x="447.2" y="306" text-anchor="middle" font-size="11" fill="#6b7a94">10/23</text><text x="487.5" y="306" text-anchor="middle" font-size="11" fill="#6b7a94">10/30</text><text x="527.8" y="306" text-anchor="middle" font-size="11" fill="#6b7a94">11/9</text><text x="568.1" y="306" text-anchor="middle" font-size="11" fill="#6b7a94">11/16</text><text x="608.5" y="306" text-anchor="middle" font-size="11" fill="#6b7a94">11/24</text><text x="648.8" y="306" text-anchor="middle" font-size="11" fill="#6b7a94">12/1</text><text x="689.1" y="306" text-anchor="middle" font-size="11" fill="#6b7a94">12/8</text><text x="729.4" y="306" text-anchor="middle" font-size="11" fill="#6b7a94">12/15</text><text x="769.7" y="306" text-anchor="middle" font-size="11" fill="#6b7a94">12/22</text><text x="802.0" y="306" text-anchor="middle" font-size="11" fill="#6b7a94">12/28</text><polyline points="44.0,108.4 52.1,111.0 60.1,116.3 68.2,105.8 76.3,111.0 84.3,124.2 92.4,134.8 100.4,129.5 108.5,145.4 116.6,134.8 124.6,134.8 132.7,121.6 140.8,137.4 148.8,129.5 156.9,137.4 165.0,150.6 173.0,161.2 181.1,158.6 189.1,153.3 197.2,161.2 205.3,161.2 213.3,177.0 221.4,179.7 229.5,195.5 237.5,192.9 245.6,195.5 253.7,203.4 261.7,208.7 269.8,203.4 277.9,206.1 285.9,187.6 294.0,182.3 302.0,195.5 310.1,198.2 318.2,200.8 326.2,203.4 334.3,179.7 342.4,166.5 350.4,155.9 358.5,161.2 366.6,177.0 374.6,163.8 382.7,158.6 390.7,203.4 398.8,195.5 406.9,232.5 414.9,227.2 423.0,203.4 431.1,200.8 439.1,227.2 447.2,235.1 455.3,200.8 463.3,192.9 471.4,190.2 479.4,198.2 487.5,211.4 495.6,229.8 503.6,190.2 511.7,227.2 519.8,216.6 527.8,195.5 535.9,182.3 544.0,185.0 552.0,174.4 560.1,182.3 568.1,198.2 576.2,211.4 584.3,200.8 592.3,237.8 600.4,229.8 608.5,251.0 616.5,224.6 624.6,224.6 632.7,203.4 640.7,200.8 648.8,195.5 656.9,166.5 664.9,169.1 673.0,190.2 681.0,198.2 689.1,203.4 697.2,206.1 705.2,216.6 713.3,206.1 721.4,211.4 729.4,216.6 737.5,206.1 745.6,182.3 753.6,163.8 761.7,166.5 769.7,150.6 777.8,142.7 785.9,142.7 793.9,142.7 802.0,142.7" fill="none" stroke="#1f6fb2" stroke-width="2.2" stroke-linejoin="round"/><polyline points="44.0,245.7 52.1,243.0 60.1,235.1 68.2,224.6 76.3,216.6 84.3,203.4 92.4,198.2 100.4,206.1 108.5,221.9 116.6,235.1 124.6,232.5 132.7,229.8 140.8,214.0 148.8,200.8 156.9,182.3 165.0,174.4 173.0,166.5 181.1,177.0 189.1,187.6 197.2,203.4 205.3,198.2 213.3,200.8 221.4,206.1 229.5,211.4 237.5,216.6 245.6,219.3 253.7,219.3 261.7,211.4 269.8,203.4 277.9,195.5 285.9,187.6 294.0,177.0 302.0,174.4 310.1,177.0 318.2,179.7 326.2,166.5 334.3,153.3 342.4,129.5 350.4,116.3 358.5,103.1 366.6,113.7 374.6,124.2 382.7,137.4 390.7,145.4 398.8,174.4 406.9,192.9 414.9,211.4 423.0,214.0 431.1,219.3 439.1,229.8 447.2,235.1 455.3,243.0 463.3,240.4 471.4,235.1 479.4,229.8 487.5,227.2 495.6,227.2 503.6,229.8 511.7,227.2 519.8,235.1 527.8,243.0 535.9,253.6 544.0,251.0 552.0,248.3 560.1,240.4 568.1,235.1 576.2,235.1 584.3,237.8 592.3,237.8 600.4,237.8 608.5,243.0 616.5,248.3 624.6,253.6 632.7,253.6 640.7,245.7 648.8,237.8 656.9,229.8 664.9,221.9 673.0,219.3 681.0,206.1 689.1,200.8 697.2,195.5 705.2,203.4 713.3,216.6 721.4,221.9 729.4,227.2 737.5,221.9 745.6,211.4 753.6,203.4 761.7,177.0 769.7,161.2 777.8,145.4 785.9,145.4 793.9,148.0 802.0,153.3" fill="none" stroke="#14284b" stroke-width="2.8" stroke-linejoin="round"/><circle cx="802.0" cy="153.3" r="4.5" fill="#fff" stroke="#14284b" stroke-width="2.4"/><text x="794.0" y="172.3" text-anchor="end" font-size="13" font-weight="700" fill="#14284b">48</text><circle cx="802.0" cy="142.7" r="4.5" fill="#fff" stroke="#1f6fb2" stroke-width="2.4"/><text x="794.0" y="133.7" text-anchor="end" font-size="13" font-weight="700" fill="#1f6fb2">52</text><text x="52" y="30" font-size="12" font-weight="700" fill="#14284b">━ 日本株（3日平均）</text><text x="214" y="30" font-size="12" font-weight="700" fill="#1f6fb2">━ 米国株（CNN）</text></svg>
+<p>推移を見ると、日本株の指数が「強欲」（55以上）にいたのは10月の初めの5日だけで、「極度の強欲」は1日もありませんでした。10月15日の日経平均の急落から指数は下がり始め、11月には10まで沈みました。12月の後半にようやく「中立」に戻っています。米国株は8月に50〜60台の「中立」から「強欲」にいましたが、9月以降は日本株と同じように「恐怖」の側にいる時間が長くなりました。</p>
+<h3 class="tblcap">表4：月ごとの日本株の恐怖と強欲指数（8月は7日から。当サイトの公表値から計算）</h3><div class="table-scroll"><table class="doc"><thead><tr><th>月</th><th class="r">記録した日数</th><th class="r">指数の平均</th><th class="r">最低</th><th class="r">最高</th><th class="r">極度の恐怖の日数</th></tr></thead><tbody><tr><td>8月</td><td class="r">16日</td><td class="r">24.1</td><td class="r">13</td><td class="r">40</td><td class="r">9日</td></tr><tr><td>9月</td><td class="r">19日</td><td class="r">32.1</td><td class="r">23</td><td class="r">43</td><td class="r">3日</td></tr><tr><td>10月</td><td class="r">21日</td><td class="r">36.8</td><td class="r">14</td><td class="r">67</td><td class="r">8日</td></tr><tr><td>11月</td><td class="r">19日</td><td class="r">14.7</td><td class="r">10</td><td class="r">20</td><td class="r">19日</td></tr><tr><td>12月</td><td class="r">20日</td><td class="r">31.3</td><td class="r">16</td><td class="r">51</td><td class="r">8日</td></tr></tbody></table></div>
+<h3 class="tblcap">表5：区分ごとの日数の割合（2026年は当サイトの公表値、2018年以降は stats.json の2,053営業日。当サイトの計算）</h3><div class="table-scroll"><table class="doc"><thead><tr><th>区分</th><th class="r">2026年8月〜12月の日数</th><th class="r">割合</th><th class="r">2018年以降の割合</th><th class="r">差</th></tr></thead><tbody><tr><td>極度の恐怖</td><td class="r">47日</td><td class="r">49.5%</td><td class="r">16.5%</td><td class="r">+33.0ポイント</td></tr><tr><td>恐怖</td><td class="r">35日</td><td class="r">36.8%</td><td class="r">25.9%</td><td class="r">+10.9ポイント</td></tr><tr><td>中立</td><td class="r">8日</td><td class="r">8.4%</td><td class="r">15.0%</td><td class="r">−6.6ポイント</td></tr><tr><td>強欲</td><td class="r">5日</td><td class="r">5.3%</td><td class="r">26.2%</td><td class="r">−20.9ポイント</td></tr><tr><td>極度の強欲</td><td class="r">0日</td><td class="r">0.0%</td><td class="r">16.5%</td><td class="r">−16.5ポイント</td></tr></tbody></table></div>
+<p>当サイトの指数は、約250営業日の中での「順位」で点数をつけます。そのため、長い目で見ると5つの区分にほぼ均等に散らばるのがふつうです。2018年以降では「極度の恐怖」は16.5%ですが、2026年の後半は49.5%と約3倍でした。6月まで株価が大きく上がったぶん、その後の下げや値動きの荒さが、過去1年の中で「低い順位」に入りやすかったことも理由の1つです。指数は「過去1年と比べてどうか」を測る物差しなので、高値圏からの調整が続くと、日経平均が年初より高くても「恐怖」と出ます。</p>
+</section>
+<section id="s4"><h2>④ 「極度の恐怖」は5回、いちばん長かったのは31営業日</h2>
+<h3 class="tblcap">表6：2026年の「極度の恐怖」（24以下）の局面（当サイトの公表値と日経平均の終値から計算。期間中の日経平均は始まりの日から終わりの日まで）</h3><div class="table-scroll"><table class="doc"><thead><tr><th>回</th><th>始まり</th><th>終わり</th><th class="r">営業日</th><th class="r">指数の最低</th><th class="r">期間中の日経平均</th><th class="r">終わりから20営業日後</th></tr></thead><tbody><tr><td>第1回</td><td>8月7日</td><td>8月14日</td><td class="r">5日</td><td class="r">13</td><td class="r">+4.74%</td><td class="r">−6.84%</td></tr><tr><td>第2回</td><td>8月20日</td><td>8月25日</td><td class="r">4日</td><td class="r">17</td><td class="r">−0.54%</td><td class="r">+0.77%</td></tr><tr><td>第3回</td><td>9月11日</td><td>9月15日</td><td class="r">3日</td><td class="r">23</td><td class="r">−0.82%</td><td class="r">+2.26%</td></tr><tr><td>第4回</td><td>10月21日</td><td>12月4日</td><td class="r"><strong>31日</strong></td><td class="r">10</td><td class="r">−7.24%</td><td class="r">まだ20営業日たっていない</td></tr><tr><td>第5回</td><td>12月11日</td><td>12月16日</td><td class="r">4日</td><td class="r">20</td><td class="r">+0.81%</td><td class="r">まだ20営業日たっていない</td></tr></tbody></table></div>
+<p>2026年の「極度の恐怖」は5回で、平均の長さは9.4営業日でした。2018年以降の平均（9.4営業日）に近い数字ですが、中身は大きく偏っています。第4回の10月21日から12月4日までの31営業日は、平均の約3.3倍の長さです。この期間は、当サイト独自の「J式4シグナル」の①「恐怖の長期化」（極度の恐怖が10営業日以上）が点灯していました。面白いのは、局面の「期間中の日経平均」がいつも大きく下げていたわけではないことです。指数は株価の水準ではなく、勢い・値動きの荒さ・為替など6つの指標の「過去1年の中での位置」で決まるためです。</p>
+</section>
+<section id="s5"><h2>⑤ 「恐怖で買う」は2026年に報われたか</h2>
+<p>当サイトの2018年以降の統計では、「極度の恐怖」の日に日経平均を買うと、20営業日後に上がっていた割合は6割を超えます。2026年の後半でも同じだったのかを確かめました。</p>
+<svg viewBox="0 0 820 312" width="100%" role="img" aria-label="区分ごとの、その日から20営業日後の日経平均の騰落率の中央値（2026年8月〜12月と、2018年以降の比較、％）" style="max-width:820px;display:block;margin:6px 0 4px"><line x1="450.0" x2="450.0" y1="10" y2="282" stroke="#9aa6b8" stroke-width="1.2"/><text x="140" y="31.0" text-anchor="end" font-size="13" fill="#14284b">極度の恐怖・2026年</text><rect x="410.5" y="17" width="39.5" height="20" rx="3" fill="#b3261e" opacity="0.85"/><text x="404.5" y="31.0" text-anchor="end" font-size="12.5" font-weight="700" fill="#b3261e">−1.83%</text><text x="140" y="65.0" text-anchor="end" font-size="13" fill="#14284b">恐怖・2026年</text><rect x="416.1" y="51" width="33.9" height="20" rx="3" fill="#b3261e" opacity="0.85"/><text x="410.1" y="65.0" text-anchor="end" font-size="12.5" font-weight="700" fill="#b3261e">−1.57%</text><text x="140" y="99.0" text-anchor="end" font-size="13" fill="#14284b">中立・2026年</text><rect x="241.6" y="85" width="208.4" height="20" rx="3" fill="#b3261e" opacity="0.85"/><text x="235.6" y="99.0" text-anchor="end" font-size="12.5" font-weight="700" fill="#b3261e">−9.63%</text><text x="140" y="133.0" text-anchor="end" font-size="13" fill="#14284b">強欲・2026年</text><rect x="156.0" y="119" width="294.0" height="20" rx="3" fill="#b3261e" opacity="0.85"/><text x="162.0" y="133.0" text-anchor="start" font-size="12.5" font-weight="700" fill="#ffffff">−13.59%</text><text x="140" y="167.0" text-anchor="end" font-size="13" fill="#14284b">極度の恐怖・2018年以降</text><rect x="450.0" y="153" width="38.9" height="20" rx="3" fill="#1f6fb2" opacity="0.85"/><text x="494.9" y="167.0" text-anchor="start" font-size="12.5" font-weight="700" fill="#1f6fb2">+1.80%</text><text x="140" y="201.0" text-anchor="end" font-size="13" fill="#14284b">恐怖・2018年以降</text><rect x="450.0" y="187" width="35.7" height="20" rx="3" fill="#1f6fb2" opacity="0.85"/><text x="491.7" y="201.0" text-anchor="start" font-size="12.5" font-weight="700" fill="#1f6fb2">+1.65%</text><text x="140" y="235.0" text-anchor="end" font-size="13" fill="#14284b">中立・2018年以降</text><rect x="450.0" y="221" width="18.6" height="20" rx="3" fill="#1f6fb2" opacity="0.85"/><text x="474.6" y="235.0" text-anchor="start" font-size="12.5" font-weight="700" fill="#1f6fb2">+0.86%</text><text x="140" y="269.0" text-anchor="end" font-size="13" fill="#14284b">強欲・2018年以降</text><rect x="450.0" y="255" width="1.5" height="20" rx="3" fill="#1f6fb2" opacity="0.85"/><text x="456.4" y="269.0" text-anchor="start" font-size="12.5" font-weight="700" fill="#1f6fb2">+0.02%</text><text x="150" y="304" font-size="11.5" fill="#6b7a94">2026年は当サイトの公表値と日経平均の終値から計算。2018年以降は stats.json の値</text></svg>
+<p>グラフのとおり、2026年の後半は2018年以降の傾向と逆の結果でした。「極度の恐怖」の日から20営業日後の中央値は−1.83%で、上がっていた割合は35.9%にとどまります。「強欲」の日はさらに悪く、−13.59%でした。10月の初めに「強欲」をつけたあと、日経平均は約1か月で大きく下げたからです。理由ははっきりしています。2026年の後半は、日経平均が7万円台から5万円台後半まで下がる大きな調整の途中でした。下げが続く相場では、「恐怖」の日に買っても、そのあとにもっと安い日が来ます。</p>
+<h3 class="tblcap">表7：区分ごとの20営業日後の日経平均（2026年8月7日〜11月30日の日を対象。配当・手数料・税金は含まない。当サイトの計算）</h3><div class="table-scroll"><table class="doc"><thead><tr><th>区分</th><th class="r">2026年の日数（20営業日後まで分かる日）</th><th class="r">20営業日後の中央値（2026年）</th><th class="r">上がった割合（2026年）</th><th class="r">20営業日後の中央値（2018年以降）</th><th class="r">上がった割合（2018年以降）</th></tr></thead><tbody><tr><td>極度の恐怖</td><td class="r">39日</td><td class="r">−1.83%</td><td class="r">35.9%</td><td class="r">+1.80%</td><td class="r">61.8%</td></tr><tr><td>恐怖</td><td class="r">28日</td><td class="r">−1.57%</td><td class="r">42.9%</td><td class="r">+1.65%</td><td class="r">62.7%</td></tr><tr><td>中立</td><td class="r">3日</td><td class="r">−9.63%</td><td class="r">0.0%</td><td class="r">+0.86%</td><td class="r">58.4%</td></tr><tr><td>強欲</td><td class="r">5日</td><td class="r">−13.59%</td><td class="r">0.0%</td><td class="r">+0.02%</td><td class="r">50.1%</td></tr></tbody></table></div>
+<p>ただし、2026年の数字は100日に満たない記録で、しかも同じ下げ相場の中の日が多く重なっています。2,053営業日の統計を「外れた」と言うには短すぎます。統計は「平均するとこうなりやすい」という傾向で、1年や半年の単位では逆になることがある、というのが2026年のいちばんの教訓です。実際、「極度の恐怖」の47日に同じ額ずつ買っていた場合の平均の買値は61,664円で、12月28日の終値で評価すると−2.8%です。毎月の積立（−1.2%）とほぼ同じで、2026年の後半に限っては「恐怖の日だけ買う」工夫は、ただ毎月買うのと差がつきませんでした。</p>
+</section>
+<section id="s6"><h2>⑥ NISAの個人へ：2026年は「年初の一括」が勝ったが…</h2>
+<h3 class="tblcap">表8：2026年に日経平均を3つの方法で買った場合（終値で買ったと仮定。配当・手数料・税金は含まない。当サイトの試算）</h3><div class="table-scroll"><table class="doc"><thead><tr><th>買い方</th><th>買った日</th><th class="r">平均の買値</th><th class="r">12月28日の終値で評価</th><th>メモ</th></tr></thead><tbody><tr><td>年初に一括</td><td>1月5日</td><td class="r">51,833円</td><td class="r"><strong>+15.66%</strong></td><td>2026年最初の取引日の終値で全額</td></tr><tr><td>毎月の積立（12回）</td><td>各月の最初の取引日</td><td class="r">60,680円</td><td class="r"><strong>−1.21%</strong></td><td>毎月同じ額。高い月は少なく、安い月は多く買う</td></tr><tr><td>「極度の恐怖」の日だけ買う</td><td>47日（8月〜12月）</td><td class="r">61,664円</td><td class="r">−2.78%</td><td>指数が24以下の日に同じ額ずつ</td></tr></tbody></table></div>
+<p>2026年は、年初に一括で買った人が+15.7%と、毎月の積立（−1.2%）を大きく上回りました。年初が1年の最安値圏で、そのあと6月まで上がり続けたからです。積立では、株価が高かった5月〜10月にも毎月買うため、平均の買値が60,680円まで上がりました。これを見て「来年も1月に一括で」と考えるのは早すぎます。一括が勝つのは、買った直後に上がった年です。買った直後に下げる年なら結果は逆になり、どちらの年になるかは事前には分かりません。当サイトの<a href="/blog/20261214-bonus">ボーナスの投資の記事</a>では、2018年以降の統計で一括と分割を比べています。</p>
+<h3 class="tblcap">表9：2027年のNISA枠が使えるようになる時期（楽天証券の案内による。証券会社や投資信託によって違うため、自分の口座の案内で確認を）</h3><div class="table-scroll"><table class="doc"><thead><tr><th>取引</th><th>2027年の枠で買える時期</th><th>理由・メモ</th></tr></thead><tbody><tr><td>国内株式（東証）</td><td>12月29日（火）9:00〜</td><td>受渡日が1月4日（大発会）になるため</td></tr><tr><td>国内株式（夜間取引 JAX・JNX）</td><td>12月28日（月）17:00〜</td><td>受渡日が2027年になる取引から</td></tr><tr><td>米国株</td><td>12月25日（金）11:00〜</td><td>米国の休日をはさみ、受渡日が早く年をまたぐ</td></tr><tr><td>投資信託</td><td>ファンドごとに違う（受渡が4営業日目なら12月28日15:30〜）</td><td>目論見書の受渡日で決まる</td></tr><tr><td>国内株式の積立（かぶツミ）</td><td>初回の買付日が12月29日以降になるように設定</td><td>—</td></tr></tbody></table></div>
+<p>NISAの年間の枠は、約定日（売買が成立した日）ではなく、受渡日（お金と株が実際にやり取りされる日）の年で数えます。国内株の受渡日は約定日の2営業日後で、東証は12月31日から1月3日まで休みです。そのため、きょう12月29日に約定した国内株は受渡日が1月4日になり、2027年の枠を使います。「2026年の枠が余っているから」とあすの大納会に駆け込んで買っても、2026年の枠には入らないので注意してください。成長投資枠でまとめて買う予定がある人は、大発会の1日に集中させず、何回かに分けると、2026年のような「買った直後の大きな揺れ」をならせます。</p>
+<p>年末にもう1つ確かめておきたいのは、自分の持ち方です。2026年は1日で2%以上動く日が約4日に1日ありました。11月のように指数が10まで下がった時期に、積立をやめたくなったか、売りたくなったかを思い出してみてください。そう感じたなら、来年は積立の額を少し下げてでも続けられる形にするほうが、長い目で見て成績につながりやすくなります。反対に、怖さを感じなかった人は、2027年の枠を使って積立額を少し増やす余地があるかもしれません。</p>
+</section>
+<section id="s7"><h2>⑦ J式4シグナルの2026年と、いまの状態</h2>
+<h3 class="tblcap">表10：J式4シグナルの2026年の記録（定義は/blog/20261201-signals。当サイトの記録 ops/state.json と latest.json による。②は確認できる範囲）</h3><div class="table-scroll"><table class="doc"><thead><tr><th>J式シグナル</th><th>2026年の記録（8月〜12月）</th><th>読み方</th></tr></thead><tbody><tr><td>① 恐怖の長期化</td><td>1回（10月21日〜12月4日の31営業日）</td><td>極度の恐怖が10営業日以上続いたのは秋の1回だけ</td></tr><tr><td>② 変動性ブレーキ</td><td>11月24日〜12月4日に9営業日</td><td>値動きの荒さが過去1年で最も強い水準。11月20日の急落（1日で5%超の下げ）の直後から</td></tr><tr><td>③ 為替の下支え</td><td>12月4日に点灯（確認できる範囲）</td><td>株の指標が弱く、指数のうち円安の分が40%を超えた</td></tr><tr><td>④ 日米温度差</td><td>10回（米国が上7回・日本が上3回）</td><td>最大は第1回の52ポイント（8月7日から）</td></tr></tbody></table></div>
+<p>日米温度差は10回のうち7回が「米国が上」でした。2026年の後半は、日本株のほうが先に、そして深く恐怖に入ることが多かったということです。米国株だけを積み立てている人と、日本株だけを積み立てている人とでは、同じ時期でも感じた怖さがかなり違ったはずです。</p>
+<h3 class="tblcap">表11：12月28日終値時点のJ式4シグナル（定義は/blog/20261201-signals）</h3><div class="table-scroll"><table class="doc"><thead><tr><th>J式シグナル</th><th>状態</th><th>いまの値</th><th>ひとこと</th></tr></thead><tbody><tr><td><strong>① 恐怖の長期化</strong></td><td><span class="chip g">消灯</span></td><td>指数48（中立）</td><td>12月17日に極度の恐怖を抜けた</td></tr><tr><td><strong>② 変動性ブレーキ</strong></td><td><span class="chip g">消灯</span></td><td>変動性の点数 69</td><td>10以下で点灯。値動きは落ち着いている</td></tr><tr><td><strong>③ 為替の下支え</strong></td><td><span class="chip g">消灯</span></td><td>為替の割合 20.2%</td><td>40%以上で点灯。株の指標で動いている</td></tr><tr><td><strong>④ 日米温度差</strong></td><td><span class="chip g">消灯</span></td><td>日本48−米国52＝−4</td><td>15以上で点灯。日米とも中立</td></tr></tbody></table></div>
+<p>年末のいまは4つとも消えています。為替を除いて計算する当サイトの「株価実力値」（3日平均）は44.0で、円安による「円の下駄」は4.2ポイントです。12月28日の6指標の点数は、変動性69・為替91が高く、市場モメンタム12が低いままです。値動きは落ち着いたものの、株価の勢いを測る市場モメンタムはまだ弱い、というのが2026年の終わりの姿です。</p>
+</section>
+<section id="operator" style="margin-top:36px"><div style="background:var(--surface);border:1px solid var(--line);border-left:5px solid var(--ink);border-radius:var(--radius);padding:20px 24px"><div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap"><span style="font-weight:900;font-size:16px">運営者のひとこと</span><span style="font-size:12.5px;color:var(--muted)">運営者 J</span></div><p style="margin:10px 0 0;line-height:1.95">1年を数字で並べてみて、いちばん意外だったのは「年初から19%上がった年」なのに、指数を記録した日の半分が「極度の恐怖」だったことです。11月に指数が10まで下がったときは、私もさすがに怖かったです。それでも年末から振り返ると、日経平均は年初よりかなり高いところにいます。怖さと結果は、同じ向きとは限りません。</p><p style="margin:10px 0 0;line-height:1.95">2026年の後半は、当サイトが紹介してきた「恐怖の日は、その後が良いことが多い」という統計が、20営業日の単位では当てはまりませんでした。そのことも正直に記録しておきます。私は2027年も、NISAの積立はそのまま続けます。成長投資枠のまとめ買いは、大発会の1日には入れず、1〜3月に分けて入れるつもりです。</p><p style="margin:12px 0 0;font-size:12.5px;color:var(--muted)">※運営者の個人的な見方であり、特定の金融商品の売買を勧めるものではありません。</p></div></section>
+<section id="s8"><h2>今日のまとめ</h2><ol class="clauses"><li>2026年の日経平均は年初来<strong>+19.1%</strong>（12月28日終値）。ただし6月の最高値からは−17.2%で、7月以降は6か月中4か月が下げました。</li><li>指数を記録した95営業日のうち、「極度の恐怖」は47日（49%）。2018年以降の平均の約3倍です。</li><li>いちばん長い「極度の恐怖」は31営業日。2026年の後半は、恐怖の日に買っても20営業日後は中央値−1.8%でした。</li><li>年初の一括は+15.7%、毎月の積立は−1.2%。1年だけの結果で、来年の買い方を決めないことが大切です。</li><li>国内株のNISAは、<strong>きょう12月29日の約定分から2027年の枠</strong>。大納会に買っても2026年の枠には入りません。</li></ol></section>
+<div class="sources"><strong>出典：</strong>gamebiz「【ゲームエンタメ株前場(12/29)】損益通算の売りが完了し幅広い銘柄が買い優勢に」（2026年12月29日）／株探「日経平均29日前引け＝3日ぶり反発、616円高の6万563円」（12月29日）／テレビ朝日系（ANN）「キューバ情勢で日経平均株価は上昇 外国為替市場では円安進む」（KSB瀬戸内海放送、12月29日）／楽天証券「2027年のNISAお取引開始スケジュールのご案内」／日経平均の終値（当サイトの12月23日の記事と同じ時系列、12月17日以降は当サイトの市況記事で確認した値）。当サイトの恐怖と強欲指数（archive.json・latest.json 2026年12月29日 08:44更新）・統計データ（stats.json、2018年7月26日〜2026年12月28日）・J式4シグナルの記録（ops/state.json）。騰落率、区分の割合、局面の長さ、その後の騰落率、一括と積立の試算は当サイトが独自に計算したものです。</div>
+<div class="callout warn"><p>本記事は公表資料と当サイトの算出データに基づく情報提供であり、特定の金融商品の売買を勧誘・推奨するものではありません。12月29日の株価は取引時間中の値で、大引け後に変わります。一括と積立の試算は終値で買えたと仮定した計算で、実際の成績とは異なります。NISAの取扱いは金融機関によって違うため、ご自身の口座の案内で確認してください。過去の値動きは将来の成果を保証しません。投資に関する最終判断は、ご自身の責任で行ってください。</p></div>
+<div class="tags"><span>#恐怖と強欲指数</span><span>#2026年の振り返り</span><span>#日経平均</span><span>#年間騰落率</span><span>#大納会</span><span>#大発会</span><span>#極度の恐怖</span><span>#J式4シグナル</span><span>#J式・株価実力値</span><span>#NISA</span><span>#2027年のNISA枠</span><span>#成長投資枠</span><span>#積立投資</span><span>#一括投資</span><span>#キューバ</span><span>#円安</span><span>#投資ガイド</span><span>#Fear &amp; Greed Index Japan</span></div>
+<div class="lead-links"><a href="/">ダッシュボードで最新の指数を見る</a><a class="sub" href="/guide#guide-articles">解説記事の一覧を見る</a></div>
+<nav class="post-nav" aria-label="前後の記事"><a class="pn prev" rel="prev" href="/blog/20261228"><span class="pn-dir">← 前の記事</span><span class="pn-date">2026年12月28日（月）</span><span class="pn-title">恐怖と強欲指数は50で「中立」4日目、日経370円安は半導体5銘柄で8割｜週末に「規制法案に署名せず」、信用買いの含み損は−13.9%に縮小（12月28日）｜Fear & Greed Index Japan</span><span class="pn-sc">日本株 50（中立）｜米国株 54（中立）</span></a><a class="pn next" rel="next" href="/blog/20261229"><span class="pn-dir">次の記事 →</span><span class="pn-date">2026年12月29日（火）</span><span class="pn-title">恐怖と強欲指数は48、日経は6万円割れでもTOPIXは上昇｜下げの9割は5銘柄、日銀「主な意見」と海外勢の売り越し縮小を読む（12月29日）｜Fear & Greed Index Japan</span><span class="pn-sc">日本株 48（中立）｜米国株 52（中立）</span></a></nav>
+<p class="pn-back"><a href="/blog">ブログ一覧へ戻る</a></p>
+    </article>
+
+    <div class="disclaimer">
+      <strong>ご利用にあたっての注意</strong>
+      本サイトの情報は、投資家心理を数値化した参考情報であり、特定の金融商品の売買を勧誘・推奨するものではありません。指数は過去のデータに基づく参考値で、将来の値動きを予測・保証するものではありません。掲載データの正確性には努めていますが、遅延・誤り・欠落が生じる場合があります。投資に関する最終判断は、ご自身の責任で行ってください。
+    </div>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-links">
+      <a href="/">ダッシュボード</a>
+      <a href="/archive">市況アーカイブ</a>
+      <a href="/blog">ブログ</a>
+      <a href="/guide">投資ガイド</a>
+      <a href="/about">サイトについて</a>
+      <a href="/terms">利用規約</a>
+      <a href="/privacy">プライバシーポリシー</a>
+      <a href="https://x.com/feargreedjapan" target="_blank" rel="me noopener">公式X（@feargreedjapan）</a>
+    </div>
+    <p class="footer-copy">© 2026 Fear &amp; Greed Index Japan. All rights reserved.<br>「日経225」は株式会社日本経済新聞社の登録商標です。本サイトは同社とは関係ありません。</p>
+  </div>
+</footer>
+
+</body>
+</html>
