@@ -1,57 +1,57 @@
 {
  "success": true,
  "jp": {
-  "score": 48,
-  "previous_close": 50,
-  "previous_1_week": 39,
-  "previous_1_month": 10,
-  "as_of": "2026-12-28",
+  "score": 47,
+  "previous_close": 48,
+  "previous_1_week": 45,
+  "previous_1_month": 13,
+  "as_of": "2026-12-29",
   "indicators": [
    {
     "name": "市場モメンタム",
     "value": 13,
-    "raw": -6.62,
-    "median": 8.94,
+    "raw": -5.23,
+    "median": 8.67,
     "low": -14.06,
     "high": 26.06
    },
    {
     "name": "変動性",
-    "value": 65,
-    "raw": 25.26,
+    "value": 67,
+    "raw": 25.67,
     "median": 30.31,
     "low": 16.48,
     "high": 42.59
    },
    {
     "name": "株価の強さ",
-    "value": 55,
-    "raw": 0.46,
-    "median": 2.07,
+    "value": 45,
+    "raw": 1.12,
+    "median": 2.04,
     "low": -14.53,
     "high": 12.52
    },
    {
     "name": "短期の過熱感",
     "value": 46,
-    "raw": 49.3,
-    "median": 52.26,
+    "raw": 52.93,
+    "median": 52.27,
     "low": 25.94,
     "high": 75.1
    },
    {
     "name": "為替（円）",
     "value": 86,
-    "raw": 2.08,
-    "median": 0.73,
+    "raw": 1.97,
+    "median": 0.75,
     "low": -3.64,
     "high": 4.44
    },
    {
     "name": "安全資産への選好",
-    "value": 51,
-    "raw": 0.3,
-    "median": 3.55,
+    "value": 42,
+    "raw": 1.17,
+    "median": 3.44,
     "low": -21.73,
     "high": 19.17
    }
@@ -62,10 +62,10 @@
  },
  "us": {
   "score": 52,
-  "previous_close": 54,
-  "previous_1_week": 43,
+  "previous_close": 52,
+  "previous_1_week": 49,
   "previous_1_month": 29,
-  "as_of": "2026-12-28",
+  "as_of": "2026-12-29",
   "indicators": [
    {
     "name": "市場モメンタム",
@@ -89,7 +89,7 @@
    },
    {
     "name": "ジャンクボンド需要",
-    "value": 15
+    "value": 14
    },
    {
     "name": "安全資産への需要",
@@ -99,19 +99,6 @@
   "stale": false
  },
  "history": [
-  {
-   "date": "2026-11-16",
-   "jp": 17,
-   "us": 31,
-   "parts": {
-    "momentum": 1,
-    "vol": 30,
-    "strength": 8,
-    "rsi": 5,
-    "fx": 69,
-    "safe": 7
-   }
-  },
   {
    "date": "2026-11-17",
    "jp": 17,
@@ -485,12 +472,25 @@
     "vol": 69,
     "strength": 39,
     "rsi": 41,
-    "fx": 91,
+    "fx": 85,
     "safe": 37
+   }
+  },
+  {
+   "date": "2026-12-29",
+   "jp": 47,
+   "us": 52,
+   "parts": {
+    "momentum": 15,
+    "vol": 67,
+    "strength": 43,
+    "rsi": 52,
+    "fx": 89,
+    "safe": 41
    }
   }
  ],
- "hash": "094a55f7e03f66ae",
- "updated_at": "2026-12-28T23:44:41+00:00",
- "updated_at_jst": "2026年12月29日 08:44"
+ "hash": "173607571b92b282",
+ "updated_at": "2026-12-29T06:47:22+00:00",
+ "updated_at_jst": "2026年12月29日 15:47"
 }
