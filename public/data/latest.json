@@ -42,7 +42,7 @@
    {
     "name": "為替（円）",
     "value": 87,
-    "raw": 1.77,
+    "raw": 1.73,
     "median": 0.76,
     "low": -3.64,
     "high": 4.44
@@ -61,7 +61,7 @@
   "stale": false
  },
  "us": {
-  "score": 51,
+  "score": 44,
   "previous_close": 49,
   "previous_1_week": 52,
   "previous_1_month": 30,
@@ -69,7 +69,7 @@
   "indicators": [
    {
     "name": "市場モメンタム",
-    "value": 18
+    "value": 14
    },
    {
     "name": "株価の強さ",
@@ -81,7 +81,7 @@
    },
    {
     "name": "プット／コール",
-    "value": 100
+    "value": 66
    },
    {
     "name": "市場の変動性",
@@ -89,11 +89,11 @@
    },
    {
     "name": "ジャンクボンド需要",
-    "value": 16
+    "value": 12
    },
    {
     "name": "安全資産への需要",
-    "value": 51
+    "value": 40
    }
   ],
   "stale": false
@@ -479,18 +479,18 @@
   {
    "date": "2026-12-30",
    "jp": 47,
-   "us": 51,
+   "us": 44,
    "parts": {
     "momentum": 16,
     "vol": 67,
     "strength": 45,
     "rsi": 57,
-    "fx": 88,
+    "fx": 87,
     "safe": 41
    }
   }
  ],
- "hash": "71229242b66ef881",
- "updated_at": "2026-12-30T13:57:41+00:00",
- "updated_at_jst": "2026年12月30日 22:57"
+ "hash": "cfe284d35aa17b13",
+ "updated_at": "2026-12-30T20:39:20+00:00",
+ "updated_at_jst": "2026年12月31日 05:39"
 }
