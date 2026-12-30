@@ -2,55 +2,55 @@
  "success": true,
  "jp": {
   "score": 47,
-  "previous_close": 48,
-  "previous_1_week": 45,
-  "previous_1_month": 13,
-  "as_of": "2026-12-29",
+  "previous_close": 47,
+  "previous_1_week": 51,
+  "previous_1_month": 16,
+  "as_of": "2026-12-30",
   "indicators": [
    {
     "name": "市場モメンタム",
-    "value": 13,
-    "raw": -5.23,
-    "median": 8.67,
+    "value": 14,
+    "raw": -4.87,
+    "median": 8.5,
     "low": -14.06,
     "high": 26.06
    },
    {
     "name": "変動性",
-    "value": 67,
-    "raw": 25.67,
+    "value": 68,
+    "raw": 25.64,
     "median": 30.31,
     "low": 16.48,
     "high": 42.59
    },
    {
     "name": "株価の強さ",
-    "value": 45,
-    "raw": 1.12,
-    "median": 2.04,
+    "value": 42,
+    "raw": 1.21,
+    "median": 2.01,
     "low": -14.53,
     "high": 12.52
    },
    {
     "name": "短期の過熱感",
-    "value": 46,
-    "raw": 52.93,
-    "median": 52.27,
+    "value": 49,
+    "raw": 53.65,
+    "median": 52.48,
     "low": 25.94,
     "high": 75.1
    },
    {
     "name": "為替（円）",
-    "value": 86,
-    "raw": 1.99,
-    "median": 0.75,
+    "value": 88,
+    "raw": 1.96,
+    "median": 0.76,
     "low": -3.64,
     "high": 4.44
    },
    {
     "name": "安全資産への選好",
-    "value": 42,
-    "raw": 1.17,
+    "value": 39,
+    "raw": 0.98,
     "median": 3.44,
     "low": -21.73,
     "high": 19.17
@@ -99,19 +99,6 @@
   "stale": false
  },
  "history": [
-  {
-   "date": "2026-11-17",
-   "jp": 17,
-   "us": 26,
-   "parts": {
-    "momentum": 1,
-    "vol": 29,
-    "strength": 5,
-    "rsi": 3,
-    "fx": 50,
-    "safe": 6
-   }
-  },
   {
    "date": "2026-11-18",
    "jp": 16,
@@ -488,9 +475,22 @@
     "fx": 89,
     "safe": 41
    }
+  },
+  {
+   "date": "2026-12-30",
+   "jp": 47,
+   "us": 49,
+   "parts": {
+    "momentum": 16,
+    "vol": 67,
+    "strength": 45,
+    "rsi": 55,
+    "fx": 89,
+    "safe": 39
+   }
   }
  ],
- "hash": "867b75e016ef3023",
- "updated_at": "2026-12-29T23:54:02+00:00",
- "updated_at_jst": "2026年12月30日 08:54"
+ "hash": "2741785a963de25a",
+ "updated_at": "2026-12-30T02:36:06+00:00",
+ "updated_at_jst": "2026年12月30日 11:36"
 }
