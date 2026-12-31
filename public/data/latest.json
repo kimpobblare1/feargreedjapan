@@ -62,10 +62,10 @@
  },
  "us": {
   "score": 44,
-  "previous_close": 49,
+  "previous_close": 44,
   "previous_1_week": 52,
   "previous_1_month": 30,
-  "as_of": "2026-12-30",
+  "as_of": "2026-12-31",
   "indicators": [
    {
     "name": "市場モメンタム",
@@ -490,7 +490,7 @@
    }
   }
  ],
- "hash": "5503cf5edf50f688",
- "updated_at": "2026-12-31T02:25:52+00:00",
- "updated_at_jst": "2026年12月31日 11:25"
+ "hash": "c25de0784bf09074",
+ "updated_at": "2026-12-31T05:52:40+00:00",
+ "updated_at_jst": "2026年12月31日 14:52"
 }
