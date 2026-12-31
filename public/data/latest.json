@@ -61,7 +61,7 @@
   "stale": false
  },
  "us": {
-  "score": 44,
+  "score": 47,
   "previous_close": 44,
   "previous_1_week": 52,
   "previous_1_month": 30,
@@ -81,7 +81,7 @@
    },
    {
     "name": "プット／コール",
-    "value": 67
+    "value": 85
    },
    {
     "name": "市場の変動性",
@@ -479,7 +479,7 @@
   {
    "date": "2026-12-30",
    "jp": 47,
-   "us": 44,
+   "us": 47,
    "parts": {
     "momentum": 16,
     "vol": 67,
@@ -490,7 +490,7 @@
    }
   }
  ],
- "hash": "c25de0784bf09074",
- "updated_at": "2026-12-31T05:52:40+00:00",
- "updated_at_jst": "2026年12月31日 14:52"
+ "hash": "05685684a35e9286",
+ "updated_at": "2026-12-31T14:13:01+00:00",
+ "updated_at_jst": "2026年12月31日 23:13"
 }
