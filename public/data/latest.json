@@ -62,10 +62,10 @@
  },
  "us": {
   "score": 41,
-  "previous_close": 44,
+  "previous_close": 41,
   "previous_1_week": 52,
-  "previous_1_month": 30,
-  "as_of": "2026-12-31",
+  "previous_1_month": 32,
+  "as_of": "2027-01-01",
   "indicators": [
    {
     "name": "市場モメンタム",
@@ -89,7 +89,7 @@
    },
    {
     "name": "ジャンクボンド需要",
-    "value": 17
+    "value": 16
    },
    {
     "name": "安全資産への需要",
@@ -490,7 +490,7 @@
    }
   }
  ],
- "hash": "22c9792afd4b6adc",
- "updated_at": "2027-01-01T02:37:06+00:00",
- "updated_at_jst": "2027年1月1日 11:37"
+ "hash": "15950d25e362b836",
+ "updated_at": "2027-01-01T06:17:50+00:00",
+ "updated_at_jst": "2027年1月1日 15:17"
 }
